@@ -514,7 +514,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-11-28"
+  "read_on": "2026-11-29"
  },
  "free:downtown": {
   "events": [
@@ -635,7 +635,7 @@
     "endDate": "2027-05-02"
    }
   ],
-  "read_on": "2026-11-28"
+  "read_on": "2026-11-29"
  },
  "free:aca": {
   "events": [
@@ -760,18 +760,18 @@
     "free": true
    },
    {
-    "id": "f9e4ffcf9d8",
+    "id": "f3a32a52a5f",
     "cats": [
      "music"
     ],
     "title": "Kate Gordon: Tender Terrain",
-    "start": "2026-11-28T09:00",
+    "start": "2026-11-29T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-11-28",
-    "end": "2026-11-28T17:00",
+    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-11-29",
+    "end": "2026-11-29T17:00",
     "free": true
    },
    {
@@ -818,21 +818,6 @@
     "url": "https://acadianacenterforthearts.org/whats-happening/special-events/pelican-ball/?occurrence=2026-11-06",
     "end": "2026-11-06T22:00",
     "price": "$125"
-   },
-   {
-    "id": "fa63f2eca94",
-    "cats": [
-     "music"
-    ],
-    "title": "Philip Gould: A Selection of Works",
-    "start": "2026-11-28T09:00",
-    "venue": "Lafayette",
-    "map": "Lafayette LA",
-    "desc": "Listed by Acadiana Center for the Arts.",
-    "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/philip-gould-2026?occurrence=2026-11-28",
-    "end": "2026-11-28T17:00",
-    "free": true
    },
    {
     "id": "f7e441a745e",
@@ -927,10 +912,24 @@
     "price": "$40"
    }
   ],
-  "read_on": "2026-11-28"
+  "read_on": "2026-11-29"
  },
  "free:hilliard": {
   "events": [
+   {
+    "id": "f47f80d485a",
+    "cats": [
+     "music"
+    ],
+    "title": "Artist Tour with Curtis Patterson + Melissa Messina",
+    "start": "2026-11-19T12:00",
+    "venue": "Hilliard Art Museum",
+    "map": "710 E St Mary Blvd Lafayette LA",
+    "desc": "Artist Curtis Patterson and Curator of Exhibition Melissa Messina will lead a tour of the exhibition. Experience Persistent Vision through the perspectives of artist Curtis Patterson and curator Melissa Messina.",
+    "source": "Hilliard Art Museum",
+    "url": "https://hilliardartmuseum.org/event/artist-tour-with-curtis-patterson-melissa-messina/",
+    "end": "2026-11-19T13:00"
+   },
    {
     "id": "f47f80d485a",
     "cats": [
@@ -954,7 +953,7 @@
     "start": "2026-11-14T10:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
-    "desc": "A monthly hands-on creative activity for kids ages 4 and up! \\n",
+    "desc": "A monthly hands-on creative activity for kids ages 4 and up!",
     "source": "Hilliard Art Museum",
     "url": "https://hilliardartmuseum.org/event/create-play-cafe-2-7/2026-11-14/"
    },
@@ -970,6 +969,20 @@
     "desc": "A monthly hands-on creative activity for kids ages 4 and up! \\n",
     "source": "Hilliard Art Museum",
     "url": "https://hilliardartmuseum.org/event/create-play-cafe-2-7/2026-12-12/"
+   },
+   {
+    "id": "f9e7cfd360a",
+    "cats": [
+     "music"
+    ],
+    "title": "Cross Currents: Improvised Truths — Curtis Patterson and the Jazz of Form",
+    "start": "2026-11-18T17:00",
+    "venue": "Hilliard Art Museum",
+    "map": "710 E St Mary Blvd Lafayette LA",
+    "desc": "Join us for Improvised Truths: Curtis Patterson and the Jazz of Form, the latest iteration of Cross Currents, a series using visual art as a catalyst for interdisciplinary dialogue, as we explore how Patterson’s bronze and steel sculptures channel the…",
+    "source": "Hilliard Art Museum",
+    "url": "https://hilliardartmuseum.org/event/cross-currents-improvised-truths-curtis-patterson-and-the-jazz-of-form/",
+    "end": "2026-11-18T19:00"
    },
    {
     "id": "f9e7cfd360a",
@@ -1026,9 +1039,23 @@
     "source": "Hilliard Art Museum",
     "url": "https://hilliardartmuseum.org/event/museum-makers-exploring-cyanotype-through-nature/",
     "end": "2026-12-02T20:00"
+   },
+   {
+    "id": "fcbf17158a5",
+    "cats": [
+     "music"
+    ],
+    "title": "Museum Makers: Exploring Cyanotype Through Nature",
+    "start": "2026-12-02T17:00",
+    "venue": "Hilliard Art Museum",
+    "map": "710 E St Mary Blvd Lafayette LA",
+    "desc": "Explore cyanotype, a historic photographic process distinguished by its rich blue tones, in a hands-on workshop with artist Jeni Battaglia Guidry.",
+    "source": "Hilliard Art Museum",
+    "url": "https://hilliardartmuseum.org/event/museum-makers-exploring-cyanotype-through-nature/",
+    "end": "2026-12-02T20:00"
    }
   ],
-  "read_on": "2026-11-28"
+  "read_on": "2026-11-29"
  },
  "free:lafayette_travel": {
   "events": [
@@ -1093,7 +1120,7 @@
     "verify": "The start time wasn't listed. Check the event page."
    }
   ],
-  "read_on": "2026-11-28"
+  "read_on": "2026-11-29"
  },
  "free:eventbrite": {
   "events": [
@@ -1701,19 +1728,6 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    },
    {
-    "id": "f984cd7c931",
-    "cats": [
-     "health"
-    ],
-    "title": "Saturday Long Run",
-    "start": "2026-11-28T06:00",
-    "venue": "Red Lerille's back lot, by Moncus Park",
-    "map": "Red Lerille's Health and Racquet Club Lafayette LA",
-    "desc": "The Cajun Road Runners' weekly long run, starting at 6 AM sharp. Several distances, up to 10+ miles, with water stops along the way.",
-    "source": "Cajun Road Runners",
-    "url": "https://cajunroadrunners.com/group-runs/"
-   },
-   {
     "id": "f3f7e3df3f1",
     "cats": [
      "health"
@@ -1816,9 +1830,22 @@
     "desc": "A social 3.5-mile run, and your first beer is free. Every Sunday (6 PM in summer).",
     "source": "Cajun Road Runners",
     "url": "https://cajunroadrunners.com/group-runs/"
+   },
+   {
+    "id": "ff7df0b9921",
+    "cats": [
+     "health"
+    ],
+    "title": "Sunday Run Day",
+    "start": "2026-12-27T17:00",
+    "venue": "Corner Bar, Johnston St",
+    "map": "Corner Bar Johnston Street Lafayette LA",
+    "desc": "A social 3.5-mile run, and your first beer is free. Every Sunday (6 PM in summer).",
+    "source": "Cajun Road Runners",
+    "url": "https://cajunroadrunners.com/group-runs/"
    }
   ],
-  "read_on": "2026-11-28"
+  "read_on": "2026-11-29"
  },
  "free:races": {
   "events": [
@@ -2091,6 +2118,6 @@
     "url": "https://runsignup.com/Race/LA/Lafayette/TheHubLafayetteRunwell5KWalkRun"
    }
   ],
-  "read_on": "2026-11-28"
+  "read_on": "2026-11-29"
  }
 }

@@ -1,11 +1,11 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "sources": [
   {
    "name": "Moncus Park",
    "ok": true,
    "notes": [],
-   "events": 3
+   "events": 2
   },
   {
    "name": "Downtown Lafayette",
@@ -17,13 +17,13 @@
    "name": "Acadiana Center for the Arts",
    "ok": true,
    "notes": [],
-   "events": 6
+   "events": 5
   },
   {
    "name": "Hilliard Art Museum",
    "ok": true,
    "notes": [],
-   "events": 4
+   "events": 5
   },
   {
    "name": "Lafayette Travel",
@@ -57,14 +57,14 @@
   }
  ],
  "dropped": {
-  "no matching category": 18,
+  "no matching category": 17,
   "long-running exhibition": 10
  },
  "added": [
   {
-   "title": "Saturday Long Run",
-   "start": "2026-12-26T06:00",
-   "venue": "Red Lerille's back lot, by Moncus Park",
+   "title": "Sunday Run Day",
+   "start": "2026-12-27T17:00",
+   "venue": "Corner Bar, Johnston St",
    "cats": [
     "health"
    ],

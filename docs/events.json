@@ -1,14 +1,14 @@
 {
- "updated": "2026-11-28T05:41-06:00",
- "today": "2026-11-28",
- "showThrough": "2026-12-26",
+ "updated": "2026-11-29T05:43-06:00",
+ "today": "2026-11-29",
+ "showThrough": "2026-12-27",
  "mode": "free",
  "sources": [
   {
    "name": "Moncus Park",
    "ok": true,
    "notes": [],
-   "events": 3
+   "events": 2
   },
   {
    "name": "Downtown Lafayette",
@@ -20,13 +20,13 @@
    "name": "Acadiana Center for the Arts",
    "ok": true,
    "notes": [],
-   "events": 6
+   "events": 5
   },
   {
    "name": "Hilliard Art Museum",
    "ok": true,
    "notes": [],
-   "events": 4
+   "events": 5
   },
   {
    "name": "Lafayette Travel",
@@ -60,34 +60,6 @@
   }
  ],
  "events": [
-  {
-   "id": "f984cd7c931",
-   "cats": [
-    "health"
-   ],
-   "title": "Saturday Long Run",
-   "start": "2026-11-28T06:00",
-   "venue": "Red Lerille's back lot, by Moncus Park",
-   "map": "Red Lerille's Health and Racquet Club Lafayette LA",
-   "desc": "The Cajun Road Runners' weekly long run, starting at 6 AM sharp. Several distances, up to 10+ miles, with water stops along the way.",
-   "source": "Cajun Road Runners",
-   "url": "https://cajunroadrunners.com/group-runs/"
-  },
-  {
-   "id": "f6e924b6155",
-   "cats": [
-    "food"
-   ],
-   "title": "Lafayette Farmers & Artisans Market",
-   "start": "2026-11-28T08:00",
-   "venue": "Moncus Park",
-   "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-   "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
-   "source": "Moncus Park",
-   "url": "https://moncuspark.org/calendar-events/farmersmarket/",
-   "end": "2026-11-28T12:00",
-   "free": true
-  },
   {
    "id": "f66f74bcdd2",
    "cats": [
@@ -707,6 +679,19 @@
    "venue": "Red Lerille's back lot, by Moncus Park",
    "map": "Red Lerille's Health and Racquet Club Lafayette LA",
    "desc": "The Cajun Road Runners' weekly long run, starting at 6 AM sharp. Several distances, up to 10+ miles, with water stops along the way.",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "ff7df0b9921",
+   "cats": [
+    "health"
+   ],
+   "title": "Sunday Run Day",
+   "start": "2026-12-27T17:00",
+   "venue": "Corner Bar, Johnston St",
+   "map": "Corner Bar Johnston Street Lafayette LA",
+   "desc": "A social 3.5-mile run, and your first beer is free. Every Sunday (6 PM in summer).",
    "source": "Cajun Road Runners",
    "url": "https://cajunroadrunners.com/group-runs/"
   },
