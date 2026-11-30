@@ -1,5 +1,5 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "sources": [
   {
    "name": "Moncus Park",
@@ -23,7 +23,7 @@
    "name": "Hilliard Art Museum",
    "ok": true,
    "notes": [],
-   "events": 5
+   "events": 4
   },
   {
    "name": "Lafayette Travel",
@@ -57,14 +57,14 @@
   }
  ],
  "dropped": {
-  "no matching category": 17,
+  "no matching category": 16,
   "long-running exhibition": 10
  },
  "added": [
   {
-   "title": "Sunday Run Day",
-   "start": "2026-12-27T17:00",
-   "venue": "Corner Bar, Johnston St",
+   "title": "Smoothie Monday Run",
+   "start": "2026-12-28T18:30",
+   "venue": "Smoothie King, 3012 E Milton Ave",
    "cats": [
     "health"
    ],

@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-29T05:43-06:00",
- "today": "2026-11-29",
- "showThrough": "2026-12-27",
+ "updated": "2026-11-30T05:53-06:00",
+ "today": "2026-11-30",
+ "showThrough": "2026-12-28",
  "mode": "free",
  "sources": [
   {
@@ -26,7 +26,7 @@
    "name": "Hilliard Art Museum",
    "ok": true,
    "notes": [],
-   "events": 5
+   "events": 4
   },
   {
    "name": "Lafayette Travel",
@@ -60,19 +60,6 @@
   }
  ],
  "events": [
-  {
-   "id": "f66f74bcdd2",
-   "cats": [
-    "health"
-   ],
-   "title": "Sunday Run Day",
-   "start": "2026-11-29T17:00",
-   "venue": "Corner Bar, Johnston St",
-   "map": "Corner Bar Johnston Street Lafayette LA",
-   "desc": "A social 3.5-mile run, and your first beer is free. Every Sunday (6 PM in summer).",
-   "source": "Cajun Road Runners",
-   "url": "https://cajunroadrunners.com/group-runs/"
-  },
   {
    "id": "f3d54e646bd",
    "cats": [
@@ -692,6 +679,19 @@
    "venue": "Corner Bar, Johnston St",
    "map": "Corner Bar Johnston Street Lafayette LA",
    "desc": "A social 3.5-mile run, and your first beer is free. Every Sunday (6 PM in summer).",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "f8a0bde5387",
+   "cats": [
+    "health"
+   ],
+   "title": "Smoothie Monday Run",
+   "start": "2026-12-28T18:30",
+   "venue": "Smoothie King, 3012 E Milton Ave",
+   "map": "Smoothie King 3012 E Milton Ave Youngsville LA",
+   "desc": "A 3.1-mile group run from Smoothie King in Youngsville. Every Monday.",
    "source": "Cajun Road Runners",
    "url": "https://cajunroadrunners.com/group-runs/"
   },
