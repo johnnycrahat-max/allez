@@ -1,11 +1,11 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "sources": [
   {
    "name": "Moncus Park",
    "ok": true,
    "notes": [],
-   "events": 2
+   "events": 8
   },
   {
    "name": "Downtown Lafayette",
@@ -23,15 +23,15 @@
    "name": "Hilliard Art Museum",
    "ok": true,
    "notes": [],
-   "events": 4
+   "events": 3
   },
   {
    "name": "Lafayette Travel",
    "ok": true,
    "notes": [
-    "https://www.lafayettetravel.com/blog/stories/post/december-events-spotlight/: HTTP 404"
+    "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 404"
    ],
-   "events": 0
+   "events": 17
   },
   {
    "name": "Eventbrite",
@@ -57,14 +57,257 @@
   }
  ],
  "dropped": {
-  "no matching category": 16,
-  "long-running exhibition": 10
+  "no matching category": 29,
+  "long-running exhibition": 12,
+  "outside the Lafayette area": 3
  },
  "added": [
   {
-   "title": "Smoothie Monday Run",
-   "start": "2026-12-28T18:30",
-   "venue": "Smoothie King, 3012 E Milton Ave",
+   "title": "Chorale Acadienne Presents: Christmas by Candlelight",
+   "start": "2026-12-01",
+   "venue": "St. Mary Mother of the Church",
+   "cats": [
+    "music"
+   ],
+   "url": "https://www.lafayettetravel.com/event/chorale-acadienne-presents%3a-christmas-by-candlelight/45834/",
+   "verify": null,
+   "source": "Lafayette Travel"
+  },
+  {
+   "title": "Lafayette Comedy presents MARIA BAMFORD",
+   "start": "2026-12-02",
+   "venue": "DoubleTree by Hilton Lafayette",
+   "cats": [
+    "music"
+   ],
+   "url": "https://www.lafayettetravel.com/event/lafayette-comedy-presents-maria-bamford/49717/",
+   "verify": null,
+   "source": "Lafayette Travel"
+  },
+  {
+   "title": "A Cajun Night Before Christmas",
+   "start": "2026-12-03",
+   "venue": "Heymann Center",
+   "cats": [
+    "music"
+   ],
+   "url": "https://www.lafayettetravel.com/event/a-cajun-night-before-christmas/48086/",
+   "verify": null,
+   "source": "Lafayette Travel"
+  },
+  {
+   "title": "Annual Christmas Party",
+   "start": "2026-12-03",
+   "venue": "The Lafayette Museum, Historic Home and Gardens",
+   "cats": [
+    "music"
+   ],
+   "url": "https://www.lafayettetravel.com/event/annual-christmas-party/36611/",
+   "verify": "The start time wasn't listed. Check the event page.",
+   "source": "Lafayette Travel"
+  },
+  {
+   "title": "Cocktail de Noel",
+   "start": "2026-12-05",
+   "venue": "Alliance Francaise Lafayette",
+   "cats": [
+    "food"
+   ],
+   "url": "https://www.lafayettetravel.com/event/cocktail-de-noel/49706/",
+   "verify": null,
+   "source": "Lafayette Travel"
+  },
+  {
+   "title": "Music Mosaic: A Year of Sound and Place - Amelia Powell and Luke Huval",
+   "start": "2026-12-05",
+   "venue": "Children's Museum of Acadiana",
+   "cats": [
+    "music"
+   ],
+   "url": "https://www.lafayettetravel.com/event/music-mosaic%3a-a-year-of-sound-and-place-amelia-powell-and-luke-huval/46457/",
+   "verify": null,
+   "source": "Lafayette Travel"
+  },
+  {
+   "title": "Christmas in Scott",
+   "start": "2026-12-06",
+   "venue": "City of Scott",
+   "cats": [
+    "music"
+   ],
+   "url": "https://www.lafayettetravel.com/event/christmas-in-scott/49478/",
+   "verify": null,
+   "source": "Lafayette Travel"
+  },
+  {
+   "title": "Toy Drive: American Factory Direct Furniture",
+   "start": "2026-12-07",
+   "venue": "American Factory Direct Furniture",
+   "cats": [
+    "volunteer"
+   ],
+   "url": "https://www.lafayettetravel.com/event/toy-drive%3a-american-factory-direct-furniture/49469/",
+   "verify": null,
+   "source": "Lafayette Travel"
+  },
+  {
+   "title": "Old Time Winter Traditions",
+   "start": "2026-12-08",
+   "venue": "Vermilionville Living History Museum & Folklife Park",
+   "cats": [
+    "music"
+   ],
+   "url": "https://www.lafayettetravel.com/event/old-time-winter-traditions/45999/",
+   "verify": null,
+   "source": "Lafayette Travel"
+  },
+  {
+   "title": "Merry Movie Night – Members & Legacy Circle",
+   "start": "2026-12-10T17:30",
+   "venue": "Lafayette",
+   "cats": [
+    "music"
+   ],
+   "url": "https://moncuspark.org/calendar-events/merry-movie-night/",
+   "verify": null,
+   "source": "Moncus Park"
+  },
+  {
+   "title": "Christmas at The Bayou Christmas Concert",
+   "start": "2026-12-11",
+   "venue": "The Bayou Church",
+   "cats": [
+    "music"
+   ],
+   "url": "https://www.lafayettetravel.com/event/christmas-at-the-bayou-christmas-concert/45864/",
+   "verify": null,
+   "source": "Lafayette Travel"
+  },
+  {
+   "title": "Lafayette Comedy presents BRIAN POSEHN",
+   "start": "2026-12-11",
+   "venue": "DoubleTree by Hilton Lafayette",
+   "cats": [
+    "music"
+   ],
+   "url": "https://www.lafayettetravel.com/event/lafayette-comedy-presents-brian-posehn/49718/",
+   "verify": null,
+   "source": "Lafayette Travel"
+  },
+  {
+   "title": "The Nutcracker",
+   "start": "2026-12-12",
+   "venue": "Heymann Center",
+   "cats": [
+    "music"
+   ],
+   "url": "https://www.lafayettetravel.com/event/the-nutcracker/45862/",
+   "verify": "The start time wasn't listed. Check the event page.",
+   "source": "Lafayette Travel"
+  },
+  {
+   "title": "Lafayette Farmers & Artisans Market",
+   "start": "2026-12-12T08:00",
+   "venue": "Moncus Park",
+   "cats": [
+    "food"
+   ],
+   "url": "https://moncuspark.org/calendar-events/farmersmarket/",
+   "verify": null,
+   "source": "Moncus Park"
+  },
+  {
+   "title": "The Champions Course 5K",
+   "start": "2026-12-13T09:00",
+   "venue": "Moncus Park",
+   "cats": [
+    "health"
+   ],
+   "url": "https://moncuspark.org/calendar-events/the-champions-course-5k/",
+   "verify": null,
+   "source": "Moncus Park"
+  },
+  {
+   "title": "Pack Walks at Moncus Park",
+   "start": "2026-12-14T18:00",
+   "venue": "Lafayette",
+   "cats": [
+    "health"
+   ],
+   "url": "https://moncuspark.org/calendar-events/pack-walks-summer-2026/",
+   "verify": null,
+   "source": "Moncus Park"
+  },
+  {
+   "title": "Marc Broussard",
+   "start": "2026-12-18",
+   "venue": "Grand Opera House of the South",
+   "cats": [
+    "music"
+   ],
+   "url": "https://www.lafayettetravel.com/event/marc-broussard/46290/",
+   "verify": null,
+   "source": "Lafayette Travel"
+  },
+  {
+   "title": "Lafayette Comedy presents SEAN PATTON",
+   "start": "2026-12-19",
+   "venue": "DoubleTree by Hilton Lafayette",
+   "cats": [
+    "music"
+   ],
+   "url": "https://www.lafayettetravel.com/event/lafayette-comedy-presents-sean-patton/49720/",
+   "verify": null,
+   "source": "Lafayette Travel"
+  },
+  {
+   "title": "The Creole Nutcracker",
+   "start": "2026-12-19",
+   "venue": "Heymann Center",
+   "cats": [
+    "music"
+   ],
+   "url": "https://www.lafayettetravel.com/event/the-creole-nutcracker/49095/",
+   "verify": null,
+   "source": "Lafayette Travel"
+  },
+  {
+   "title": "Cajun Country Run 2026 — Half Marathon, 10K, 5K & Fun Run",
+   "start": "2026-12-19T07:30",
+   "venue": "Acadiana Park",
+   "cats": [
+    "health"
+   ],
+   "url": "https://www.lafayettetravel.com/event/cajun-country-run-2026-%e2%80%94-half-marathon-10k-5k-%26-fun-run/49713/",
+   "verify": null,
+   "source": "Lafayette Travel"
+  },
+  {
+   "title": "Lafayette Farmers & Artisans Market",
+   "start": "2026-12-19T08:00",
+   "venue": "Moncus Park",
+   "cats": [
+    "food"
+   ],
+   "url": "https://moncuspark.org/calendar-events/farmersmarket/",
+   "verify": null,
+   "source": "Moncus Park"
+  },
+  {
+   "title": "Lafayette Farmers & Artisans Market",
+   "start": "2026-12-26T08:00",
+   "venue": "Moncus Park",
+   "cats": [
+    "food"
+   ],
+   "url": "https://moncuspark.org/calendar-events/farmersmarket/",
+   "verify": null,
+   "source": "Moncus Park"
+  },
+  {
+   "title": "Speedwork at the Track",
+   "start": "2026-12-29T17:00",
+   "venue": "UL Lafayette Track",
    "cats": [
     "health"
    ],
@@ -73,9 +316,32 @@
    "source": "Cajun Road Runners"
   }
  ],
- "gone": [],
+ "gone": [
+  {
+   "title": "Cajun Country Run (1/2 Marathon, 10k, 5k & Fun Run)",
+   "start": "2026-12-19T07:30",
+   "venue": "Lafayette",
+   "cats": [
+    "health"
+   ],
+   "url": "http://www.cajuncountry.run",
+   "verify": null,
+   "source": "My Mind is Racing"
+  }
+ ],
  "moved": [],
  "needs_check": [
+  {
+   "title": "Annual Christmas Party",
+   "start": "2026-12-03",
+   "venue": "The Lafayette Museum, Historic Home and Gardens",
+   "cats": [
+    "music"
+   ],
+   "url": "https://www.lafayettetravel.com/event/annual-christmas-party/36611/",
+   "verify": "The start time wasn't listed. Check the event page.",
+   "source": "Lafayette Travel"
+  },
   {
    "title": "WHOP BEZZY LIVE IN CONCERT!!!",
    "start": "2026-12-05",
@@ -86,6 +352,17 @@
    "url": "https://www.eventbrite.com/e/whop-bezzy-live-in-concert-tickets-2003309672157",
    "verify": "The start time wasn't listed. Check the event page.",
    "source": "Eventbrite"
+  },
+  {
+   "title": "The Nutcracker",
+   "start": "2026-12-12",
+   "venue": "Heymann Center",
+   "cats": [
+    "music"
+   ],
+   "url": "https://www.lafayettetravel.com/event/the-nutcracker/45862/",
+   "verify": "The start time wasn't listed. Check the event page.",
+   "source": "Lafayette Travel"
   },
   {
    "title": "Z-ro live in concert Christmas Night at Grant Street",

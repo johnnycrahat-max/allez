@@ -2,36 +2,6 @@
  "free:moncus": {
   "events": [
    {
-    "id": "fcbb5073e0a",
-    "cats": [
-     "health"
-    ],
-    "title": "Acadiana Heart Walk",
-    "start": "2026-11-14T15:00",
-    "venue": "Moncus Park",
-    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-    "desc": "*This is an externally produced event by American Heart Association.* Join us for the Acadiana Heart Walk in Lafayette on Saturday, November 14 Registration is now OPEN!- Learn more: ACADIANA HEART WALK 3:00 p.m. - Event opens 4:15 p.m.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/girls-on-the-run-2026-221/",
-    "end": "2026-11-14T19:00",
-    "free": true
-   },
-   {
-    "id": "ff6ce0fabf9",
-    "cats": [
-     "health"
-    ],
-    "title": "Bird Walk and Survey at Moncus Park",
-    "start": "2026-11-17T17:30",
-    "venue": "Lafayette",
-    "map": "Lafayette LA",
-    "desc": "Bird Walk & Survey Join Acadiana Master Naturalists for a guided evening walk through Moncus Park as we observe and survey local bird species in their natural habitat.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/bird-walk-and-survey-at-moncus-park-2/",
-    "end": "2026-11-17T18:30",
-    "free": true
-   },
-   {
     "id": "f129944abf3",
     "cats": [
      "food"
@@ -46,187 +16,6 @@
     "end": "2026-12-03T20:00",
     "free": true,
     "featured": true
-   },
-   {
-    "id": "fc754255838",
-    "cats": [
-     "volunteer"
-    ],
-    "title": "Conservation Club",
-    "start": "2026-11-03T17:30",
-    "venue": "Lafayette",
-    "map": "Lafayette LA",
-    "desc": "Conservation Club Get your hands dirty and make a real impact at Conservation Club, a hands-on volunteer program focused on caring for and restoring Moncus Park's natural spaces.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/conservation-club-fall-2026/",
-    "end": "2026-11-03T19:00",
-    "free": true
-   },
-   {
-    "id": "ff57cf8879f",
-    "cats": [
-     "food"
-    ],
-    "title": "Food Truck Friday : Fall Edition",
-    "start": "2026-11-06T11:00",
-    "venue": "Lafayette",
-    "map": "Lafayette LA",
-    "desc": "Food Truck Friday: Fall Edition Food Truck Friday is back at Moncus Park for a limited run this October and November! Every Friday, grab lunch from your favorite local food trucks, then stay awhile.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/food-truck-friday-fall-edition/",
-    "end": "2026-11-06T14:00",
-    "free": true
-   },
-   {
-    "id": "f23696aedfc",
-    "cats": [
-     "food"
-    ],
-    "title": "Food Truck Friday : Fall Edition",
-    "start": "2026-11-13T11:00",
-    "venue": "Lafayette",
-    "map": "Lafayette LA",
-    "desc": "Food Truck Friday: Fall Edition Food Truck Friday is back at Moncus Park for a limited run this October and November! Every Friday, grab lunch from your favorite local food trucks, then stay awhile.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/food-truck-friday-fall-edition/",
-    "end": "2026-11-13T14:00",
-    "free": true
-   },
-   {
-    "id": "f9184bc21ed",
-    "cats": [
-     "food"
-    ],
-    "title": "Food Truck Friday : Fall Edition",
-    "start": "2026-11-20T11:00",
-    "venue": "Lafayette",
-    "map": "Lafayette LA",
-    "desc": "Food Truck Friday: Fall Edition Food Truck Friday is back at Moncus Park for a limited run this October and November! Every Friday, grab lunch from your favorite local food trucks, then stay awhile.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/food-truck-friday-fall-edition/",
-    "end": "2026-11-20T14:00",
-    "free": true
-   },
-   {
-    "id": "f441ca12cc3",
-    "cats": [
-     "health"
-    ],
-    "title": "Girls on the Run 5K",
-    "start": "2026-11-15T12:45",
-    "venue": "Moncus Park",
-    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-    "desc": "*This is an externally produced event by Girls on the Run.* Join us for the Girls on the Run 5K in Lafayette on Sunday, November 15 Registration is now OPEN!- Learn more: GIRLS ON THE RUN 5K *Men, women, boys, and girls of all ages are invited to join us.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/girls-on-the-run-2026/",
-    "end": "2026-11-15T17:00",
-    "free": true
-   },
-   {
-    "id": "fdae8fffa3c",
-    "cats": [
-     "health"
-    ],
-    "title": "JPJ Memorial Turkey Trot",
-    "start": "2026-11-26T09:00",
-    "venue": "Moncus Park",
-    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-    "desc": "*This is an externally hosted event produced by JPJ Memorial.* Join us for the 5th Annual JPJ Memorial 1-mile Turkey Trot! The event will be held at 9am on Thanksgiving morning at Moncus Park in memory of Jean Paul Judice.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/jpj-memorial-turkey-trot-2026/",
-    "end": "2026-11-26T11:00",
-    "free": true,
-    "featured": true
-   },
-   {
-    "id": "fe9d3140bab",
-    "cats": [
-     "health"
-    ],
-    "title": "Kids Fitness with KidStrong",
-    "start": "2026-11-09T09:30",
-    "venue": "Moncus Park",
-    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-    "desc": "Kids Fitness with KidStrong at Moncus Park is a fun, high-energy pop-up designed to help kids build strength, confidence, and important life skills through movement and play.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/kids-fitness-with-kidstrong-fall-2026/",
-    "end": "2026-11-09T10:30",
-    "free": true
-   },
-   {
-    "id": "fec02046c70",
-    "cats": [
-     "food"
-    ],
-    "title": "Lafayette Farmers & Artisans Market",
-    "start": "2026-10-31T08:00",
-    "venue": "Moncus Park",
-    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-    "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/farmersmarket/",
-    "end": "2026-10-31T12:00",
-    "free": true
-   },
-   {
-    "id": "fd31e82972c",
-    "cats": [
-     "food"
-    ],
-    "title": "Lafayette Farmers & Artisans Market",
-    "start": "2026-11-07T08:00",
-    "venue": "Moncus Park",
-    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-    "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/farmersmarket/",
-    "end": "2026-11-07T12:00",
-    "free": true
-   },
-   {
-    "id": "fd64e8940fc",
-    "cats": [
-     "food"
-    ],
-    "title": "Lafayette Farmers & Artisans Market",
-    "start": "2026-11-14T08:00",
-    "venue": "Moncus Park",
-    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-    "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/farmersmarket/",
-    "end": "2026-11-14T12:00",
-    "free": true
-   },
-   {
-    "id": "fd394af8fbe",
-    "cats": [
-     "food"
-    ],
-    "title": "Lafayette Farmers & Artisans Market",
-    "start": "2026-11-21T08:00",
-    "venue": "Moncus Park",
-    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-    "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/farmersmarket/",
-    "end": "2026-11-21T12:00",
-    "free": true
-   },
-   {
-    "id": "f6e924b6155",
-    "cats": [
-     "food"
-    ],
-    "title": "Lafayette Farmers & Artisans Market",
-    "start": "2026-11-28T08:00",
-    "venue": "Moncus Park",
-    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-    "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/farmersmarket/",
-    "end": "2026-11-28T12:00",
-    "free": true
    },
    {
     "id": "fc1f51cae5f",
@@ -244,277 +33,112 @@
     "free": true
    },
    {
-    "id": "fe32da476e6",
+    "id": "f940c290c4a",
+    "cats": [
+     "food"
+    ],
+    "title": "Lafayette Farmers & Artisans Market",
+    "start": "2026-12-12T08:00",
+    "venue": "Moncus Park",
+    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
+    "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
+    "source": "Moncus Park",
+    "url": "https://moncuspark.org/calendar-events/farmersmarket/",
+    "end": "2026-12-12T12:00",
+    "free": true
+   },
+   {
+    "id": "f82d4e2b918",
+    "cats": [
+     "food"
+    ],
+    "title": "Lafayette Farmers & Artisans Market",
+    "start": "2026-12-19T08:00",
+    "venue": "Moncus Park",
+    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
+    "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
+    "source": "Moncus Park",
+    "url": "https://moncuspark.org/calendar-events/farmersmarket/",
+    "end": "2026-12-19T12:00",
+    "free": true
+   },
+   {
+    "id": "f812db51bc6",
+    "cats": [
+     "food"
+    ],
+    "title": "Lafayette Farmers & Artisans Market",
+    "start": "2026-12-26T08:00",
+    "venue": "Moncus Park",
+    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
+    "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
+    "source": "Moncus Park",
+    "url": "https://moncuspark.org/calendar-events/farmersmarket/",
+    "end": "2026-12-26T12:00",
+    "free": true
+   },
+   {
+    "id": "f8a82340bec",
+    "cats": [
+     "food"
+    ],
+    "title": "Lafayette Farmers & Artisans Market",
+    "start": "2027-01-02T08:00",
+    "venue": "Moncus Park",
+    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
+    "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
+    "source": "Moncus Park",
+    "url": "https://moncuspark.org/calendar-events/farmersmarket/",
+    "end": "2027-01-02T12:00",
+    "free": true
+   },
+   {
+    "id": "f9170b8ddb9",
     "cats": [
      "music"
     ],
-    "title": "Language Café",
-    "start": "2026-11-19T18:00",
+    "title": "Merry Movie Night – Members & Legacy Circle",
+    "start": "2026-12-10T17:30",
     "venue": "Lafayette",
     "map": "Lafayette LA",
-    "desc": "Step into something global right here in Lafayette! Language Café is a dynamic monthly gathering where language, culture, and community come together in an energetic, welcoming atmosphere.",
+    "desc": "Merry Movie Night Thursday, Dec. 10 | 5:30 to 8 PM | Doerle Pavilion Our annual member appreciation night is getting festive!",
     "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/language-cafe/",
-    "end": "2026-11-19T19:00",
+    "url": "https://moncuspark.org/calendar-events/merry-movie-night/",
+    "end": "2026-12-10T20:00",
     "free": true
    },
    {
-    "id": "f15f67a86d5",
-    "cats": [
-     "music"
-    ],
-    "title": "Louisiana Grass Roots Screening",
-    "start": "2026-11-10T17:30",
-    "venue": "Lafayette",
-    "map": "Lafayette LA",
-    "desc": "Join us for a screening of Louisiana Grass Roots, a short documentary telling the story of Louisiana's forgotten prairie lands.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/louisiana-grass-roots-screening-fall2026/",
-    "end": "2026-11-10T18:30",
-    "free": true
-   },
-   {
-    "id": "fe9d4b423ae",
-    "cats": [
-     "health"
-    ],
-    "title": "Mom Walks",
-    "start": "2026-10-28T09:30",
-    "venue": "Moncus Park",
-    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-    "desc": "Join us for Mom Walks, a weekly gathering that brings moms together to enjoy movement, conversation, and fresh air in the heart of Moncus Park, presented by Lafayette Pediatric Dentistry.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/momwalks2026/",
-    "end": "2026-10-28T10:30",
-    "free": true
-   },
-   {
-    "id": "f2ab8ffa2e0",
-    "cats": [
-     "health"
-    ],
-    "title": "Mom Walks",
-    "start": "2026-11-04T09:30",
-    "venue": "Moncus Park",
-    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-    "desc": "Join us for Mom Walks, a weekly gathering that brings moms together to enjoy movement, conversation, and fresh air in the heart of Moncus Park, presented by Lafayette Pediatric Dentistry.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/momwalks2026/",
-    "end": "2026-11-04T10:30",
-    "free": true
-   },
-   {
-    "id": "fee452b5b2b",
-    "cats": [
-     "health"
-    ],
-    "title": "Mom Walks",
-    "start": "2026-11-11T09:30",
-    "venue": "Moncus Park",
-    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-    "desc": "Join us for Mom Walks, a weekly gathering that brings moms together to enjoy movement, conversation, and fresh air in the heart of Moncus Park, presented by Lafayette Pediatric Dentistry.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/momwalks2026/",
-    "end": "2026-11-11T10:30",
-    "free": true
-   },
-   {
-    "id": "f2157b91006",
-    "cats": [
-     "health"
-    ],
-    "title": "Mom Walks",
-    "start": "2026-11-18T09:30",
-    "venue": "Moncus Park",
-    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-    "desc": "Join us for Mom Walks, a weekly gathering that brings moms together to enjoy movement, conversation, and fresh air in the heart of Moncus Park, presented by Lafayette Pediatric Dentistry.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/momwalks2026/",
-    "end": "2026-11-18T10:30",
-    "free": true
-   },
-   {
-    "id": "faca0718c48",
-    "cats": [
-     "health"
-    ],
-    "title": "Night Hike",
-    "start": "2026-11-24T17:30",
-    "venue": "Moncus Park",
-    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-    "desc": "Night Hike is a guided evening walk through Moncus Park after dark, led by our Conservation Team. As the Park transforms after sunset, guides point out the nocturnal wildlife and sounds that come alive once the sun goes down.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/night-hike-fall-2026/",
-    "end": "2026-11-24T18:30",
-    "free": true
-   },
-   {
-    "id": "f34db6f4ec1",
+    "id": "fb5cb85b11a",
     "cats": [
      "health"
     ],
     "title": "Pack Walks at Moncus Park",
-    "start": "2026-11-09T18:00",
+    "start": "2026-12-14T18:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Pack Walks at Moncus Park Grab the leash and bring your best friend out for Pack Walks, a free themed evening walk series where dogs and their humans get to connect, move, and be part of the pack.",
     "source": "Moncus Park",
     "url": "https://moncuspark.org/calendar-events/pack-walks-summer-2026/",
-    "end": "2026-11-09T19:00",
+    "end": "2026-12-14T19:00",
     "free": true
    },
    {
-    "id": "f1ced8329b0",
+    "id": "fb550c9b986",
     "cats": [
      "health"
     ],
-    "title": "Pilates at the Park with Club Pilates",
-    "start": "2026-10-26T18:00",
+    "title": "The Champions Course 5K",
+    "start": "2026-12-13T09:00",
     "venue": "Moncus Park",
     "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-    "desc": "Roll out your mat and join us for a free outdoor Pilates class at Moncus Park, led by the team at Club Pilates! Whether you are a seasoned pro or trying it for the very first time, this is a welcoming and fun experience for all ages and all fitness levels.",
+    "desc": "🏃‍♀️ RUN WHERE THE CHAMPIONS RAN! 🏃‍♂️ The day after some of the country’s best young runners compete for national titles at Moncus Park, it’s YOUR turn to take on the course!",
     "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/pilates-at-the-park-fall-2026/",
-    "end": "2026-10-26T19:00",
-    "free": true
-   },
-   {
-    "id": "fc415e71c9b",
-    "cats": [
-     "health"
-    ],
-    "title": "Sound Bath",
-    "start": "2026-11-16T18:00",
-    "venue": "Lafayette",
-    "map": "Lafayette LA",
-    "desc": "Step into deep relaxation with an immersive Sound Bath at the Kergan Meditation Garden. This restorative session uses soothing sound frequencies, gentle vibrations, and mindful stillness to help quiet the mind, release stress, and restore balance to the body.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/sound-bath/",
-    "end": "2026-11-16T19:00",
-    "free": true
-   },
-   {
-    "id": "f8859cd7453",
-    "cats": [
-     "health"
-    ],
-    "title": "Trail Trek",
-    "start": "2026-10-27T17:30",
-    "venue": "Lafayette",
-    "map": "Lafayette LA",
-    "desc": "Trail Trek is a guided walk through Moncus Park's woodland trails, led by our Conservation Team. Along the way, guides point out native trees, wildlife, and seasonal change while sharing why these wooded trails matter to the Park's ecosystem.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/trail-trek-fall-2026/",
-    "end": "2026-10-27T18:30",
-    "free": true
-   },
-   {
-    "id": "ffb3be1bc9a",
-    "cats": [
-     "health"
-    ],
-    "title": "Tunnels to Towers 5K",
-    "start": "2026-11-08T08:00",
-    "venue": "Moncus Park",
-    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-    "desc": "This is an externally hosted event. What is a Tunnel To Towers Run & Walk?",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/tunnels-to-towers-5k-2026/",
-    "end": "2026-11-08T11:00",
-    "free": true
-   },
-   {
-    "id": "fd211384952",
-    "cats": [
-     "health"
-    ],
-    "title": "Yoga in the Park",
-    "start": "2026-10-28T18:00",
-    "venue": "Location Name",
-    "map": "Location Name Lafayette LA",
-    "desc": "Join us for Yoga in the Park, part of the \"Fit For All\" series presented by Louisiana Orthopaedic Specialists & Orthopedic Urgent Care. Every Wednesday at 6:00 PM, unroll your mat and unwind with a free community yoga session at Moncus Park.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/yoga2026/",
-    "end": "2026-10-28T19:00",
-    "free": true
-   },
-   {
-    "id": "f15f98d7d72",
-    "cats": [
-     "health"
-    ],
-    "title": "Yoga in the Park",
-    "start": "2026-11-04T18:00",
-    "venue": "Location Name",
-    "map": "Location Name Lafayette LA",
-    "desc": "Join us for Yoga in the Park, part of the \"Fit For All\" series presented by Louisiana Orthopaedic Specialists & Orthopedic Urgent Care. Every Wednesday at 6:00 PM, unroll your mat and unwind with a free community yoga session at Moncus Park.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/yoga2026/",
-    "end": "2026-11-04T19:00",
-    "free": true
-   },
-   {
-    "id": "fc96ecfcdc4",
-    "cats": [
-     "health"
-    ],
-    "title": "Yoga in the Park",
-    "start": "2026-11-11T18:00",
-    "venue": "Location Name",
-    "map": "Location Name Lafayette LA",
-    "desc": "Join us for Yoga in the Park, part of the \"Fit For All\" series presented by Louisiana Orthopaedic Specialists & Orthopedic Urgent Care. Every Wednesday at 6:00 PM, unroll your mat and unwind with a free community yoga session at Moncus Park.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/yoga2026/",
-    "end": "2026-11-11T19:00",
-    "free": true
-   },
-   {
-    "id": "ff31e98b2e8",
-    "cats": [
-     "health"
-    ],
-    "title": "Yoga in the Park",
-    "start": "2026-11-18T18:00",
-    "venue": "Location Name",
-    "map": "Location Name Lafayette LA",
-    "desc": "Join us for Yoga in the Park, part of the \"Fit For All\" series presented by Louisiana Orthopaedic Specialists & Orthopedic Urgent Care. Every Wednesday at 6:00 PM, unroll your mat and unwind with a free community yoga session at Moncus Park.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/yoga2026/",
-    "end": "2026-11-18T19:00",
-    "free": true
-   },
-   {
-    "id": "f997d486674",
-    "cats": [
-     "health"
-    ],
-    "title": "Yoga in the Park",
-    "start": "2026-11-25T18:00",
-    "venue": "Location Name",
-    "map": "Location Name Lafayette LA",
-    "desc": "Join us for Yoga in the Park, part of the \"Fit For All\" series presented by Louisiana Orthopaedic Specialists & Orthopedic Urgent Care. Every Wednesday at 6:00 PM, unroll your mat and unwind with a free community yoga session at Moncus Park.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/yoga2026/",
-    "end": "2026-11-25T19:00",
-    "free": true
-   },
-   {
-    "id": "f29fedc43f9",
-    "cats": [
-     "health"
-    ],
-    "title": "Zumba in the Park",
-    "start": "2026-11-13T18:00",
-    "venue": "Lafayette",
-    "map": "Lafayette LA",
-    "desc": "Zumba is a high-energy dance fitness class led by Erin Richard of Zumba Fitness, built around Latin and international rhythms. Move and shake to the beat while working in cardio, coordination, balance, and full-body movement, no dance experience required.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/zumba-in-the-park/",
-    "end": "2026-11-13T19:00",
+    "url": "https://moncuspark.org/calendar-events/the-champions-course-5k/",
+    "end": "2026-12-13T13:00",
     "free": true
    }
   ],
-  "read_on": "2026-11-30"
+  "read_on": "2026-12-01"
  },
  "free:downtown": {
   "events": [
@@ -635,40 +259,10 @@
     "endDate": "2027-05-02"
    }
   ],
-  "read_on": "2026-11-30"
+  "read_on": "2026-12-01"
  },
  "free:aca": {
   "events": [
-   {
-    "id": "fa457a1efa6",
-    "cats": [
-     "music"
-    ],
-    "title": "Artist Round Up: Abbeville Art Swap",
-    "start": "2026-11-03T18:00",
-    "venue": "Abbeville Cultural & Historic Center",
-    "map": "200 N Magdalen Square #4645, Abbeville, Louisiana Lafayette LA",
-    "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
-    "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/events/abbeville-artist-round-up/?occurrence=2026-11-03",
-    "end": "2026-11-03T20:00",
-    "free": true
-   },
-   {
-    "id": "f629377d1ef",
-    "cats": [
-     "music"
-    ],
-    "title": "Artist Round Up: Collaging, Flyer Making, and the Community Zine",
-    "start": "2026-11-18T18:00",
-    "venue": "Acadiana Center for the Arts",
-    "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
-    "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
-    "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/events/community-zine/?occurrence=2026-11-18",
-    "end": "2026-11-18T20:00",
-    "free": true
-   },
    {
     "id": "f06e2c57a34",
     "cats": [
@@ -745,33 +339,18 @@
     "price": "$35"
    },
    {
-    "id": "f586d011e44",
-    "cats": [
-     "music"
-    ],
-    "title": "Creative Acadiana: Demystifying Augmented Reality with Francis Pavy",
-    "start": "2026-11-11T17:30",
-    "venue": "Acadiana Center for the Arts",
-    "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
-    "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
-    "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/events/demystifying-augmented-reality/?occurrence=2026-11-11",
-    "end": "2026-11-11T19:30",
-    "free": true
-   },
-   {
-    "id": "f3367ff5557",
+    "id": "f1662b4aa0f",
     "cats": [
      "music"
     ],
     "title": "Kate Gordon: Tender Terrain",
-    "start": "2026-11-30T09:00",
+    "start": "2026-12-01T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-11-30",
-    "end": "2026-11-30T17:00",
+    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-01",
+    "end": "2026-12-01T17:00",
     "free": true
    },
    {
@@ -788,36 +367,6 @@
     "url": "https://acadianacenterforthearts.org/events/lisa-leblanc/?occurrence=2027-03-18",
     "end": "2027-03-18T21:30",
     "price": "$45"
-   },
-   {
-    "id": "fde2b10fb24",
-    "cats": [
-     "music"
-    ],
-    "title": "Paul Thorn Band",
-    "start": "2026-11-12T19:30",
-    "venue": "Acadiana Center for the Arts - James Devin Moncus Theater",
-    "map": "101 W. Vermilion Street Lafayette LA",
-    "desc": "[et_pb_section fb_built=\"1\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\" global_colors_info=\"{}\"][et_pb_column type=\"4_4\"…",
-    "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/events/paul-thorn-band-2/?occurrence=2026-11-12",
-    "end": "2026-11-12T21:45",
-    "free": true
-   },
-   {
-    "id": "fee5c52d878",
-    "cats": [
-     "music"
-    ],
-    "title": "Pelican Ball 2026",
-    "start": "2026-11-06T18:30",
-    "venue": "Acadiana Center for the Arts",
-    "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
-    "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.27.4\" global_colors_info=\"{}\"][et_pb_row _builder_version=\"4.27.6\" _module_preset=\"default\" global_colors_info=\"{}\"][et_pb_column type=\"4_4\" _builder_version=\"4.27.6\"…",
-    "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/whats-happening/special-events/pelican-ball/?occurrence=2026-11-06",
-    "end": "2026-11-06T22:00",
-    "price": "$125"
    },
    {
     "id": "f7e441a745e",
@@ -850,23 +399,6 @@
     "price": "$45"
    },
    {
-    "id": "fe04ba4800b",
-    "cats": [
-     "music"
-    ],
-    "title": "Southern Screen Festival | 16th Annual",
-    "start": "2026-11-19",
-    "venue": "Acadiana Center for the Arts",
-    "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
-    "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
-    "source": "Acadiana Center for the Arts",
-    "url": "https://www.southernscreen.org/attend?occurrence=2026-11-19",
-    "allDay": true,
-    "free": true,
-    "featured": true,
-    "endDate": "2026-11-22"
-   },
-   {
     "id": "f83726d3e76",
     "cats": [
      "music"
@@ -895,53 +427,25 @@
     "url": "https://acadianacenterforthearts.org/events/the-cox-family/?occurrence=2027-04-08",
     "end": "2027-04-08T21:30",
     "price": "$45"
-   },
-   {
-    "id": "f5297db9463",
-    "cats": [
-     "music"
-    ],
-    "title": "Twenty Years of Valcour Records",
-    "start": "2026-11-19T19:30",
-    "venue": "Acadiana Center for the Arts - James Devin Moncus Theater",
-    "map": "101 W. Vermilion Street Lafayette LA",
-    "desc": "[et_pb_section fb_built=\"1\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\" custom_margin=\"|auto|5px|auto||\"…",
-    "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/events/twenty-years-of-valcour-records/?occurrence=2026-11-19",
-    "end": "2026-11-19T21:30",
-    "price": "$40"
    }
   ],
-  "read_on": "2026-11-30"
+  "read_on": "2026-12-01"
  },
  "free:hilliard": {
   "events": [
    {
-    "id": "f47f80d485a",
+    "id": "fdfd81f8a97",
     "cats": [
      "music"
     ],
-    "title": "Artist Tour with Curtis Patterson + Melissa Messina",
-    "start": "2026-11-19T12:00",
+    "title": "Bienvenu Lecture Series: Dorothea Lange",
+    "start": "2027-01-21T17:00",
     "venue": "Hilliard Art Museum",
     "map": "710 E St Mary Blvd Lafayette LA",
-    "desc": "Artist Curtis Patterson and Curator of Exhibition Melissa Messina will lead a tour of the exhibition. Experience Persistent Vision through the perspectives of artist Curtis Patterson and curator Melissa Messina.",
+    "desc": "Join the Hilliard Art Museum for the 2026 John B. Bienvenu Lecture, a deep dive into the legacy of photographer Dorothea Lange, one of the greatest 20th century photographers, whose work is featured in the exhibition Century in Focus: 20th Century Photography…",
     "source": "Hilliard Art Museum",
-    "url": "https://hilliardartmuseum.org/event/artist-tour-with-curtis-patterson-melissa-messina/",
-    "end": "2026-11-19T13:00"
-   },
-   {
-    "id": "ffaa8284920",
-    "cats": [
-     "music"
-    ],
-    "title": "Create & Play Café",
-    "start": "2026-11-14T10:00",
-    "venue": "Lafayette",
-    "map": "Lafayette LA",
-    "desc": "A monthly hands-on creative activity for kids ages 4 and up! \\n",
-    "source": "Hilliard Art Museum",
-    "url": "https://hilliardartmuseum.org/event/create-play-cafe-2-7/2026-11-14/"
+    "url": "https://hilliardartmuseum.org/event/bienvenu-lecture-series-dorothea-lange/",
+    "end": "2027-01-21T18:30"
    },
    {
     "id": "f3a1886f884",
@@ -957,18 +461,17 @@
     "url": "https://hilliardartmuseum.org/event/create-play-cafe-2-7/2026-12-12/"
    },
    {
-    "id": "f9e7cfd360a",
+    "id": "fb8424f3dbd",
     "cats": [
      "music"
     ],
-    "title": "Cross Currents: Improvised Truths — Curtis Patterson and the Jazz of Form",
-    "start": "2026-11-18T17:00",
-    "venue": "Hilliard Art Museum",
-    "map": "710 E St Mary Blvd Lafayette LA",
-    "desc": "Join us for Improvised Truths: Curtis Patterson and the Jazz of Form, the latest iteration of Cross Currents, a series using visual art as a catalyst for interdisciplinary dialogue, as we explore how Patterson’s bronze and steel sculptures channel the…",
+    "title": "Create & Play Café",
+    "start": "2027-01-09T10:00",
+    "venue": "Lafayette",
+    "map": "Lafayette LA",
+    "desc": "A monthly hands-on creative activity for kids ages 4 and up! \\n",
     "source": "Hilliard Art Museum",
-    "url": "https://hilliardartmuseum.org/event/cross-currents-improvised-truths-curtis-patterson-and-the-jazz-of-form/",
-    "end": "2026-11-18T19:00"
+    "url": "https://hilliardartmuseum.org/event/create-play-cafe-2-7/2027-01-09/"
    },
    {
     "id": "fce89e9c4e7",
@@ -997,26 +500,143 @@
     "source": "Hilliard Art Museum",
     "url": "https://hilliardartmuseum.org/event/museum-makers-exploring-cyanotype-through-nature/",
     "end": "2026-12-02T20:00"
-   },
-   {
-    "id": "fcbf17158a5",
-    "cats": [
-     "music"
-    ],
-    "title": "Museum Makers: Exploring Cyanotype Through Nature",
-    "start": "2026-12-02T17:00",
-    "venue": "Hilliard Art Museum",
-    "map": "710 E St Mary Blvd Lafayette LA",
-    "desc": "Explore cyanotype, a historic photographic process distinguished by its rich blue tones, in a hands-on workshop with artist Jeni Battaglia Guidry.",
-    "source": "Hilliard Art Museum",
-    "url": "https://hilliardartmuseum.org/event/museum-makers-exploring-cyanotype-through-nature/",
-    "end": "2026-12-02T20:00"
    }
   ],
-  "read_on": "2026-11-30"
+  "read_on": "2026-12-01"
  },
  "free:lafayette_travel": {
   "events": [
+   {
+    "id": "f4570cfd96e",
+    "cats": [
+     "music"
+    ],
+    "title": "A Cajun Night Before Christmas",
+    "start": "2026-12-03",
+    "venue": "Heymann Center",
+    "map": "Heymann Center Lafayette LA",
+    "desc": "A CAJUN NIGHT BEFORE CHRISTMAS SIGNATURE SERIES THURSDAY, DECEMBER 3, 2026 | 7:00 PM Matthew Kraemer, Conductor Lost Bayou Ramblers, Guest Artists...",
+    "source": "Lafayette Travel",
+    "url": "https://www.lafayettetravel.com/event/a-cajun-night-before-christmas/48086/",
+    "allDay": true
+   },
+   {
+    "id": "f28ef9937eb",
+    "cats": [
+     "music"
+    ],
+    "title": "Annual Christmas Party",
+    "start": "2026-12-03",
+    "venue": "The Lafayette Museum, Historic Home and Gardens",
+    "map": "The Lafayette Museum, Historic Home and Gardens Lafayette LA",
+    "desc": "Join the Lafayette Museum for its annual kick-off of the holiday season. Call the museum for ticket information. 337-234-2208",
+    "source": "Lafayette Travel",
+    "url": "https://www.lafayettetravel.com/event/annual-christmas-party/36611/",
+    "allDay": true,
+    "verify": "The start time wasn't listed. Check the event page."
+   },
+   {
+    "id": "fdf46437b18",
+    "cats": [
+     "health"
+    ],
+    "title": "Cajun Country Run 2026 — Half Marathon, 10K, 5K & Fun Run",
+    "venue": "Acadiana Park",
+    "map": "Acadiana Park Lafayette LA",
+    "desc": "Acadiana's oldest half marathon. USATF-certified all-road half marathon (single loop), plus 10K and 5K on road or trail and a 1-mile fun run at...",
+    "source": "Lafayette Travel",
+    "url": "https://www.lafayettetravel.com/event/cajun-country-run-2026-%e2%80%94-half-marathon-10k-5k-%26-fun-run/49713/",
+    "featured": true,
+    "start": "2026-12-19T07:30"
+   },
+   {
+    "id": "f9dae900771",
+    "cats": [
+     "music"
+    ],
+    "title": "Chorale Acadienne Presents: Christmas by Candlelight",
+    "start": "2026-12-01",
+    "venue": "St. Mary Mother of the Church",
+    "map": "St. Mary Mother of the Church Lafayette LA",
+    "desc": "Join Chorale Acadienne for Christmas by Candlelight, two beautiful evenings of music and merriment at St. Mary Catholic Church in Lafayette, Louisiana...",
+    "source": "Lafayette Travel",
+    "url": "https://www.lafayettetravel.com/event/chorale-acadienne-presents%3a-christmas-by-candlelight/45834/",
+    "allDay": true,
+    "endDate": "2026-12-04"
+   },
+   {
+    "id": "fa6f7d0f301",
+    "cats": [
+     "music"
+    ],
+    "title": "Christmas Tour of Homes",
+    "start": "2019-12-01",
+    "venue": "Duchamp Opera House",
+    "map": "Duchamp Opera House St. Martinville LA",
+    "desc": "St. Martinville's Garden Club hosts an annual Tour of Homes, which includes several local historic and modern homes, along with a local business,...",
+    "source": "Lafayette Travel",
+    "url": "https://www.lafayettetravel.com/event/christmas-tour-of-homes/22191/",
+    "allDay": true,
+    "verify": "The start time wasn't listed. Check the event page."
+   },
+   {
+    "id": "f46defdc32c",
+    "cats": [
+     "music"
+    ],
+    "title": "Christmas at The Bayou Christmas Concert",
+    "start": "2026-12-11",
+    "venue": "The Bayou Church",
+    "map": "The Bayou Church Lafayette LA",
+    "desc": "Christmas at The Bayou We invite you to join us for any of the following opportunities for you, your family, and friends to connect, find meaning, and...",
+    "source": "Lafayette Travel",
+    "url": "https://www.lafayettetravel.com/event/christmas-at-the-bayou-christmas-concert/45864/",
+    "allDay": true,
+    "endDate": "2026-12-13"
+   },
+   {
+    "id": "fa622181a4d",
+    "cats": [
+     "music"
+    ],
+    "title": "Christmas in Scott",
+    "start": "2026-12-06",
+    "venue": "City of Scott",
+    "map": "City of Scott Scott LA",
+    "desc": "Christmas in Scott Annual Event Sunday, December 6, 2026 2:30pm to 5:30pm Pictures with Santa, Hayrides, Face Painting, Giveaways, Christmas Movie,...",
+    "source": "Lafayette Travel",
+    "url": "https://www.lafayettetravel.com/event/christmas-in-scott/49478/",
+    "allDay": true
+   },
+   {
+    "id": "fdbd5d07efd",
+    "cats": [
+     "food"
+    ],
+    "title": "Cocktail de Noel",
+    "start": "2026-12-05",
+    "venue": "Alliance Francaise Lafayette",
+    "map": "Alliance Francaise Lafayette Lafayette LA",
+    "desc": "Come celebrate the holiday season with a warm and festive evening! 📅 Date: Saturday, December 5, 2026 ⏰ Time: 6:00 PM – 8:00 PM 📍 Location: Centre...",
+    "source": "Lafayette Travel",
+    "url": "https://www.lafayettetravel.com/event/cocktail-de-noel/49706/",
+    "allDay": true
+   },
+   {
+    "id": "f4110c7f3f7",
+    "cats": [
+     "music"
+    ],
+    "title": "Festival of Lights",
+    "start": "2026-12-04",
+    "venue": "Oil Center Association",
+    "map": "Oil Center Association Lafayette LA",
+    "desc": "Festival of Lights in the Oil Center, Presented by Heymann Holdings! Celebrate the holiday season with festive lights, family fun, and a little...",
+    "source": "Lafayette Travel",
+    "url": "https://www.lafayettetravel.com/event/festival-of-lights/47711/",
+    "allDay": true,
+    "featured": true
+   },
    {
     "id": "f0ee975695a",
     "cats": [
@@ -1029,21 +649,6 @@
     "desc": "Connecting tribes one table at a time. Together we share and learn about indigenous heritage. Hosted by Clovis \"Joe\" Billiot, Debra Cooper Billiot,...",
     "source": "Lafayette Travel",
     "url": "https://www.lafayettetravel.com/event/indigenous-heritage-table/35694/",
-    "allDay": true,
-    "verify": "The start time wasn't listed. Check the event page."
-   },
-   {
-    "id": "f9cb616e6ee",
-    "cats": [
-     "music"
-    ],
-    "title": "Indigenous Peoples Culture Day",
-    "start": "2025-11-15",
-    "venue": "Vermilionville Living History Museum & Folklife Park",
-    "map": "Vermilionville Living History Museum & Folklife Park Lafayette LA",
-    "desc": "Join us at Vermilionville for Indigenous Peoples' Culture Day (formerly Native American Culture Day). Bring the whole family for a day of cultural...",
-    "source": "Lafayette Travel",
-    "url": "https://www.lafayettetravel.com/event/indigenous-peoples-culture-day/39911/",
     "allDay": true,
     "verify": "The start time wasn't listed. Check the event page."
    },
@@ -1063,6 +668,91 @@
     "verify": "The start time wasn't listed. Check the event page."
    },
    {
+    "id": "fbde458b2bb",
+    "cats": [
+     "music"
+    ],
+    "title": "Lafayette Comedy presents BRIAN POSEHN",
+    "start": "2026-12-11",
+    "venue": "DoubleTree by Hilton Lafayette",
+    "map": "DoubleTree by Hilton Lafayette Lafayette LA",
+    "desc": "Lafayette Comedy presents the return of BRIAN POSEHN (as seen on Mandalorian, Just Shoot Me, Seinfeld, The Big Bang Theory) on FRIDAY, DECEMBER 11th...",
+    "source": "Lafayette Travel",
+    "url": "https://www.lafayettetravel.com/event/lafayette-comedy-presents-brian-posehn/49718/",
+    "allDay": true
+   },
+   {
+    "id": "f35e007820c",
+    "cats": [
+     "music"
+    ],
+    "title": "Lafayette Comedy presents MARIA BAMFORD",
+    "start": "2026-12-02",
+    "venue": "DoubleTree by Hilton Lafayette",
+    "map": "DoubleTree by Hilton Lafayette Lafayette LA",
+    "desc": "Lafayette Comedy presents MARIA BAMFORD (Lady Dynamite, The Comedians of Comedy, Bob's Burgers) on Wednesday, Dec. 2 at 7:00 PM. Doors open at 6:30 PM...",
+    "source": "Lafayette Travel",
+    "url": "https://www.lafayettetravel.com/event/lafayette-comedy-presents-maria-bamford/49717/",
+    "allDay": true
+   },
+   {
+    "id": "f2560e0a3f6",
+    "cats": [
+     "music"
+    ],
+    "title": "Lafayette Comedy presents SEAN PATTON",
+    "start": "2026-12-19",
+    "venue": "DoubleTree by Hilton Lafayette",
+    "map": "DoubleTree by Hilton Lafayette Lafayette LA",
+    "desc": "Lafayette Comedy presents comedian SEAN PATTON (as seen on Peacock, FX's English Teacher, Late Night with Jimmy Fallon) at Club 337 on Saturday,...",
+    "source": "Lafayette Travel",
+    "url": "https://www.lafayettetravel.com/event/lafayette-comedy-presents-sean-patton/49720/",
+    "allDay": true
+   },
+   {
+    "id": "f7be281db14",
+    "cats": [
+     "music"
+    ],
+    "title": "Marc Broussard",
+    "start": "2026-12-18",
+    "venue": "Grand Opera House of the South",
+    "map": "Grand Opera House of the South Crowley LA",
+    "desc": "Crowley, LA 8PM - Doors open at 7PM 337-785-0440",
+    "source": "Lafayette Travel",
+    "url": "https://www.lafayettetravel.com/event/marc-broussard/46290/",
+    "allDay": true
+   },
+   {
+    "id": "fe7d7fdf5eb",
+    "cats": [
+     "music"
+    ],
+    "title": "Music Mosaic: A Year of Sound and Place - Amelia Powell and Luke Huval",
+    "start": "2026-12-05",
+    "venue": "Children's Museum of Acadiana",
+    "map": "Children's Museum of Acadiana Lafayette LA",
+    "desc": "This community-based arts initiative features monthly performances by local musicians, each representing a distinct musical genre rooted in...",
+    "source": "Lafayette Travel",
+    "url": "https://www.lafayettetravel.com/event/music-mosaic%3a-a-year-of-sound-and-place-amelia-powell-and-luke-huval/46457/",
+    "allDay": true
+   },
+   {
+    "id": "f788664834c",
+    "cats": [
+     "music"
+    ],
+    "title": "Old Time Winter Traditions",
+    "start": "2026-12-08",
+    "venue": "Vermilionville Living History Museum & Folklife Park",
+    "map": "Vermilionville Living History Museum & Folklife Park Lafayette LA",
+    "desc": "Vermilionville will be dressed up in Old-Time Holiday Style! Come and witness the arts and crafts of life back in the day in Acadiana—from candle...",
+    "source": "Lafayette Travel",
+    "url": "https://www.lafayettetravel.com/event/old-time-winter-traditions/45999/",
+    "allDay": true,
+    "endDate": "2026-12-20"
+   },
+   {
     "id": "f46e6d9ebb3",
     "cats": [
      "music"
@@ -1076,9 +766,68 @@
     "url": "https://www.lafayettetravel.com/event/second-saturday-artwalk/29297/",
     "allDay": true,
     "verify": "The start time wasn't listed. Check the event page."
+   },
+   {
+    "id": "fed225aba3a",
+    "cats": [
+     "music"
+    ],
+    "title": "St. Martinville Garden Club Christmas Tour of Homes",
+    "start": "2019-12-01",
+    "venue": "City of St. Martinville",
+    "map": "City of St. Martinville St. Martinville LA",
+    "desc": "Join St. Martinville's Garden Club for this special treat. Included are the Presbytere at St. Martin de Tours, 3 private homes and Thifty Way...",
+    "source": "Lafayette Travel",
+    "url": "https://www.lafayettetravel.com/event/st-martinville-garden-club-christmas-tour-of-homes/27898/",
+    "allDay": true,
+    "verify": "The start time wasn't listed. Check the event page."
+   },
+   {
+    "id": "f53242d9349",
+    "cats": [
+     "music"
+    ],
+    "title": "The Creole Nutcracker",
+    "start": "2026-12-19",
+    "venue": "Heymann Center",
+    "map": "Heymann Center Lafayette LA",
+    "desc": "THE CREOLE NUTCRACKER DECEMBER 19, 2026 7:00 PM The Creole Nutcracker puts a Louisiana twist on the 19th Century fairytale and immerses the audience...",
+    "source": "Lafayette Travel",
+    "url": "https://www.lafayettetravel.com/event/the-creole-nutcracker/49095/",
+    "allDay": true
+   },
+   {
+    "id": "f5a47d8af70",
+    "cats": [
+     "music"
+    ],
+    "title": "The Nutcracker",
+    "start": "2026-12-12",
+    "venue": "Heymann Center",
+    "map": "Heymann Center Lafayette LA",
+    "desc": "This full-length classical ballet in two acts features Lafayette Ballet Theatre professional company dancers, Principal guest artists from Pacific...",
+    "source": "Lafayette Travel",
+    "url": "https://www.lafayettetravel.com/event/the-nutcracker/45862/",
+    "allDay": true,
+    "verify": "The start time wasn't listed. Check the event page."
+   },
+   {
+    "id": "f6e824cf859",
+    "cats": [
+     "volunteer"
+    ],
+    "title": "Toy Drive: American Factory Direct Furniture",
+    "start": "2026-12-07",
+    "venue": "American Factory Direct Furniture",
+    "map": "American Factory Direct Furniture Lafayette LA",
+    "desc": "American Factory Direct Furniture is partnering with the Department of Children and Family Services this Holiday Season to serve the children of our...",
+    "source": "Lafayette Travel",
+    "url": "https://www.lafayettetravel.com/event/toy-drive%3a-american-factory-direct-furniture/49469/",
+    "allDay": true,
+    "endDate": "2026-12-11"
    }
   ],
-  "read_on": "2026-11-30"
+  "read_on": "2026-12-01"
  },
  "free:eventbrite": {
   "events": [
@@ -1474,19 +1223,6 @@
  "free:crrc": {
   "events": [
    {
-    "id": "f3d54e646bd",
-    "cats": [
-     "health"
-    ],
-    "title": "Smoothie Monday Run",
-    "start": "2026-11-30T18:30",
-    "venue": "Smoothie King, 3012 E Milton Ave",
-    "map": "Smoothie King 3012 E Milton Ave Youngsville LA",
-    "desc": "A 3.1-mile group run from Smoothie King in Youngsville. Every Monday.",
-    "source": "Cajun Road Runners",
-    "url": "https://cajunroadrunners.com/group-runs/"
-   },
-   {
     "id": "f1dc5479fb1",
     "cats": [
      "health"
@@ -1587,6 +1323,20 @@
     ],
     "title": "Speedwork at the Track",
     "start": "2026-12-22T17:00",
+    "venue": "UL Lafayette Track",
+    "map": "University of Louisiana at Lafayette track",
+    "desc": "The Cajun Road Runners Club's weekly track workout. Run any distance. Join the club through its RunSignup page.",
+    "source": "Cajun Road Runners",
+    "url": "https://cajunroadrunners.com/group-runs/",
+    "price": "Members only"
+   },
+   {
+    "id": "f55ec54324b",
+    "cats": [
+     "health"
+    ],
+    "title": "Speedwork at the Track",
+    "start": "2026-12-29T17:00",
     "venue": "UL Lafayette Track",
     "map": "University of Louisiana at Lafayette track",
     "desc": "The Cajun Road Runners Club's weekly track workout. Run any distance. Join the club through its RunSignup page.",
@@ -1803,7 +1553,7 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    }
   ],
-  "read_on": "2026-11-30"
+  "read_on": "2026-12-01"
  },
  "free:races": {
   "events": [
@@ -2076,6 +1826,6 @@
     "url": "https://runsignup.com/Race/LA/Lafayette/TheHubLafayetteRunwell5KWalkRun"
    }
   ],
-  "read_on": "2026-11-30"
+  "read_on": "2026-12-01"
  }
 }
