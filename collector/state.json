@@ -138,7 +138,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-01"
+  "read_on": "2026-12-02"
  },
  "free:downtown": {
   "events": [
@@ -259,7 +259,7 @@
     "endDate": "2027-05-02"
    }
   ],
-  "read_on": "2026-12-01"
+  "read_on": "2026-12-02"
  },
  "free:aca": {
   "events": [
@@ -339,18 +339,18 @@
     "price": "$35"
    },
    {
-    "id": "f1662b4aa0f",
+    "id": "ffa9c691077",
     "cats": [
      "music"
     ],
     "title": "Kate Gordon: Tender Terrain",
-    "start": "2026-12-01T09:00",
+    "start": "2026-12-02T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-01",
-    "end": "2026-12-01T17:00",
+    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-02",
+    "end": "2026-12-02T17:00",
     "free": true
    },
    {
@@ -429,7 +429,7 @@
     "price": "$45"
    }
   ],
-  "read_on": "2026-12-01"
+  "read_on": "2026-12-02"
  },
  "free:hilliard": {
   "events": [
@@ -456,7 +456,7 @@
     "start": "2026-12-12T10:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
-    "desc": "A monthly hands-on creative activity for kids ages 4 and up! \\n",
+    "desc": "A monthly hands-on creative activity for kids ages 4 and up!",
     "source": "Hilliard Art Museum",
     "url": "https://hilliardartmuseum.org/event/create-play-cafe-2-7/2026-12-12/"
    },
@@ -488,6 +488,34 @@
     "allDay": true
    },
    {
+    "id": "fce89e9c4e7",
+    "cats": [
+     "music"
+    ],
+    "title": "Hilliard Society Holiday Party",
+    "start": "2026-12-10",
+    "venue": "Hilliard Art Museum",
+    "map": "710 E St Mary Blvd Lafayette LA",
+    "desc": "Once a year, the Hilliard invites members of the Hilliard Society and Director’s Circle, the museum’s leading circle of support, to a festive evening in the galleries.",
+    "source": "Hilliard Art Museum",
+    "url": "https://hilliardartmuseum.org/event/hilliard-society-holiday-party-2/",
+    "allDay": true
+   },
+   {
+    "id": "fcbf17158a5",
+    "cats": [
+     "music"
+    ],
+    "title": "Museum Makers: Exploring Cyanotype Through Nature",
+    "start": "2026-12-02T17:00",
+    "venue": "Hilliard Art Museum",
+    "map": "710 E St Mary Blvd Lafayette LA",
+    "desc": "Explore cyanotype, a historic photographic process distinguished by its rich blue tones, in a hands-on workshop with artist Jeni Battaglia Guidry.",
+    "source": "Hilliard Art Museum",
+    "url": "https://hilliardartmuseum.org/event/museum-makers-exploring-cyanotype-through-nature/",
+    "end": "2026-12-02T20:00"
+   },
+   {
     "id": "fcbf17158a5",
     "cats": [
      "music"
@@ -502,7 +530,7 @@
     "end": "2026-12-02T20:00"
    }
   ],
-  "read_on": "2026-12-01"
+  "read_on": "2026-12-02"
  },
  "free:lafayette_travel": {
   "events": [
@@ -827,7 +855,7 @@
     "endDate": "2026-12-11"
    }
   ],
-  "read_on": "2026-12-01"
+  "read_on": "2026-12-02"
  },
  "free:eventbrite": {
   "events": [
@@ -1275,20 +1303,6 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    },
    {
-    "id": "f34bb6456cb",
-    "cats": [
-     "health"
-    ],
-    "title": "Speedwork at the Track",
-    "start": "2026-12-01T17:00",
-    "venue": "UL Lafayette Track",
-    "map": "University of Louisiana at Lafayette track",
-    "desc": "The Cajun Road Runners Club's weekly track workout. Run any distance. Join the club through its RunSignup page.",
-    "source": "Cajun Road Runners",
-    "url": "https://cajunroadrunners.com/group-runs/",
-    "price": "Members only"
-   },
-   {
     "id": "f56552521a4",
     "cats": [
      "health"
@@ -1390,6 +1404,19 @@
     ],
     "title": "Tap Room Wednesday Run",
     "start": "2026-12-23T18:00",
+    "venue": "The Tap Room, River Ranch",
+    "map": "The Tap Room River Ranch Lafayette LA",
+    "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
+    "source": "Cajun Road Runners",
+    "url": "https://cajunroadrunners.com/group-runs/"
+   },
+   {
+    "id": "f654ad59a60",
+    "cats": [
+     "health"
+    ],
+    "title": "Tap Room Wednesday Run",
+    "start": "2026-12-30T18:00",
     "venue": "The Tap Room, River Ranch",
     "map": "The Tap Room River Ranch Lafayette LA",
     "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
@@ -1553,7 +1580,7 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    }
   ],
-  "read_on": "2026-12-01"
+  "read_on": "2026-12-02"
  },
  "free:races": {
   "events": [
@@ -1826,6 +1853,6 @@
     "url": "https://runsignup.com/Race/LA/Lafayette/TheHubLafayetteRunwell5KWalkRun"
    }
   ],
-  "read_on": "2026-12-01"
+  "read_on": "2026-12-02"
  }
 }

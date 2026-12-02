@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-01T07:04-06:00",
- "today": "2026-12-01",
- "showThrough": "2026-12-29",
+ "updated": "2026-12-02T06:57-06:00",
+ "today": "2026-12-02",
+ "showThrough": "2026-12-30",
  "mode": "free",
  "sources": [
   {
@@ -26,7 +26,7 @@
    "name": "Hilliard Art Museum",
    "ok": true,
    "notes": [],
-   "events": 3
+   "events": 5
   },
   {
    "name": "Lafayette Travel",
@@ -74,20 +74,6 @@
    "url": "https://www.lafayettetravel.com/event/chorale-acadienne-presents%3a-christmas-by-candlelight/45834/",
    "allDay": true,
    "endDate": "2026-12-04"
-  },
-  {
-   "id": "f34bb6456cb",
-   "cats": [
-    "health"
-   ],
-   "title": "Speedwork at the Track",
-   "start": "2026-12-01T17:00",
-   "venue": "UL Lafayette Track",
-   "map": "University of Louisiana at Lafayette track",
-   "desc": "The Cajun Road Runners Club's weekly track workout. Run any distance. Join the club through its RunSignup page.",
-   "source": "Cajun Road Runners",
-   "url": "https://cajunroadrunners.com/group-runs/",
-   "price": "Members only"
   },
   {
    "id": "f35e007820c",
@@ -611,7 +597,7 @@
    "start": "2026-12-12T10:00",
    "venue": "Lafayette",
    "map": "Lafayette LA",
-   "desc": "A monthly hands-on creative activity for kids ages 4 and up! \\n",
+   "desc": "A monthly hands-on creative activity for kids ages 4 and up!",
    "source": "Hilliard Art Museum",
    "url": "https://hilliardartmuseum.org/event/create-play-cafe-2-7/2026-12-12/"
   },
@@ -1001,6 +987,19 @@
    "source": "Cajun Road Runners",
    "url": "https://cajunroadrunners.com/group-runs/",
    "price": "Members only"
+  },
+  {
+   "id": "f654ad59a60",
+   "cats": [
+    "health"
+   ],
+   "title": "Tap Room Wednesday Run",
+   "start": "2026-12-30T18:00",
+   "venue": "The Tap Room, River Ranch",
+   "map": "The Tap Room River Ranch Lafayette LA",
+   "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/"
   },
   {
    "id": "mo1",
