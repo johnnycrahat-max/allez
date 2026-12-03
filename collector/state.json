@@ -2,22 +2,6 @@
  "free:moncus": {
   "events": [
    {
-    "id": "f129944abf3",
-    "cats": [
-     "food"
-    ],
-    "title": "Christmas Market",
-    "start": "2026-12-03T16:00",
-    "venue": "Moncus Park",
-    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-    "desc": "Christmas Market 🎄 Thursday, Dec. 3 | 4 to 8 PM | Moncus Park Deck the halls (and your shopping bags)! The Lafayette Farmers & Artisans Market’s annual Christmas Market is back, and it’s the merriest night of the market year.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/christmas-market-2026/",
-    "end": "2026-12-03T20:00",
-    "free": true,
-    "featured": true
-   },
-   {
     "id": "fc1f51cae5f",
     "cats": [
      "food"
@@ -138,7 +122,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-02"
+  "read_on": "2026-12-03"
  },
  "free:downtown": {
   "events": [
@@ -259,7 +243,7 @@
     "endDate": "2027-05-02"
    }
   ],
-  "read_on": "2026-12-02"
+  "read_on": "2026-12-03"
  },
  "free:aca": {
   "events": [
@@ -339,18 +323,18 @@
     "price": "$35"
    },
    {
-    "id": "ffa9c691077",
+    "id": "fac3d8968ef",
     "cats": [
      "music"
     ],
     "title": "Kate Gordon: Tender Terrain",
-    "start": "2026-12-02T09:00",
+    "start": "2026-12-03T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-02",
-    "end": "2026-12-02T17:00",
+    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-03",
+    "end": "2026-12-03T17:00",
     "free": true
    },
    {
@@ -414,22 +398,22 @@
     "price": "$35"
    },
    {
-    "id": "fd17a139383",
+    "id": "fad9e93a524",
     "cats": [
      "music"
     ],
-    "title": "The Cox Family",
-    "start": "2027-04-08T19:30",
+    "title": "When I Go Away: Remembering Jo-El Sonnier",
+    "start": "2027-01-21T19:30",
     "venue": "Acadiana Center for the Arts",
     "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
     "desc": "[et_pb_section fb_built=\"1\" admin_label=\"Description\" _builder_version=\"4.27.9\" global_colors_info=\"{}\"][et_pb_row _builder_version=\"4.27.9\" _module_preset=\"default\" global_colors_info=\"{}\"][et_pb_column type=\"4_4\" _builder_version=\"4.27.9\"…",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/events/the-cox-family/?occurrence=2027-04-08",
-    "end": "2027-04-08T21:30",
-    "price": "$45"
+    "url": "https://acadianacenterforthearts.org/events/when-i-go-away-remembering-jo-el-sonnier/?occurrence=2027-01-21",
+    "end": "2027-01-21T21:30",
+    "free": true
    }
   ],
-  "read_on": "2026-12-02"
+  "read_on": "2026-12-03"
  },
  "free:hilliard": {
   "events": [
@@ -456,7 +440,7 @@
     "start": "2026-12-12T10:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
-    "desc": "A monthly hands-on creative activity for kids ages 4 and up!",
+    "desc": "A monthly hands-on creative activity for kids ages 4 and up! \\n",
     "source": "Hilliard Art Museum",
     "url": "https://hilliardartmuseum.org/event/create-play-cafe-2-7/2026-12-12/"
    },
@@ -488,34 +472,6 @@
     "allDay": true
    },
    {
-    "id": "fce89e9c4e7",
-    "cats": [
-     "music"
-    ],
-    "title": "Hilliard Society Holiday Party",
-    "start": "2026-12-10",
-    "venue": "Hilliard Art Museum",
-    "map": "710 E St Mary Blvd Lafayette LA",
-    "desc": "Once a year, the Hilliard invites members of the Hilliard Society and Director’s Circle, the museum’s leading circle of support, to a festive evening in the galleries.",
-    "source": "Hilliard Art Museum",
-    "url": "https://hilliardartmuseum.org/event/hilliard-society-holiday-party-2/",
-    "allDay": true
-   },
-   {
-    "id": "fcbf17158a5",
-    "cats": [
-     "music"
-    ],
-    "title": "Museum Makers: Exploring Cyanotype Through Nature",
-    "start": "2026-12-02T17:00",
-    "venue": "Hilliard Art Museum",
-    "map": "710 E St Mary Blvd Lafayette LA",
-    "desc": "Explore cyanotype, a historic photographic process distinguished by its rich blue tones, in a hands-on workshop with artist Jeni Battaglia Guidry.",
-    "source": "Hilliard Art Museum",
-    "url": "https://hilliardartmuseum.org/event/museum-makers-exploring-cyanotype-through-nature/",
-    "end": "2026-12-02T20:00"
-   },
-   {
     "id": "fcbf17158a5",
     "cats": [
      "music"
@@ -530,7 +486,7 @@
     "end": "2026-12-02T20:00"
    }
   ],
-  "read_on": "2026-12-02"
+  "read_on": "2026-12-03"
  },
  "free:lafayette_travel": {
   "events": [
@@ -710,20 +666,6 @@
     "allDay": true
    },
    {
-    "id": "f35e007820c",
-    "cats": [
-     "music"
-    ],
-    "title": "Lafayette Comedy presents MARIA BAMFORD",
-    "start": "2026-12-02",
-    "venue": "DoubleTree by Hilton Lafayette",
-    "map": "DoubleTree by Hilton Lafayette Lafayette LA",
-    "desc": "Lafayette Comedy presents MARIA BAMFORD (Lady Dynamite, The Comedians of Comedy, Bob's Burgers) on Wednesday, Dec. 2 at 7:00 PM. Doors open at 6:30 PM...",
-    "source": "Lafayette Travel",
-    "url": "https://www.lafayettetravel.com/event/lafayette-comedy-presents-maria-bamford/49717/",
-    "allDay": true
-   },
-   {
     "id": "f2560e0a3f6",
     "cats": [
      "music"
@@ -855,180 +797,130 @@
     "endDate": "2026-12-11"
    }
   ],
-  "read_on": "2026-12-02"
+  "read_on": "2026-12-03"
  },
  "free:eventbrite": {
   "events": [
    {
-    "id": "f7a60be659c",
+    "id": "f1f1bf24124",
     "cats": [
      "music"
     ],
-    "title": "Chanda Rubin's Book Launch Celebration",
-    "start": "2026-11-21",
-    "venue": "Red Lerille's Health & Racquet Club",
-    "map": "301 Doucet Road Lafayette LA",
-    "desc": "Come hang out with former tennis star Chanda Rubin-Hollier and illustrator Aileen Bennett and get a signed copy of her new children's book!",
+    "title": "Body Talk Girls, December 12",
+    "start": "2026-12-12",
+    "venue": "126 Heymann Blvd",
+    "map": "126 Heymann Boulevard Lafayette LA",
+    "desc": "Body Talk Girls: Saturday, December 12, 2026, 10AM-12PM",
     "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/chanda-rubins-book-launch-celebration-registration-2003802993695",
+    "url": "https://www.eventbrite.com/e/body-talk-girls-december-12-tickets-2003678978763",
     "allDay": true,
-    "seen": "2026-11-21"
+    "seen": "2026-12-03"
    },
    {
-    "id": "f61d4441f97",
+    "id": "f816891be8c",
+    "cats": [
+     "volunteer"
+    ],
+    "title": "Breakfast with Santa",
+    "start": "2026-12-12",
+    "venue": "Fat Pat's Bar and Grill Broussard",
+    "map": "6925 Ambassador Caffery Parkway Broussard LA",
+    "desc": "Join us December 12 for Breakfast with Santa! Enjoy a festive breakfast, holiday photos, Christmas fun, and a Toys for Tots toy drive!",
+    "source": "Eventbrite",
+    "url": "https://www.eventbrite.com/e/breakfast-with-santa-tickets-2005477422958",
+    "allDay": true,
+    "seen": "2026-12-03"
+   },
+   {
+    "id": "fe71f0621a5",
     "cats": [
      "music"
     ],
-    "title": "DOWNSOUTH THURSDAYS- TALK TURKEY TO ME w/ LIL' NATE, DJ PUGG, & DJ VOS",
-    "start": "2026-11-26",
-    "venue": "Grant Street Dancehall",
-    "map": "113 West Grant Street Lafayette LA",
-    "desc": "Listed by Eventbrite.",
+    "title": "Cooking Demonstration Featuring Jolie Meaux",
+    "start": "2026-12-19",
+    "venue": "Prairie Acadian Cultural Center",
+    "map": "250 Park Avenue Eunice LA",
+    "desc": "Head on over to the Prairie Acadian Cultural Center for a free cooking demonstration!",
     "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/downsouth-thursdays-talk-turkey-to-me-w-lil-nate-dj-pugg-dj-vos-tickets-2003965680295",
+    "url": "https://www.eventbrite.com/e/cooking-demonstration-featuring-jolie-meaux-tickets-2005650161624",
     "allDay": true,
-    "verify": "The start time wasn't listed. Check the event page.",
-    "seen": "2026-11-21"
+    "seen": "2026-12-03"
    },
    {
-    "id": "f61d4441f97",
+    "id": "f23c7e8f95f",
     "cats": [
      "music"
     ],
-    "title": "DOWNSOUTH THURSDAYS- TALK TURKEY TO ME w/ LIL' NATE, DJ PUGG, & DJ VOS",
-    "start": "2026-11-26",
-    "venue": "Grant Street Dancehall",
-    "map": "113 West Grant Street Lafayette LA",
-    "desc": "Listed by Eventbrite.",
+    "title": "Cooking Demonstration Featuring Madeline Ardoin",
+    "start": "2026-12-05",
+    "venue": "Prairie Acadian Cultural Center",
+    "map": "250 Park Avenue Eunice LA",
+    "desc": "Head on over to the Prairie Acadian Cultural Center for a free cooking demonstration!",
     "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/downsouth-thursdays-talk-turkey-to-me-w-lil-nate-dj-pugg-dj-vos-tickets-2003965680295",
+    "url": "https://www.eventbrite.com/e/cooking-demonstration-featuring-madeline-ardoin-tickets-2005646846709",
     "allDay": true,
-    "verify": "The start time wasn't listed. Check the event page.",
-    "seen": "2026-11-21"
+    "seen": "2026-12-03"
    },
    {
-    "id": "f43a689375c",
+    "id": "f0d8e434288",
+    "cats": [
+     "music"
+    ],
+    "title": "Dance This Holiday",
+    "start": "2026-12-10",
+    "venue": "Wonderland Center for Performing Arts",
+    "map": "2807 Johnston Street Lafayette LA",
+    "desc": "Get into the holiday spirit, hit the dance floor, and celebrate the season together in person!",
+    "source": "Eventbrite",
+    "url": "https://www.eventbrite.com/e/dance-this-holiday-tickets-2004102131424",
+    "allDay": true,
+    "seen": "2026-12-03"
+   },
+   {
+    "id": "f77b431481a",
+    "cats": [
+     "music"
+    ],
+    "title": "Dylan Aucoin & The Judice Ramblers Live at American Legion Post 77",
+    "start": "2026-12-05",
+    "venue": "American Legion Post 77",
+    "map": "213 American Legion Drive Rayne LA",
+    "desc": "Dance to Dylan Aucoin & The Judice Ramblers live at American Legion Post 77 in Rayne for an evening of Cajun music and dancing!",
+    "source": "Eventbrite",
+    "url": "https://www.eventbrite.com/e/dylan-aucoin-the-judice-ramblers-live-at-american-legion-post-77-tickets-1999299589893",
+    "allDay": true,
+    "seen": "2026-12-03"
+   },
+   {
+    "id": "f46899c7038",
     "cats": [
      "food",
      "volunteer"
     ],
     "title": "Foodies + New Friends: Lafayette Dinner Meet | Giving Back Edition",
-    "start": "2026-11-23",
+    "start": "2026-12-23",
     "venue": "Park Bistro",
     "map": "407 Brook Avenue Lafayette LA",
     "desc": "Join us for cozy dinners with locals to share experiences, make new connections, and support local businesses while giving back!",
     "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/foodies-new-friends-lafayette-dinner-meet-giving-back-edition-tickets-1989270632010",
+    "url": "https://www.eventbrite.com/e/foodies-new-friends-lafayette-dinner-meet-giving-back-edition-tickets-1989270633013",
     "allDay": true,
-    "seen": "2026-11-21"
+    "seen": "2026-12-03"
    },
    {
-    "id": "f43a689375c",
-    "cats": [
-     "food",
-     "volunteer"
-    ],
-    "title": "Foodies + New Friends: Lafayette Dinner Meet | Giving Back Edition",
-    "start": "2026-11-23",
-    "venue": "Park Bistro",
-    "map": "407 Brook Avenue Lafayette LA",
-    "desc": "Join us for cozy dinners with locals to share experiences, make new connections, and support local businesses while giving back!",
-    "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/foodies-new-friends-lafayette-dinner-meet-giving-back-edition-tickets-1989270632010",
-    "allDay": true,
-    "seen": "2026-11-21"
-   },
-   {
-    "id": "fb4125ecf73",
-    "cats": [
-     "food"
-    ],
-    "title": "Foodies + New Friends: Lafayette | Entrepreneur Edition",
-    "start": "2026-12-17",
-    "venue": "Restaurant of the Week",
-    "map": "Camellia Boulevard Lafayette LA",
-    "desc": "Life can get lonely, especially when you’re always working or focusing on your passions. Meet other entrepreneurs over dinner in your city!",
-    "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/foodies-new-friends-lafayette-entrepreneur-edition-tickets-1968865292089",
-    "allDay": true,
-    "seen": "2026-11-21"
-   },
-   {
-    "id": "f940cd7e5c4",
+    "id": "fcb72fdd255",
     "cats": [
      "music"
     ],
-    "title": "It's a Wonderful Life: A Live Radio Play",
-    "start": "2026-12-03",
-    "venue": "Cité des Arts",
-    "map": "109 Vine Street Lafayette LA",
-    "desc": "Ascension Episcopal School 8th-12th graders present It's a Wonderful Life: A Live Radio Play",
+    "title": "Ivy Dugas & the Cajun Cousins Live at American Legion Post 77",
+    "start": "2026-12-19",
+    "venue": "American Legion Post 77",
+    "map": "213 American Legion Drive Rayne LA",
+    "desc": "Dance to Ivy Dugas & the Cajun Cousins live at American Legion Post 77 in Rayne for an evening of authentic Cajun music and dancing!",
     "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/its-a-wonderful-life-a-live-radio-play-tickets-2003932304467",
+    "url": "https://www.eventbrite.com/e/ivy-dugas-the-cajun-cousins-live-at-american-legion-post-77-tickets-1999303020153",
     "allDay": true,
-    "seen": "2026-11-21"
-   },
-   {
-    "id": "f8e7429594a",
-    "cats": [
-     "food"
-    ],
-    "title": "Lafayette Locomotion Scavenger Hunt",
-    "start": "2026-11-21",
-    "venue": "Carpe Diem Cafe & Wine Bar",
-    "map": "812 Jefferson Street Lafayette LA",
-    "desc": "Lafayette Locomotion Scavenger Hunt",
-    "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/lafayette-locomotion-scavenger-hunt-tickets-1994048315189",
-    "allDay": true,
-    "seen": "2026-11-21"
-   },
-   {
-    "id": "fff7419d85b",
-    "cats": [
-     "music"
-    ],
-    "title": "Mosaic Art Classes Lafayette: Turkish Lamp Workshop",
-    "start": "2027-01-23",
-    "venue": "Holiday Inn & Suites Lafayette North by IHG",
-    "map": "2219 Northwest Evangeline Thruway Lafayette LA",
-    "desc": "Learn how to make a Turkish mosaic lamp in this Lafayette workshop! Book Now on Eventbrite!",
-    "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/mosaic-art-classes-lafayette-turkish-lamp-workshop-tickets-2004809508207",
-    "allDay": true,
-    "seen": "2026-11-21"
-   },
-   {
-    "id": "fc00c628b26",
-    "cats": [
-     "food",
-     "volunteer"
-    ],
-    "title": "Random Acts of Kindness Spree in Lafayette",
-    "start": "2026-11-21",
-    "venue": "Carpe Diem Cafe & Wine Bar",
-    "map": "812 Jefferson Street Lafayette LA",
-    "desc": "Give back, spread kindness, and discover hidden gems of Lafayette with a remote interactive host.",
-    "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/random-acts-of-kindness-spree-in-lafayette-tickets-1991109008644",
-    "allDay": true,
-    "seen": "2026-11-21"
-   },
-   {
-    "id": "f8c3360cceb",
-    "cats": [
-     "music",
-     "food"
-    ],
-    "title": "Roux Fest Gumbo Cookoff powered by Lagcoe",
-    "start": "2027-02-04",
-    "venue": "Blackham Coliseum",
-    "map": "2330 Johnston Street Lafayette LA",
-    "desc": "Bold, flavorful, and full of heart! Roux Fest is Lafayette’s tastiest showdown, blending gumbo, community, and the energy industry.",
-    "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/roux-fest-gumbo-cookoff-powered-by-lagcoe-tickets-2001232393962",
-    "allDay": true,
-    "seen": "2026-11-21"
+    "seen": "2026-12-03"
    },
    {
     "id": "f50e84e1fba",
@@ -1043,68 +935,54 @@
     "source": "Eventbrite",
     "url": "https://www.eventbrite.com/e/safe-sitter-march-31-tickets-1996465814996",
     "allDay": true,
-    "seen": "2026-11-21"
+    "seen": "2026-12-03"
    },
    {
-    "id": "f5969d23897",
+    "id": "fbc7f353604",
     "cats": [
-     "music"
+     "health"
     ],
-    "title": "State of LA Danse, Saturday November 21 2PM",
-    "start": "2026-11-21",
-    "venue": "Ducrest-Gilfry Auditorium in Angelle Hall",
-    "map": "601 East Saint Mary Boulevard Lafayette LA",
-    "desc": "Faculty and Guest Artist Dance Concert from the UL Lafayette Dance Program",
+    "title": "Safe Sitter: For Families & Friends April 10",
+    "start": "2027-04-10",
+    "venue": "Foundation for Wellness Classroom",
+    "map": "126 Heymann Blvd Lafayette LA",
+    "desc": "Safe Sitter is a medically-accurate course to help adults 17+ feel more confident in their ability to care for a younger child",
     "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/state-of-la-danse-saturday-november-21-2pm-tickets-2004032552311",
+    "url": "https://www.eventbrite.com/e/safe-sitter-for-families-friends-april-10-tickets-1997888881426",
     "allDay": true,
-    "seen": "2026-11-21"
+    "seen": "2026-12-03"
    },
    {
-    "id": "f681ba0b94d",
+    "id": "fbb77b6cf8c",
     "cats": [
      "music"
     ],
-    "title": "State of LA Danse, Saturday November 21 7PM",
-    "start": "2026-11-21",
-    "venue": "Ducrest-Gilfry Auditorium in Angelle Hall",
-    "map": "601 East Saint Mary Boulevard Lafayette LA",
-    "desc": "Faculty and Guest Artist Dance Concert from the UL Lafayette Dance Program",
+    "title": "Seth Spell & Cajun Strong at American Legion Post 77",
+    "start": "2026-12-31",
+    "venue": "American Legion Post 77",
+    "map": "213 American Legion Drive Rayne LA",
+    "desc": "Ring in the New Year with Seth Spell & Cajun Strong at American Legion Post 77 in Rayne with live Cajun music and dancing!",
     "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/state-of-la-danse-saturday-november-21-7pm-tickets-2004032570365",
+    "url": "https://www.eventbrite.com/e/seth-spell-cajun-strong-at-american-legion-post-77-tickets-1999303231786",
     "allDay": true,
-    "seen": "2026-11-21"
+    "seen": "2026-12-03"
    },
    {
-    "id": "f7e202486bc",
+    "id": "f9571c86f60",
     "cats": [
-     "music"
+     "music",
+     "food"
     ],
-    "title": "Steep & Stitch",
-    "start": "2026-11-25",
-    "venue": "Prairie Acadian Cultural Center",
-    "map": "250 Park Avenue Eunice LA",
-    "desc": "Head on over to the Prairie Acadian Cultural Center for a free Steep & Stitch event!",
+    "title": "Topgolf Lafayette - New Year’s Eve 2027",
+    "start": "2026-12-31",
+    "venue": "Topgolf Lafayette",
+    "map": "301 Meadow Farm Drive Lafayette LA",
+    "desc": "New year. Same crew. Better plans. Swing into 2027 with 4 hours of Topgolf game play, a chef-curated buffet, a live DJ & more!",
     "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/steep-stitch-tickets-2004033691719",
-    "allDay": true,
-    "seen": "2026-11-21"
-   },
-   {
-    "id": "f825bb919f7",
-    "cats": [
-     "music"
-    ],
-    "title": "The Fall Finale - Future of Zydeco Live w/ Mike Broussard & Dj Vos",
-    "start": "2026-11-21",
-    "venue": "Xclusive 36",
-    "map": "5620 Interstate 49 Frontage Road Opelousas LA",
-    "desc": "Zydeco’s Biggest Night of the Fall!",
-    "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/the-fall-finale-future-of-zydeco-live-w-mike-broussard-dj-vos-tickets-2003977927928",
+    "url": "https://www.eventbrite.com/e/topgolf-lafayette-new-years-eve-2027-tickets-2005423361258",
     "allDay": true,
     "verify": "The start time wasn't listed. Check the event page.",
-    "seen": "2026-11-21"
+    "seen": "2026-12-03"
    },
    {
     "id": "f80ba0cd02f",
@@ -1120,37 +998,38 @@
     "url": "https://www.eventbrite.com/e/whop-bezzy-live-in-concert-tickets-2003309672157",
     "allDay": true,
     "verify": "The start time wasn't listed. Check the event page.",
-    "seen": "2026-11-21"
+    "seen": "2026-12-03"
    },
    {
-    "id": "fa78eeb3571",
+    "id": "f80ba0cd02f",
     "cats": [
-     "food"
+     "music"
     ],
-    "title": "Weekly Live Trivia at Pierre's Seafood & Bar - Lafayette",
-    "start": "2026-11-25",
-    "venue": "Pierre's Seafood and Bar",
-    "map": "5801 Johnston Street Lafayette LA",
-    "desc": "Pierre's Seafood & Bar - Lafayette - Live Trivia - Wednesday - 7:00 PM",
+    "title": "WHOP BEZZY LIVE IN CONCERT!!!",
+    "start": "2026-12-05",
+    "venue": "GRANT ST DANCE HALL",
+    "map": "113 W GRANT ST LAFAYETTE LA",
+    "desc": "**One BIG AZZ SAGITTARIUS PARTY** WHOP BEZZY LIVE IN CONCERT!!",
     "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/weekly-live-trivia-at-pierres-seafood-bar-lafayette-tickets-2002136579405",
+    "url": "https://www.eventbrite.com/e/whop-bezzy-live-in-concert-tickets-2003309672157",
     "allDay": true,
-    "seen": "2026-11-21"
+    "verify": "The start time wasn't listed. Check the event page.",
+    "seen": "2026-12-03"
    },
    {
-    "id": "f8c72a2d3dd",
+    "id": "fb8f9957552",
     "cats": [
      "music"
     ],
     "title": "Weekly SINGO Music Bingo Nights at New Orleans Original Daiquiris Lafayette",
-    "start": "2026-11-27",
+    "start": "2026-12-04",
     "venue": "New Orleans Original Daiquiris",
     "map": "1812 West Pinhook Road Lafayette LA",
     "desc": "Weekly SINGO Music Bingo Nights at New Orleans Original Daiquiris - Lafayette",
     "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/weekly-singo-music-bingo-nights-at-new-orleans-original-daiquiris-lafayette-tickets-1977411713666",
+    "url": "https://www.eventbrite.com/e/weekly-singo-music-bingo-nights-at-new-orleans-original-daiquiris-lafayette-tickets-1977411714669",
     "allDay": true,
-    "seen": "2026-11-21"
+    "seen": "2026-12-03"
    },
    {
     "id": "f2b9185346f",
@@ -1166,7 +1045,7 @@
     "url": "https://www.eventbrite.com/e/z-ro-live-in-concert-christmas-night-at-grant-street-tickets-2002982078315",
     "allDay": true,
     "verify": "The start time wasn't listed. Check the event page.",
-    "seen": "2026-11-21"
+    "seen": "2026-12-03"
    },
    {
     "id": "f2b9185346f",
@@ -1182,71 +1061,10 @@
     "url": "https://www.eventbrite.com/e/z-ro-live-in-concert-christmas-night-at-grant-street-tickets-2002982078315",
     "allDay": true,
     "verify": "The start time wasn't listed. Check the event page.",
-    "seen": "2026-11-21"
-   },
-   {
-    "id": "f1f1bf24124",
-    "cats": [
-     "music"
-    ],
-    "title": "Body Talk Girls, December 12",
-    "start": "2026-12-12",
-    "venue": "126 Heymann Blvd",
-    "map": "126 Heymann Boulevard Lafayette LA",
-    "desc": "Body Talk Girls: Saturday, December 12, 2026, 10AM-12PM",
-    "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/body-talk-girls-december-12-tickets-2003678978763",
-    "allDay": true,
-    "seen": "2026-11-17"
-   },
-   {
-    "id": "f0d8e434288",
-    "cats": [
-     "music"
-    ],
-    "title": "Dance This Holiday",
-    "start": "2026-12-10",
-    "venue": "Wonderland Center for Performing Arts",
-    "map": "2807 Johnston Street Lafayette LA",
-    "desc": "Get into the holiday spirit, hit the dance floor, and celebrate the season together in person!",
-    "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/dance-this-holiday-tickets-2004102131424",
-    "allDay": true,
-    "seen": "2026-11-17"
-   },
-   {
-    "id": "f2cf13d9410",
-    "cats": [
-     "music",
-     "food"
-    ],
-    "title": "Recipe Exchange",
-    "start": "2026-11-21",
-    "venue": "Prairie Acadian Cultural Center",
-    "map": "250 Park Avenue Eunice LA",
-    "desc": "Head on over to the Prairie Acadian Cultural Center for a free recipe exchange!",
-    "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/recipe-exchange-tickets-2004032678689",
-    "allDay": true,
-    "seen": "2026-11-17"
-   },
-   {
-    "id": "f3f9e13d08e",
-    "cats": [
-     "music"
-    ],
-    "title": "Seth Spell & Cajun Strong Live at American Legion Post 77",
-    "start": "2026-11-21",
-    "venue": "American Legion Post 77",
-    "map": "213 American Legion Drive Rayne LA",
-    "desc": "Dance to Seth Spell & Cajun Strong live at American Legion Post 77 in Rayne for an evening of traditional Cajun music and dancing!",
-    "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/seth-spell-cajun-strong-live-at-american-legion-post-77-tickets-1999298636040",
-    "allDay": true,
-    "seen": "2026-11-17"
+    "seen": "2026-12-03"
    }
   ],
-  "read_on": "2026-11-21"
+  "read_on": "2026-12-03"
  },
  "free:crrc": {
   "events": [
@@ -1359,19 +1177,6 @@
     "price": "Members only"
    },
    {
-    "id": "fbb6055eeb7",
-    "cats": [
-     "health"
-    ],
-    "title": "Tap Room Wednesday Run",
-    "start": "2026-12-02T18:00",
-    "venue": "The Tap Room, River Ranch",
-    "map": "The Tap Room River Ranch Lafayette LA",
-    "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
-    "source": "Cajun Road Runners",
-    "url": "https://cajunroadrunners.com/group-runs/"
-   },
-   {
     "id": "f63d617d3bc",
     "cats": [
      "health"
@@ -1469,6 +1274,19 @@
     ],
     "title": "Thursday at the Dog",
     "start": "2026-12-24T18:00",
+    "venue": "Adopted Dog Brewing, 329 Dulles Dr",
+    "map": "Adopted Dog Brewing Lafayette LA",
+    "desc": "A 3.1-mile group run, then $1 off every beer. Every Thursday.",
+    "source": "Cajun Road Runners",
+    "url": "https://cajunroadrunners.com/group-runs/"
+   },
+   {
+    "id": "fab6f5c5c84",
+    "cats": [
+     "health"
+    ],
+    "title": "Thursday at the Dog",
+    "start": "2026-12-31T18:00",
     "venue": "Adopted Dog Brewing, 329 Dulles Dr",
     "map": "Adopted Dog Brewing Lafayette LA",
     "desc": "A 3.1-mile group run, then $1 off every beer. Every Thursday.",
@@ -1580,7 +1398,7 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    }
   ],
-  "read_on": "2026-12-02"
+  "read_on": "2026-12-03"
  },
  "free:races": {
   "events": [
@@ -1853,6 +1671,6 @@
     "url": "https://runsignup.com/Race/LA/Lafayette/TheHubLafayetteRunwell5KWalkRun"
    }
   ],
-  "read_on": "2026-12-02"
+  "read_on": "2026-12-03"
  }
 }

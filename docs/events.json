@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-02T06:57-06:00",
- "today": "2026-12-02",
- "showThrough": "2026-12-30",
+ "updated": "2026-12-03T07:13-06:00",
+ "today": "2026-12-03",
+ "showThrough": "2026-12-31",
  "mode": "free",
  "sources": [
   {
    "name": "Moncus Park",
    "ok": true,
    "notes": [],
-   "events": 8
+   "events": 7
   },
   {
    "name": "Downtown Lafayette",
@@ -26,7 +26,7 @@
    "name": "Hilliard Art Museum",
    "ok": true,
    "notes": [],
-   "events": 5
+   "events": 2
   },
   {
    "name": "Lafayette Travel",
@@ -34,17 +34,13 @@
    "notes": [
     "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 404"
    ],
-   "events": 17
+   "events": 16
   },
   {
    "name": "Eventbrite",
-   "ok": false,
-   "notes": [
-    "https://www.eventbrite.com/d/la--lafayette/all-events/: HTTP 405",
-    "https://www.eventbrite.com/d/la--lafayette/food-and-drink--events/: HTTP 405",
-    "https://www.eventbrite.com/d/la--lafayette/music--events/: HTTP 405"
-   ],
-   "events": 7
+   "ok": true,
+   "notes": [],
+   "events": 15
   },
   {
    "name": "Cajun Road Runners",
@@ -76,47 +72,6 @@
    "endDate": "2026-12-04"
   },
   {
-   "id": "f35e007820c",
-   "cats": [
-    "music"
-   ],
-   "title": "Lafayette Comedy presents MARIA BAMFORD",
-   "start": "2026-12-02",
-   "venue": "DoubleTree by Hilton Lafayette",
-   "map": "DoubleTree by Hilton Lafayette Lafayette LA",
-   "desc": "Lafayette Comedy presents MARIA BAMFORD (Lady Dynamite, The Comedians of Comedy, Bob's Burgers) on Wednesday, Dec. 2 at 7:00 PM. Doors open at 6:30 PM...",
-   "source": "Lafayette Travel",
-   "url": "https://www.lafayettetravel.com/event/lafayette-comedy-presents-maria-bamford/49717/",
-   "allDay": true
-  },
-  {
-   "id": "fcbf17158a5",
-   "cats": [
-    "music"
-   ],
-   "title": "Museum Makers: Exploring Cyanotype Through Nature",
-   "start": "2026-12-02T17:00",
-   "venue": "Hilliard Art Museum",
-   "map": "710 E St Mary Blvd Lafayette LA",
-   "desc": "Explore cyanotype, a historic photographic process distinguished by its rich blue tones, in a hands-on workshop with artist Jeni Battaglia Guidry.",
-   "source": "Hilliard Art Museum",
-   "url": "https://hilliardartmuseum.org/event/museum-makers-exploring-cyanotype-through-nature/",
-   "end": "2026-12-02T20:00"
-  },
-  {
-   "id": "fbb6055eeb7",
-   "cats": [
-    "health"
-   ],
-   "title": "Tap Room Wednesday Run",
-   "start": "2026-12-02T18:00",
-   "venue": "The Tap Room, River Ranch",
-   "map": "The Tap Room River Ranch Lafayette LA",
-   "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
-   "source": "Cajun Road Runners",
-   "url": "https://cajunroadrunners.com/group-runs/"
-  },
-  {
    "id": "f4570cfd96e",
    "cats": [
     "music"
@@ -146,37 +101,6 @@
    "verify": "The start time wasn't listed. Check the event page."
   },
   {
-   "id": "f940cd7e5c4",
-   "cats": [
-    "music"
-   ],
-   "title": "It's a Wonderful Life: A Live Radio Play",
-   "start": "2026-12-03",
-   "venue": "Cité des Arts",
-   "map": "109 Vine Street Lafayette LA",
-   "desc": "Ascension Episcopal School 8th-12th graders present It's a Wonderful Life: A Live Radio Play",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/its-a-wonderful-life-a-live-radio-play-tickets-2003932304467",
-   "allDay": true,
-   "seen": "2026-11-21"
-  },
-  {
-   "id": "f129944abf3",
-   "cats": [
-    "food"
-   ],
-   "title": "Christmas Market",
-   "start": "2026-12-03T16:00",
-   "venue": "Moncus Park",
-   "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-   "desc": "Christmas Market 🎄 Thursday, Dec. 3 | 4 to 8 PM | Moncus Park Deck the halls (and your shopping bags)! The Lafayette Farmers & Artisans Market’s annual Christmas Market is back, and it’s the merriest night of the market year.",
-   "source": "Moncus Park",
-   "url": "https://moncuspark.org/calendar-events/christmas-market-2026/",
-   "end": "2026-12-03T20:00",
-   "free": true,
-   "featured": true
-  },
-  {
    "id": "ff67deff474",
    "cats": [
     "health"
@@ -188,6 +112,21 @@
    "desc": "A 3.1-mile group run, then $1 off every beer. Every Thursday.",
    "source": "Cajun Road Runners",
    "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "fb8f9957552",
+   "cats": [
+    "music"
+   ],
+   "title": "Weekly SINGO Music Bingo Nights at New Orleans Original Daiquiris Lafayette",
+   "start": "2026-12-04",
+   "venue": "New Orleans Original Daiquiris",
+   "map": "1812 West Pinhook Road Lafayette LA",
+   "desc": "Weekly SINGO Music Bingo Nights at New Orleans Original Daiquiris - Lafayette",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/weekly-singo-music-bingo-nights-at-new-orleans-original-daiquiris-lafayette-tickets-1977411714669",
+   "allDay": true,
+   "seen": "2026-12-03"
   },
   {
    "id": "f0226df0aef",
@@ -247,6 +186,36 @@
    "allDay": true
   },
   {
+   "id": "f23c7e8f95f",
+   "cats": [
+    "music"
+   ],
+   "title": "Cooking Demonstration Featuring Madeline Ardoin",
+   "start": "2026-12-05",
+   "venue": "Prairie Acadian Cultural Center",
+   "map": "250 Park Avenue Eunice LA",
+   "desc": "Head on over to the Prairie Acadian Cultural Center for a free cooking demonstration!",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/cooking-demonstration-featuring-madeline-ardoin-tickets-2005646846709",
+   "allDay": true,
+   "seen": "2026-12-03"
+  },
+  {
+   "id": "f77b431481a",
+   "cats": [
+    "music"
+   ],
+   "title": "Dylan Aucoin & The Judice Ramblers Live at American Legion Post 77",
+   "start": "2026-12-05",
+   "venue": "American Legion Post 77",
+   "map": "213 American Legion Drive Rayne LA",
+   "desc": "Dance to Dylan Aucoin & The Judice Ramblers live at American Legion Post 77 in Rayne for an evening of Cajun music and dancing!",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/dylan-aucoin-the-judice-ramblers-live-at-american-legion-post-77-tickets-1999299589893",
+   "allDay": true,
+   "seen": "2026-12-03"
+  },
+  {
    "id": "f80ba0cd02f",
    "cats": [
     "music"
@@ -260,7 +229,7 @@
    "url": "https://www.eventbrite.com/e/whop-bezzy-live-in-concert-tickets-2003309672157",
    "allDay": true,
    "verify": "The start time wasn't listed. Check the event page.",
-   "seen": "2026-11-21"
+   "seen": "2026-12-03"
   },
   {
    "id": "f3f7e3df3f1",
@@ -458,7 +427,7 @@
    "source": "Eventbrite",
    "url": "https://www.eventbrite.com/e/dance-this-holiday-tickets-2004102131424",
    "allDay": true,
-   "seen": "2026-11-17"
+   "seen": "2026-12-03"
   },
   {
    "id": "f9170b8ddb9",
@@ -558,7 +527,22 @@
    "source": "Eventbrite",
    "url": "https://www.eventbrite.com/e/body-talk-girls-december-12-tickets-2003678978763",
    "allDay": true,
-   "seen": "2026-11-17"
+   "seen": "2026-12-03"
+  },
+  {
+   "id": "f816891be8c",
+   "cats": [
+    "volunteer"
+   ],
+   "title": "Breakfast with Santa",
+   "start": "2026-12-12",
+   "venue": "Fat Pat's Bar and Grill Broussard",
+   "map": "6925 Ambassador Caffery Parkway Broussard LA",
+   "desc": "Join us December 12 for Breakfast with Santa! Enjoy a festive breakfast, holiday photos, Christmas fun, and a Toys for Tots toy drive!",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/breakfast-with-santa-tickets-2005477422958",
+   "allDay": true,
+   "seen": "2026-12-03"
   },
   {
    "id": "fc6a55caacb",
@@ -597,7 +581,7 @@
    "start": "2026-12-12T10:00",
    "venue": "Lafayette",
    "map": "Lafayette LA",
-   "desc": "A monthly hands-on creative activity for kids ages 4 and up!",
+   "desc": "A monthly hands-on creative activity for kids ages 4 and up! \\n",
    "source": "Hilliard Art Museum",
    "url": "https://hilliardartmuseum.org/event/create-play-cafe-2-7/2026-12-12/"
   },
@@ -727,21 +711,6 @@
    "url": "https://cajunroadrunners.com/group-runs/"
   },
   {
-   "id": "fb4125ecf73",
-   "cats": [
-    "food"
-   ],
-   "title": "Foodies + New Friends: Lafayette | Entrepreneur Edition",
-   "start": "2026-12-17",
-   "venue": "Restaurant of the Week",
-   "map": "Camellia Boulevard Lafayette LA",
-   "desc": "Life can get lonely, especially when you’re always working or focusing on your passions. Meet other entrepreneurs over dinner in your city!",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-lafayette-entrepreneur-edition-tickets-1968865292089",
-   "allDay": true,
-   "seen": "2026-11-21"
-  },
-  {
    "id": "fd8fef678c4",
    "cats": [
     "health"
@@ -795,6 +764,36 @@
    "source": "Lafayette Travel",
    "url": "https://www.lafayettetravel.com/event/the-creole-nutcracker/49095/",
    "allDay": true
+  },
+  {
+   "id": "fe71f0621a5",
+   "cats": [
+    "music"
+   ],
+   "title": "Cooking Demonstration Featuring Jolie Meaux",
+   "start": "2026-12-19",
+   "venue": "Prairie Acadian Cultural Center",
+   "map": "250 Park Avenue Eunice LA",
+   "desc": "Head on over to the Prairie Acadian Cultural Center for a free cooking demonstration!",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/cooking-demonstration-featuring-jolie-meaux-tickets-2005650161624",
+   "allDay": true,
+   "seen": "2026-12-03"
+  },
+  {
+   "id": "fcb72fdd255",
+   "cats": [
+    "music"
+   ],
+   "title": "Ivy Dugas & the Cajun Cousins Live at American Legion Post 77",
+   "start": "2026-12-19",
+   "venue": "American Legion Post 77",
+   "map": "213 American Legion Drive Rayne LA",
+   "desc": "Dance to Ivy Dugas & the Cajun Cousins live at American Legion Post 77 in Rayne for an evening of authentic Cajun music and dancing!",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/ivy-dugas-the-cajun-cousins-live-at-american-legion-post-77-tickets-1999303020153",
+   "allDay": true,
+   "seen": "2026-12-03"
   },
   {
    "id": "fd5dbc07300",
@@ -879,6 +878,22 @@
    "price": "Members only"
   },
   {
+   "id": "f46899c7038",
+   "cats": [
+    "food",
+    "volunteer"
+   ],
+   "title": "Foodies + New Friends: Lafayette Dinner Meet | Giving Back Edition",
+   "start": "2026-12-23",
+   "venue": "Park Bistro",
+   "map": "407 Brook Avenue Lafayette LA",
+   "desc": "Join us for cozy dinners with locals to share experiences, make new connections, and support local businesses while giving back!",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/foodies-new-friends-lafayette-dinner-meet-giving-back-edition-tickets-1989270633013",
+   "allDay": true,
+   "seen": "2026-12-03"
+  },
+  {
    "id": "f30dbb600d0",
    "cats": [
     "health"
@@ -918,7 +933,7 @@
    "url": "https://www.eventbrite.com/e/z-ro-live-in-concert-christmas-night-at-grant-street-tickets-2002982078315",
    "allDay": true,
    "verify": "The start time wasn't listed. Check the event page.",
-   "seen": "2026-11-21"
+   "seen": "2026-12-03"
   },
   {
    "id": "fab1c0ae0bd",
@@ -998,6 +1013,51 @@
    "venue": "The Tap Room, River Ranch",
    "map": "The Tap Room River Ranch Lafayette LA",
    "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "fbb77b6cf8c",
+   "cats": [
+    "music"
+   ],
+   "title": "Seth Spell & Cajun Strong at American Legion Post 77",
+   "start": "2026-12-31",
+   "venue": "American Legion Post 77",
+   "map": "213 American Legion Drive Rayne LA",
+   "desc": "Ring in the New Year with Seth Spell & Cajun Strong at American Legion Post 77 in Rayne with live Cajun music and dancing!",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/seth-spell-cajun-strong-at-american-legion-post-77-tickets-1999303231786",
+   "allDay": true,
+   "seen": "2026-12-03"
+  },
+  {
+   "id": "f9571c86f60",
+   "cats": [
+    "music",
+    "food"
+   ],
+   "title": "Topgolf Lafayette - New Year’s Eve 2027",
+   "start": "2026-12-31",
+   "venue": "Topgolf Lafayette",
+   "map": "301 Meadow Farm Drive Lafayette LA",
+   "desc": "New year. Same crew. Better plans. Swing into 2027 with 4 hours of Topgolf game play, a chef-curated buffet, a live DJ & more!",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/topgolf-lafayette-new-years-eve-2027-tickets-2005423361258",
+   "allDay": true,
+   "verify": "The start time wasn't listed. Check the event page.",
+   "seen": "2026-12-03"
+  },
+  {
+   "id": "fab6f5c5c84",
+   "cats": [
+    "health"
+   ],
+   "title": "Thursday at the Dog",
+   "start": "2026-12-31T18:00",
+   "venue": "Adopted Dog Brewing, 329 Dulles Dr",
+   "map": "Adopted Dog Brewing Lafayette LA",
+   "desc": "A 3.1-mile group run, then $1 off every beer. Every Thursday.",
    "source": "Cajun Road Runners",
    "url": "https://cajunroadrunners.com/group-runs/"
   },
