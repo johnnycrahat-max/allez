@@ -122,7 +122,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-03"
+  "read_on": "2026-12-04"
  },
  "free:downtown": {
   "events": [
@@ -243,7 +243,7 @@
     "endDate": "2027-05-02"
    }
   ],
-  "read_on": "2026-12-03"
+  "read_on": "2026-12-04"
  },
  "free:aca": {
   "events": [
@@ -293,6 +293,66 @@
     "free": true
    },
    {
+    "id": "ff12997a876",
+    "cats": [
+     "music"
+    ],
+    "title": "Ballet de Noël Acadien",
+    "start": "2026-12-18T18:30",
+    "venue": "Acadiana Center for the Arts",
+    "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
+    "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
+    "source": "Acadiana Center for the Arts",
+    "url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-18",
+    "endDate": "2026-12-19",
+    "free": true
+   },
+   {
+    "id": "f49817f62ff",
+    "cats": [
+     "music"
+    ],
+    "title": "Ballet de Noël Acadien",
+    "start": "2026-12-19T18:30",
+    "venue": "Acadiana Center for the Arts",
+    "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
+    "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
+    "source": "Acadiana Center for the Arts",
+    "url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-19",
+    "end": "2026-12-19T20:30",
+    "free": true
+   },
+   {
+    "id": "fd786861ebd",
+    "cats": [
+     "music"
+    ],
+    "title": "Ballet de Noël Acadien",
+    "start": "2026-12-20T18:30",
+    "venue": "Acadiana Center for the Arts",
+    "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
+    "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
+    "source": "Acadiana Center for the Arts",
+    "url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-20",
+    "endDate": "2026-12-21",
+    "free": true
+   },
+   {
+    "id": "f17720663d5",
+    "cats": [
+     "music"
+    ],
+    "title": "Ballet de Noël Acadien",
+    "start": "2026-12-21T18:30",
+    "venue": "Acadiana Center for the Arts",
+    "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
+    "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
+    "source": "Acadiana Center for the Arts",
+    "url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-21",
+    "end": "2026-12-21T20:30",
+    "free": true
+   },
+   {
     "id": "f2780b1398a",
     "cats": [
      "music"
@@ -323,34 +383,19 @@
     "price": "$35"
    },
    {
-    "id": "fac3d8968ef",
+    "id": "f6bd3727324",
     "cats": [
      "music"
     ],
     "title": "Kate Gordon: Tender Terrain",
-    "start": "2026-12-03T09:00",
+    "start": "2026-12-04T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-03",
-    "end": "2026-12-03T17:00",
+    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-04",
+    "end": "2026-12-04T17:00",
     "free": true
-   },
-   {
-    "id": "f47622e65c8",
-    "cats": [
-     "music"
-    ],
-    "title": "Lisa LeBlanc",
-    "start": "2027-03-18T19:30",
-    "venue": "Acadiana Center for the Arts",
-    "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
-    "desc": "[et_pb_section fb_built=\"1\" admin_label=\"Description\" _builder_version=\"4.27.9\" global_colors_info=\"{}\"][et_pb_row _builder_version=\"4.27.9\" _module_preset=\"default\" global_colors_info=\"{}\"][et_pb_column type=\"4_4\" _builder_version=\"4.27.9\"…",
-    "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/events/lisa-leblanc/?occurrence=2027-03-18",
-    "end": "2027-03-18T21:30",
-    "price": "$45"
    },
    {
     "id": "f7e441a745e",
@@ -413,7 +458,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-03"
+  "read_on": "2026-12-04"
  },
  "free:hilliard": {
   "events": [
@@ -486,39 +531,10 @@
     "end": "2026-12-02T20:00"
    }
   ],
-  "read_on": "2026-12-03"
+  "read_on": "2026-12-04"
  },
  "free:lafayette_travel": {
   "events": [
-   {
-    "id": "f4570cfd96e",
-    "cats": [
-     "music"
-    ],
-    "title": "A Cajun Night Before Christmas",
-    "start": "2026-12-03",
-    "venue": "Heymann Center",
-    "map": "Heymann Center Lafayette LA",
-    "desc": "A CAJUN NIGHT BEFORE CHRISTMAS SIGNATURE SERIES THURSDAY, DECEMBER 3, 2026 | 7:00 PM Matthew Kraemer, Conductor Lost Bayou Ramblers, Guest Artists...",
-    "source": "Lafayette Travel",
-    "url": "https://www.lafayettetravel.com/event/a-cajun-night-before-christmas/48086/",
-    "allDay": true
-   },
-   {
-    "id": "f28ef9937eb",
-    "cats": [
-     "music"
-    ],
-    "title": "Annual Christmas Party",
-    "start": "2026-12-03",
-    "venue": "The Lafayette Museum, Historic Home and Gardens",
-    "map": "The Lafayette Museum, Historic Home and Gardens Lafayette LA",
-    "desc": "Join the Lafayette Museum for its annual kick-off of the holiday season. Call the museum for ticket information. 337-234-2208",
-    "source": "Lafayette Travel",
-    "url": "https://www.lafayettetravel.com/event/annual-christmas-party/36611/",
-    "allDay": true,
-    "verify": "The start time wasn't listed. Check the event page."
-   },
    {
     "id": "fdf46437b18",
     "cats": [
@@ -577,20 +593,6 @@
     "url": "https://www.lafayettetravel.com/event/christmas-at-the-bayou-christmas-concert/45864/",
     "allDay": true,
     "endDate": "2026-12-13"
-   },
-   {
-    "id": "fa622181a4d",
-    "cats": [
-     "music"
-    ],
-    "title": "Christmas in Scott",
-    "start": "2026-12-06",
-    "venue": "City of Scott",
-    "map": "City of Scott Scott LA",
-    "desc": "Christmas in Scott Annual Event Sunday, December 6, 2026 2:30pm to 5:30pm Pictures with Santa, Hayrides, Face Painting, Giveaways, Christmas Movie,...",
-    "source": "Lafayette Travel",
-    "url": "https://www.lafayettetravel.com/event/christmas-in-scott/49478/",
-    "allDay": true
    },
    {
     "id": "fdbd5d07efd",
@@ -797,7 +799,7 @@
     "endDate": "2026-12-11"
    }
   ],
-  "read_on": "2026-12-03"
+  "read_on": "2026-12-04"
  },
  "free:eventbrite": {
   "events": [
@@ -1229,19 +1231,6 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    },
    {
-    "id": "ff67deff474",
-    "cats": [
-     "health"
-    ],
-    "title": "Thursday at the Dog",
-    "start": "2026-12-03T18:00",
-    "venue": "Adopted Dog Brewing, 329 Dulles Dr",
-    "map": "Adopted Dog Brewing Lafayette LA",
-    "desc": "A 3.1-mile group run, then $1 off every beer. Every Thursday.",
-    "source": "Cajun Road Runners",
-    "url": "https://cajunroadrunners.com/group-runs/"
-   },
-   {
     "id": "f578f0c9fee",
     "cats": [
      "health"
@@ -1398,7 +1387,7 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    }
   ],
-  "read_on": "2026-12-03"
+  "read_on": "2026-12-04"
  },
  "free:races": {
   "events": [
@@ -1671,6 +1660,6 @@
     "url": "https://runsignup.com/Race/LA/Lafayette/TheHubLafayetteRunwell5KWalkRun"
    }
   ],
-  "read_on": "2026-12-03"
+  "read_on": "2026-12-04"
  }
 }
