@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-04T05:55-06:00",
- "today": "2026-12-04",
- "showThrough": "2027-01-01",
+ "updated": "2026-12-05T05:45-06:00",
+ "today": "2026-12-05",
+ "showThrough": "2027-01-02",
  "mode": "free",
  "sources": [
   {
    "name": "Moncus Park",
    "ok": true,
    "notes": [],
-   "events": 7
+   "events": 8
   },
   {
    "name": "Downtown Lafayette",
    "ok": true,
    "notes": [],
-   "events": 3
+   "events": 2
   },
   {
    "name": "Acadiana Center for the Arts",
    "ok": true,
    "notes": [],
-   "events": 9
+   "events": 8
   },
   {
    "name": "Hilliard Art Museum",
@@ -34,7 +34,7 @@
    "notes": [
     "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 404"
    ],
-   "events": 13
+   "events": 11
   },
   {
    "name": "Eventbrite",
@@ -44,13 +44,13 @@
     "https://www.eventbrite.com/d/la--lafayette/food-and-drink--events/: HTTP 405",
     "https://www.eventbrite.com/d/la--lafayette/music--events/: HTTP 405"
    ],
-   "events": 15
+   "events": 14
   },
   {
    "name": "Cajun Road Runners",
    "ok": true,
    "notes": [],
-   "events": 24
+   "events": 25
   },
   {
    "name": "My Mind is Racing",
@@ -60,65 +60,6 @@
   }
  ],
  "events": [
-  {
-   "id": "f9dae900771",
-   "cats": [
-    "music"
-   ],
-   "title": "Chorale Acadienne Presents: Christmas by Candlelight",
-   "start": "2026-12-01",
-   "venue": "St. Mary Mother of the Church",
-   "map": "St. Mary Mother of the Church Lafayette LA",
-   "desc": "Join Chorale Acadienne for Christmas by Candlelight, two beautiful evenings of music and merriment at St. Mary Catholic Church in Lafayette, Louisiana...",
-   "source": "Lafayette Travel",
-   "url": "https://www.lafayettetravel.com/event/chorale-acadienne-presents%3a-christmas-by-candlelight/45834/",
-   "allDay": true,
-   "endDate": "2026-12-04"
-  },
-  {
-   "id": "fb8f9957552",
-   "cats": [
-    "music"
-   ],
-   "title": "Weekly SINGO Music Bingo Nights at New Orleans Original Daiquiris Lafayette",
-   "start": "2026-12-04",
-   "venue": "New Orleans Original Daiquiris",
-   "map": "1812 West Pinhook Road Lafayette LA",
-   "desc": "Weekly SINGO Music Bingo Nights at New Orleans Original Daiquiris - Lafayette",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/weekly-singo-music-bingo-nights-at-new-orleans-original-daiquiris-lafayette-tickets-1977411714669",
-   "allDay": true,
-   "seen": "2026-12-03"
-  },
-  {
-   "id": "f0226df0aef",
-   "cats": [
-    "music"
-   ],
-   "title": "Twinkle Light Night",
-   "start": "2026-12-04T18:00",
-   "venue": "Children's Museum of Acadiana",
-   "map": "Children's Museum of Acadiana Lafayette LA",
-   "desc": "Kids & Family event in Downtown Lafayette.",
-   "source": "Downtown Lafayette",
-   "url": "https://www.downtownlafayette.org/events",
-   "end": "2026-12-04T20:00"
-  },
-  {
-   "id": "f2780b1398a",
-   "cats": [
-    "music"
-   ],
-   "title": "Christmas by Candlelight: Glorious Season | Grantee Event",
-   "start": "2026-12-04T19:00",
-   "venue": "Lafayette",
-   "map": "Lafayette LA",
-   "desc": "Chorale Acadienne presents Christmas by Candlelight: Glorious Season, a joyous holiday celebration featuring an original holiday composition by director Rusty Roden as well as selections from Handel’s Messiah.",
-   "source": "Acadiana Center for the Arts",
-   "url": "https://choraleacadienne.com/season?occurrence=2026-12-04",
-   "end": "2026-12-04T20:30",
-   "free": true
-  },
   {
    "id": "fdbd5d07efd",
    "cats": [
@@ -1068,6 +1009,34 @@
    "desc": "A 3.1-mile group run, then $1 off every beer. Every Thursday.",
    "source": "Cajun Road Runners",
    "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "fde54c431dd",
+   "cats": [
+    "health"
+   ],
+   "title": "Saturday Long Run",
+   "start": "2027-01-02T06:00",
+   "venue": "Red Lerille's back lot, by Moncus Park",
+   "map": "Red Lerille's Health and Racquet Club Lafayette LA",
+   "desc": "The Cajun Road Runners' weekly long run, starting at 6 AM sharp. Several distances, up to 10+ miles, with water stops along the way.",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "f8a82340bec",
+   "cats": [
+    "food"
+   ],
+   "title": "Lafayette Farmers & Artisans Market",
+   "start": "2027-01-02T08:00",
+   "venue": "Moncus Park",
+   "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
+   "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
+   "source": "Moncus Park",
+   "url": "https://moncuspark.org/calendar-events/farmersmarket/",
+   "end": "2027-01-02T12:00",
+   "free": true
   },
   {
    "id": "mo1",

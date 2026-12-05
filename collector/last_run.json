@@ -1,23 +1,23 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "sources": [
   {
    "name": "Moncus Park",
    "ok": true,
    "notes": [],
-   "events": 7
+   "events": 8
   },
   {
    "name": "Downtown Lafayette",
    "ok": true,
    "notes": [],
-   "events": 3
+   "events": 2
   },
   {
    "name": "Acadiana Center for the Arts",
    "ok": true,
    "notes": [],
-   "events": 9
+   "events": 8
   },
   {
    "name": "Hilliard Art Museum",
@@ -31,7 +31,7 @@
    "notes": [
     "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 404"
    ],
-   "events": 13
+   "events": 11
   },
   {
    "name": "Eventbrite",
@@ -41,13 +41,13 @@
     "https://www.eventbrite.com/d/la--lafayette/food-and-drink--events/: HTTP 405",
     "https://www.eventbrite.com/d/la--lafayette/music--events/: HTTP 405"
    ],
-   "events": 15
+   "events": 14
   },
   {
    "name": "Cajun Road Runners",
    "ok": true,
    "notes": [],
-   "events": 24
+   "events": 25
   },
   {
    "name": "My Mind is Racing",
@@ -57,70 +57,36 @@
   }
  ],
  "dropped": {
-  "no matching category": 30,
+  "no matching category": 31,
   "cancelled or postponed": 1,
   "long-running exhibition": 13,
   "outside the Lafayette area": 3
  },
  "added": [
   {
-   "title": "Ballet de Noël Acadien",
-   "start": "2026-12-18T18:30",
-   "venue": "Acadiana Center for the Arts",
+   "title": "Saturday Long Run",
+   "start": "2027-01-02T06:00",
+   "venue": "Red Lerille's back lot, by Moncus Park",
    "cats": [
-    "music"
+    "health"
    ],
-   "url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-18",
+   "url": "https://cajunroadrunners.com/group-runs/",
    "verify": null,
-   "source": "Acadiana Center for the Arts"
+   "source": "Cajun Road Runners"
   },
   {
-   "title": "Ballet de Noël Acadien",
-   "start": "2026-12-19T18:30",
-   "venue": "Acadiana Center for the Arts",
+   "title": "Lafayette Farmers & Artisans Market",
+   "start": "2027-01-02T08:00",
+   "venue": "Moncus Park",
    "cats": [
-    "music"
+    "food"
    ],
-   "url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-19",
+   "url": "https://moncuspark.org/calendar-events/farmersmarket/",
    "verify": null,
-   "source": "Acadiana Center for the Arts"
-  },
-  {
-   "title": "Ballet de Noël Acadien",
-   "start": "2026-12-20T18:30",
-   "venue": "Acadiana Center for the Arts",
-   "cats": [
-    "music"
-   ],
-   "url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-20",
-   "verify": null,
-   "source": "Acadiana Center for the Arts"
-  },
-  {
-   "title": "Ballet de Noël Acadien",
-   "start": "2026-12-21T18:30",
-   "venue": "Acadiana Center for the Arts",
-   "cats": [
-    "music"
-   ],
-   "url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-21",
-   "verify": null,
-   "source": "Acadiana Center for the Arts"
+   "source": "Moncus Park"
   }
  ],
- "gone": [
-  {
-   "title": "Christmas in Scott",
-   "start": "2026-12-06",
-   "venue": "City of Scott",
-   "cats": [
-    "music"
-   ],
-   "url": "https://www.lafayettetravel.com/event/christmas-in-scott/49478/",
-   "verify": null,
-   "source": "Lafayette Travel"
-  }
- ],
+ "gone": [],
  "moved": [],
  "needs_check": [
   {

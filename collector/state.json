@@ -122,7 +122,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-04"
+  "read_on": "2026-12-05"
  },
  "free:downtown": {
   "events": [
@@ -140,20 +140,6 @@
     "url": "https://www.downtownlafayette.org/events",
     "end": "2026-11-21T23:00",
     "verify": "The listing's end date is unclear. Check with the venue."
-   },
-   {
-    "id": "f0226df0aef",
-    "cats": [
-     "music"
-    ],
-    "title": "Twinkle Light Night",
-    "start": "2026-12-04T18:00",
-    "venue": "Children's Museum of Acadiana",
-    "map": "Children's Museum of Acadiana Lafayette LA",
-    "desc": "Kids & Family event in Downtown Lafayette.",
-    "source": "Downtown Lafayette",
-    "url": "https://www.downtownlafayette.org/events",
-    "end": "2026-12-04T20:00"
    },
    {
     "id": "fba76855180",
@@ -243,7 +229,7 @@
     "endDate": "2027-05-02"
    }
   ],
-  "read_on": "2026-12-04"
+  "read_on": "2026-12-05"
  },
  "free:aca": {
   "events": [
@@ -383,18 +369,18 @@
     "price": "$35"
    },
    {
-    "id": "f6bd3727324",
+    "id": "f4abcd0afca",
     "cats": [
      "music"
     ],
     "title": "Kate Gordon: Tender Terrain",
-    "start": "2026-12-04T09:00",
+    "start": "2026-12-05T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-04",
-    "end": "2026-12-04T17:00",
+    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-05",
+    "end": "2026-12-05T17:00",
     "free": true
    },
    {
@@ -458,7 +444,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-04"
+  "read_on": "2026-12-05"
  },
  "free:hilliard": {
   "events": [
@@ -531,7 +517,7 @@
     "end": "2026-12-02T20:00"
    }
   ],
-  "read_on": "2026-12-04"
+  "read_on": "2026-12-05"
  },
  "free:lafayette_travel": {
   "events": [
@@ -548,21 +534,6 @@
     "url": "https://www.lafayettetravel.com/event/cajun-country-run-2026-%e2%80%94-half-marathon-10k-5k-%26-fun-run/49713/",
     "featured": true,
     "start": "2026-12-19T07:30"
-   },
-   {
-    "id": "f9dae900771",
-    "cats": [
-     "music"
-    ],
-    "title": "Chorale Acadienne Presents: Christmas by Candlelight",
-    "start": "2026-12-01",
-    "venue": "St. Mary Mother of the Church",
-    "map": "St. Mary Mother of the Church Lafayette LA",
-    "desc": "Join Chorale Acadienne for Christmas by Candlelight, two beautiful evenings of music and merriment at St. Mary Catholic Church in Lafayette, Louisiana...",
-    "source": "Lafayette Travel",
-    "url": "https://www.lafayettetravel.com/event/chorale-acadienne-presents%3a-christmas-by-candlelight/45834/",
-    "allDay": true,
-    "endDate": "2026-12-04"
    },
    {
     "id": "fa6f7d0f301",
@@ -607,21 +578,6 @@
     "source": "Lafayette Travel",
     "url": "https://www.lafayettetravel.com/event/cocktail-de-noel/49706/",
     "allDay": true
-   },
-   {
-    "id": "f4110c7f3f7",
-    "cats": [
-     "music"
-    ],
-    "title": "Festival of Lights",
-    "start": "2026-12-04",
-    "venue": "Oil Center Association",
-    "map": "Oil Center Association Lafayette LA",
-    "desc": "Festival of Lights in the Oil Center, Presented by Heymann Holdings! Celebrate the holiday season with festive lights, family fun, and a little...",
-    "source": "Lafayette Travel",
-    "url": "https://www.lafayettetravel.com/event/festival-of-lights/47711/",
-    "allDay": true,
-    "featured": true
    },
    {
     "id": "f0ee975695a",
@@ -799,7 +755,7 @@
     "endDate": "2026-12-11"
    }
   ],
-  "read_on": "2026-12-04"
+  "read_on": "2026-12-05"
  },
  "free:eventbrite": {
   "events": [
@@ -1335,6 +1291,19 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    },
    {
+    "id": "fde54c431dd",
+    "cats": [
+     "health"
+    ],
+    "title": "Saturday Long Run",
+    "start": "2027-01-02T06:00",
+    "venue": "Red Lerille's back lot, by Moncus Park",
+    "map": "Red Lerille's Health and Racquet Club Lafayette LA",
+    "desc": "The Cajun Road Runners' weekly long run, starting at 6 AM sharp. Several distances, up to 10+ miles, with water stops along the way.",
+    "source": "Cajun Road Runners",
+    "url": "https://cajunroadrunners.com/group-runs/"
+   },
+   {
     "id": "fd0fb4ab651",
     "cats": [
      "health"
@@ -1387,7 +1356,7 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    }
   ],
-  "read_on": "2026-12-04"
+  "read_on": "2026-12-05"
  },
  "free:races": {
   "events": [
@@ -1660,6 +1629,6 @@
     "url": "https://runsignup.com/Race/LA/Lafayette/TheHubLafayetteRunwell5KWalkRun"
    }
   ],
-  "read_on": "2026-12-04"
+  "read_on": "2026-12-05"
  }
 }
