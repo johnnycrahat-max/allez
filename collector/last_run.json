@@ -1,23 +1,23 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "sources": [
   {
    "name": "Moncus Park",
    "ok": true,
    "notes": [],
-   "events": 8
+   "events": 7
   },
   {
    "name": "Downtown Lafayette",
    "ok": true,
    "notes": [],
-   "events": 2
+   "events": 1
   },
   {
    "name": "Acadiana Center for the Arts",
    "ok": true,
    "notes": [],
-   "events": 8
+   "events": 7
   },
   {
    "name": "Hilliard Art Museum",
@@ -41,7 +41,7 @@
     "https://www.eventbrite.com/d/la--lafayette/food-and-drink--events/: HTTP 405",
     "https://www.eventbrite.com/d/la--lafayette/music--events/: HTTP 405"
    ],
-   "events": 14
+   "events": 10
   },
   {
    "name": "Cajun Road Runners",
@@ -57,49 +57,49 @@
   }
  ],
  "dropped": {
-  "no matching category": 31,
+  "no matching category": 29,
   "cancelled or postponed": 1,
-  "long-running exhibition": 13,
+  "long-running exhibition": 12,
   "outside the Lafayette area": 3
  },
  "added": [
   {
-   "title": "Saturday Long Run",
-   "start": "2027-01-02T06:00",
-   "venue": "Red Lerille's back lot, by Moncus Park",
+   "title": "Mercy Kitchen's Christmas with Kris Jenner Brunch",
+   "start": "2026-12-20",
+   "venue": "Mercy Kitchen",
+   "cats": [
+    "food"
+   ],
+   "url": "https://www.lafayettetravel.com/event/mercy-kitchens-christmas-with-kris-jenner-brunch/49667/",
+   "verify": null,
+   "source": "Lafayette Travel"
+  },
+  {
+   "title": "New Year's Noon Carnival and Countdown",
+   "start": "2026-12-31",
+   "venue": "Children's Museum of Acadiana",
+   "cats": [
+    "music"
+   ],
+   "url": "https://www.lafayettetravel.com/event/new-years-noon-carnival-and-countdown/46019/",
+   "verify": null,
+   "source": "Lafayette Travel"
+  },
+  {
+   "title": "Sunday Run Day",
+   "start": "2027-01-03T17:00",
+   "venue": "Corner Bar, Johnston St",
    "cats": [
     "health"
    ],
    "url": "https://cajunroadrunners.com/group-runs/",
    "verify": null,
    "source": "Cajun Road Runners"
-  },
-  {
-   "title": "Lafayette Farmers & Artisans Market",
-   "start": "2027-01-02T08:00",
-   "venue": "Moncus Park",
-   "cats": [
-    "food"
-   ],
-   "url": "https://moncuspark.org/calendar-events/farmersmarket/",
-   "verify": null,
-   "source": "Moncus Park"
   }
  ],
  "gone": [],
  "moved": [],
  "needs_check": [
-  {
-   "title": "WHOP BEZZY LIVE IN CONCERT!!!",
-   "start": "2026-12-05",
-   "venue": "GRANT ST DANCE HALL",
-   "cats": [
-    "music"
-   ],
-   "url": "https://www.eventbrite.com/e/whop-bezzy-live-in-concert-tickets-2003309672157",
-   "verify": "The start time wasn't listed. Check the event page.",
-   "source": "Eventbrite"
-  },
   {
    "title": "The Nutcracker",
    "start": "2026-12-12",

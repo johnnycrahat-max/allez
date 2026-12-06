@@ -122,7 +122,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-05"
+  "read_on": "2026-12-06"
  },
  "free:downtown": {
   "events": [
@@ -140,20 +140,6 @@
     "url": "https://www.downtownlafayette.org/events",
     "end": "2026-11-21T23:00",
     "verify": "The listing's end date is unclear. Check with the venue."
-   },
-   {
-    "id": "fba76855180",
-    "cats": [
-     "music"
-    ],
-    "title": "Home for the Holidays with the Dopsie Family: Christmas Tree Concert",
-    "start": "2026-12-05T18:00",
-    "venue": "Parc Sans Souci",
-    "map": "Parc Sans Souci Lafayette LA",
-    "desc": "Merry & Bright event in Downtown Lafayette.",
-    "source": "Downtown Lafayette",
-    "url": "https://www.downtownlafayette.org/events",
-    "end": "2026-12-05T21:00"
    },
    {
     "id": "fc67220d8b2",
@@ -229,7 +215,7 @@
     "endDate": "2027-05-02"
    }
   ],
-  "read_on": "2026-12-05"
+  "read_on": "2026-12-06"
  },
  "free:aca": {
   "events": [
@@ -369,18 +355,18 @@
     "price": "$35"
    },
    {
-    "id": "f4abcd0afca",
+    "id": "f7866b1e30d",
     "cats": [
      "music"
     ],
     "title": "Kate Gordon: Tender Terrain",
-    "start": "2026-12-05T09:00",
+    "start": "2026-12-06T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-05",
-    "end": "2026-12-05T17:00",
+    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-06",
+    "end": "2026-12-06T17:00",
     "free": true
    },
    {
@@ -429,6 +415,21 @@
     "price": "$35"
    },
    {
+    "id": "f4e6f5a4c17",
+    "cats": [
+     "music"
+    ],
+    "title": "We Will Rock You (Streva Productions)",
+    "start": "2027-01-14T19:00",
+    "venue": "Lafayette",
+    "map": "Lafayette LA",
+    "desc": "WE WILL ROCK YOU, produced by Streva Productions and directed by Jenny Ballard, the worldwide smash-hit musical by Queen and Ben Elton is coming to Acadiana Center for the Arts January 14-16 for four electrifying performances!",
+    "source": "Acadiana Center for the Arts",
+    "url": "https://acadianacenterforthearts.org/events/we-will-rock-you/?occurrence=2027-01-14",
+    "endDate": "2027-01-16",
+    "free": true
+   },
+   {
     "id": "fad9e93a524",
     "cats": [
      "music"
@@ -444,7 +445,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-05"
+  "read_on": "2026-12-06"
  },
  "free:hilliard": {
   "events": [
@@ -517,7 +518,7 @@
     "end": "2026-12-02T20:00"
    }
   ],
-  "read_on": "2026-12-05"
+  "read_on": "2026-12-06"
  },
  "free:lafayette_travel": {
   "events": [
@@ -564,20 +565,6 @@
     "url": "https://www.lafayettetravel.com/event/christmas-at-the-bayou-christmas-concert/45864/",
     "allDay": true,
     "endDate": "2026-12-13"
-   },
-   {
-    "id": "fdbd5d07efd",
-    "cats": [
-     "food"
-    ],
-    "title": "Cocktail de Noel",
-    "start": "2026-12-05",
-    "venue": "Alliance Francaise Lafayette",
-    "map": "Alliance Francaise Lafayette Lafayette LA",
-    "desc": "Come celebrate the holiday season with a warm and festive evening! 📅 Date: Saturday, December 5, 2026 ⏰ Time: 6:00 PM – 8:00 PM 📍 Location: Centre...",
-    "source": "Lafayette Travel",
-    "url": "https://www.lafayettetravel.com/event/cocktail-de-noel/49706/",
-    "allDay": true
    },
    {
     "id": "f0ee975695a",
@@ -652,17 +639,31 @@
     "allDay": true
    },
    {
-    "id": "fe7d7fdf5eb",
+    "id": "f4085105c8d",
+    "cats": [
+     "food"
+    ],
+    "title": "Mercy Kitchen's Christmas with Kris Jenner Brunch",
+    "start": "2026-12-20",
+    "venue": "Mercy Kitchen",
+    "map": "Mercy Kitchen Lafayette LA",
+    "desc": "Join us on December 20th for our Christmas with Kris themed Brunch! We will have DJ RV playing holiday tunes along with our Christmas cocktails and...",
+    "source": "Lafayette Travel",
+    "url": "https://www.lafayettetravel.com/event/mercy-kitchens-christmas-with-kris-jenner-brunch/49667/",
+    "allDay": true
+   },
+   {
+    "id": "f2ed8ce39db",
     "cats": [
      "music"
     ],
-    "title": "Music Mosaic: A Year of Sound and Place - Amelia Powell and Luke Huval",
-    "start": "2026-12-05",
+    "title": "New Year's Noon Carnival and Countdown",
+    "start": "2026-12-31",
     "venue": "Children's Museum of Acadiana",
     "map": "Children's Museum of Acadiana Lafayette LA",
-    "desc": "This community-based arts initiative features monthly performances by local musicians, each representing a distinct musical genre rooted in...",
+    "desc": "Get ready for an unforgettable experience at the 29th Annual New Year’s Noon Carnival and Countdown at the Children’s Museum of Acadiana! This is the...",
     "source": "Lafayette Travel",
-    "url": "https://www.lafayettetravel.com/event/music-mosaic%3a-a-year-of-sound-and-place-amelia-powell-and-luke-huval/46457/",
+    "url": "https://www.lafayettetravel.com/event/new-years-noon-carnival-and-countdown/46019/",
     "allDay": true
    },
    {
@@ -755,7 +756,7 @@
     "endDate": "2026-12-11"
    }
   ],
-  "read_on": "2026-12-05"
+  "read_on": "2026-12-06"
  },
  "free:eventbrite": {
   "events": [
@@ -1239,19 +1240,6 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    },
    {
-    "id": "f3f7e3df3f1",
-    "cats": [
-     "health"
-    ],
-    "title": "Saturday Long Run",
-    "start": "2026-12-05T06:00",
-    "venue": "Red Lerille's back lot, by Moncus Park",
-    "map": "Red Lerille's Health and Racquet Club Lafayette LA",
-    "desc": "The Cajun Road Runners' weekly long run, starting at 6 AM sharp. Several distances, up to 10+ miles, with water stops along the way.",
-    "source": "Cajun Road Runners",
-    "url": "https://cajunroadrunners.com/group-runs/"
-   },
-   {
     "id": "fc6a55caacb",
     "cats": [
      "health"
@@ -1354,9 +1342,22 @@
     "desc": "A social 3.5-mile run, and your first beer is free. Every Sunday (6 PM in summer).",
     "source": "Cajun Road Runners",
     "url": "https://cajunroadrunners.com/group-runs/"
+   },
+   {
+    "id": "f0d0a0ce526",
+    "cats": [
+     "health"
+    ],
+    "title": "Sunday Run Day",
+    "start": "2027-01-03T17:00",
+    "venue": "Corner Bar, Johnston St",
+    "map": "Corner Bar Johnston Street Lafayette LA",
+    "desc": "A social 3.5-mile run, and your first beer is free. Every Sunday (6 PM in summer).",
+    "source": "Cajun Road Runners",
+    "url": "https://cajunroadrunners.com/group-runs/"
    }
   ],
-  "read_on": "2026-12-05"
+  "read_on": "2026-12-06"
  },
  "free:races": {
   "events": [
@@ -1629,6 +1630,6 @@
     "url": "https://runsignup.com/Race/LA/Lafayette/TheHubLafayetteRunwell5KWalkRun"
    }
   ],
-  "read_on": "2026-12-05"
+  "read_on": "2026-12-06"
  }
 }

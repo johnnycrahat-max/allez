@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-05T05:45-06:00",
- "today": "2026-12-05",
- "showThrough": "2027-01-02",
+ "updated": "2026-12-06T05:42-06:00",
+ "today": "2026-12-06",
+ "showThrough": "2027-01-03",
  "mode": "free",
  "sources": [
   {
    "name": "Moncus Park",
    "ok": true,
    "notes": [],
-   "events": 8
+   "events": 7
   },
   {
    "name": "Downtown Lafayette",
    "ok": true,
    "notes": [],
-   "events": 2
+   "events": 1
   },
   {
    "name": "Acadiana Center for the Arts",
    "ok": true,
    "notes": [],
-   "events": 8
+   "events": 7
   },
   {
    "name": "Hilliard Art Museum",
@@ -44,7 +44,7 @@
     "https://www.eventbrite.com/d/la--lafayette/food-and-drink--events/: HTTP 405",
     "https://www.eventbrite.com/d/la--lafayette/music--events/: HTTP 405"
    ],
-   "events": 14
+   "events": 10
   },
   {
    "name": "Cajun Road Runners",
@@ -60,137 +60,6 @@
   }
  ],
  "events": [
-  {
-   "id": "fdbd5d07efd",
-   "cats": [
-    "food"
-   ],
-   "title": "Cocktail de Noel",
-   "start": "2026-12-05",
-   "venue": "Alliance Francaise Lafayette",
-   "map": "Alliance Francaise Lafayette Lafayette LA",
-   "desc": "Come celebrate the holiday season with a warm and festive evening! 📅 Date: Saturday, December 5, 2026 ⏰ Time: 6:00 PM – 8:00 PM 📍 Location: Centre...",
-   "source": "Lafayette Travel",
-   "url": "https://www.lafayettetravel.com/event/cocktail-de-noel/49706/",
-   "allDay": true
-  },
-  {
-   "id": "fe7d7fdf5eb",
-   "cats": [
-    "music"
-   ],
-   "title": "Music Mosaic: A Year of Sound and Place - Amelia Powell and Luke Huval",
-   "start": "2026-12-05",
-   "venue": "Children's Museum of Acadiana",
-   "map": "Children's Museum of Acadiana Lafayette LA",
-   "desc": "This community-based arts initiative features monthly performances by local musicians, each representing a distinct musical genre rooted in...",
-   "source": "Lafayette Travel",
-   "url": "https://www.lafayettetravel.com/event/music-mosaic%3a-a-year-of-sound-and-place-amelia-powell-and-luke-huval/46457/",
-   "allDay": true
-  },
-  {
-   "id": "f23c7e8f95f",
-   "cats": [
-    "music"
-   ],
-   "title": "Cooking Demonstration Featuring Madeline Ardoin",
-   "start": "2026-12-05",
-   "venue": "Prairie Acadian Cultural Center",
-   "map": "250 Park Avenue Eunice LA",
-   "desc": "Head on over to the Prairie Acadian Cultural Center for a free cooking demonstration!",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/cooking-demonstration-featuring-madeline-ardoin-tickets-2005646846709",
-   "allDay": true,
-   "seen": "2026-12-03"
-  },
-  {
-   "id": "f77b431481a",
-   "cats": [
-    "music"
-   ],
-   "title": "Dylan Aucoin & The Judice Ramblers Live at American Legion Post 77",
-   "start": "2026-12-05",
-   "venue": "American Legion Post 77",
-   "map": "213 American Legion Drive Rayne LA",
-   "desc": "Dance to Dylan Aucoin & The Judice Ramblers live at American Legion Post 77 in Rayne for an evening of Cajun music and dancing!",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/dylan-aucoin-the-judice-ramblers-live-at-american-legion-post-77-tickets-1999299589893",
-   "allDay": true,
-   "seen": "2026-12-03"
-  },
-  {
-   "id": "f80ba0cd02f",
-   "cats": [
-    "music"
-   ],
-   "title": "WHOP BEZZY LIVE IN CONCERT!!!",
-   "start": "2026-12-05",
-   "venue": "GRANT ST DANCE HALL",
-   "map": "113 W GRANT ST LAFAYETTE LA",
-   "desc": "**One BIG AZZ SAGITTARIUS PARTY** WHOP BEZZY LIVE IN CONCERT!!",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/whop-bezzy-live-in-concert-tickets-2003309672157",
-   "allDay": true,
-   "verify": "The start time wasn't listed. Check the event page.",
-   "seen": "2026-12-03"
-  },
-  {
-   "id": "f3f7e3df3f1",
-   "cats": [
-    "health"
-   ],
-   "title": "Saturday Long Run",
-   "start": "2026-12-05T06:00",
-   "venue": "Red Lerille's back lot, by Moncus Park",
-   "map": "Red Lerille's Health and Racquet Club Lafayette LA",
-   "desc": "The Cajun Road Runners' weekly long run, starting at 6 AM sharp. Several distances, up to 10+ miles, with water stops along the way.",
-   "source": "Cajun Road Runners",
-   "url": "https://cajunroadrunners.com/group-runs/"
-  },
-  {
-   "id": "fc1f51cae5f",
-   "cats": [
-    "food"
-   ],
-   "title": "Lafayette Farmers & Artisans Market",
-   "start": "2026-12-05T08:00",
-   "venue": "Moncus Park",
-   "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-   "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
-   "source": "Moncus Park",
-   "url": "https://moncuspark.org/calendar-events/farmersmarket/",
-   "end": "2026-12-05T12:00",
-   "free": true
-  },
-  {
-   "id": "fc9e5798af5",
-   "cats": [
-    "music"
-   ],
-   "title": "Artist Talk: Kate Gordon",
-   "start": "2026-12-05T13:00",
-   "venue": "Acadiana Center for the Arts",
-   "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
-   "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
-   "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/events/community-zine-2/?occurrence=2026-12-05",
-   "end": "2026-12-05T15:00",
-   "free": true
-  },
-  {
-   "id": "fba76855180",
-   "cats": [
-    "music"
-   ],
-   "title": "Home for the Holidays with the Dopsie Family: Christmas Tree Concert",
-   "start": "2026-12-05T18:00",
-   "venue": "Parc Sans Souci",
-   "map": "Parc Sans Souci Lafayette LA",
-   "desc": "Merry & Bright event in Downtown Lafayette.",
-   "source": "Downtown Lafayette",
-   "url": "https://www.downtownlafayette.org/events",
-   "end": "2026-12-05T21:00"
-  },
   {
    "id": "fd0fb4ab651",
    "cats": [
@@ -757,6 +626,20 @@
    "free": true
   },
   {
+   "id": "f4085105c8d",
+   "cats": [
+    "food"
+   ],
+   "title": "Mercy Kitchen's Christmas with Kris Jenner Brunch",
+   "start": "2026-12-20",
+   "venue": "Mercy Kitchen",
+   "map": "Mercy Kitchen Lafayette LA",
+   "desc": "Join us on December 20th for our Christmas with Kris themed Brunch! We will have DJ RV playing holiday tunes along with our Christmas cocktails and...",
+   "source": "Lafayette Travel",
+   "url": "https://www.lafayettetravel.com/event/mercy-kitchens-christmas-with-kris-jenner-brunch/49667/",
+   "allDay": true
+  },
+  {
    "id": "f8e8bd8fdb9",
    "cats": [
     "health"
@@ -966,6 +849,20 @@
    "url": "https://cajunroadrunners.com/group-runs/"
   },
   {
+   "id": "f2ed8ce39db",
+   "cats": [
+    "music"
+   ],
+   "title": "New Year's Noon Carnival and Countdown",
+   "start": "2026-12-31",
+   "venue": "Children's Museum of Acadiana",
+   "map": "Children's Museum of Acadiana Lafayette LA",
+   "desc": "Get ready for an unforgettable experience at the 29th Annual New Year’s Noon Carnival and Countdown at the Children’s Museum of Acadiana! This is the...",
+   "source": "Lafayette Travel",
+   "url": "https://www.lafayettetravel.com/event/new-years-noon-carnival-and-countdown/46019/",
+   "allDay": true
+  },
+  {
    "id": "fbb77b6cf8c",
    "cats": [
     "music"
@@ -1037,6 +934,19 @@
    "url": "https://moncuspark.org/calendar-events/farmersmarket/",
    "end": "2027-01-02T12:00",
    "free": true
+  },
+  {
+   "id": "f0d0a0ce526",
+   "cats": [
+    "health"
+   ],
+   "title": "Sunday Run Day",
+   "start": "2027-01-03T17:00",
+   "venue": "Corner Bar, Johnston St",
+   "map": "Corner Bar Johnston Street Lafayette LA",
+   "desc": "A social 3.5-mile run, and your first beer is free. Every Sunday (6 PM in summer).",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/"
   },
   {
    "id": "mo1",
