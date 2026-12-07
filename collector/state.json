@@ -122,7 +122,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-06"
+  "read_on": "2026-12-07"
  },
  "free:downtown": {
   "events": [
@@ -215,7 +215,7 @@
     "endDate": "2027-05-02"
    }
   ],
-  "read_on": "2026-12-06"
+  "read_on": "2026-12-07"
  },
  "free:aca": {
   "events": [
@@ -355,18 +355,18 @@
     "price": "$35"
    },
    {
-    "id": "f7866b1e30d",
+    "id": "fdec0fcaed1",
     "cats": [
      "music"
     ],
     "title": "Kate Gordon: Tender Terrain",
-    "start": "2026-12-06T09:00",
+    "start": "2026-12-07T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-06",
-    "end": "2026-12-06T17:00",
+    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-07",
+    "end": "2026-12-07T17:00",
     "free": true
    },
    {
@@ -445,7 +445,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-06"
+  "read_on": "2026-12-07"
  },
  "free:hilliard": {
   "events": [
@@ -518,7 +518,7 @@
     "end": "2026-12-02T20:00"
    }
   ],
-  "read_on": "2026-12-06"
+  "read_on": "2026-12-07"
  },
  "free:lafayette_travel": {
   "events": [
@@ -535,21 +535,6 @@
     "url": "https://www.lafayettetravel.com/event/cajun-country-run-2026-%e2%80%94-half-marathon-10k-5k-%26-fun-run/49713/",
     "featured": true,
     "start": "2026-12-19T07:30"
-   },
-   {
-    "id": "fa6f7d0f301",
-    "cats": [
-     "music"
-    ],
-    "title": "Christmas Tour of Homes",
-    "start": "2019-12-01",
-    "venue": "Duchamp Opera House",
-    "map": "Duchamp Opera House St. Martinville LA",
-    "desc": "St. Martinville's Garden Club hosts an annual Tour of Homes, which includes several local historic and modern homes, along with a local business,...",
-    "source": "Lafayette Travel",
-    "url": "https://www.lafayettetravel.com/event/christmas-tour-of-homes/22191/",
-    "allDay": true,
-    "verify": "The start time wasn't listed. Check the event page."
    },
    {
     "id": "f46defdc32c",
@@ -697,21 +682,6 @@
     "verify": "The start time wasn't listed. Check the event page."
    },
    {
-    "id": "fed225aba3a",
-    "cats": [
-     "music"
-    ],
-    "title": "St. Martinville Garden Club Christmas Tour of Homes",
-    "start": "2019-12-01",
-    "venue": "City of St. Martinville",
-    "map": "City of St. Martinville St. Martinville LA",
-    "desc": "Join St. Martinville's Garden Club for this special treat. Included are the Presbytere at St. Martin de Tours, 3 private homes and Thifty Way...",
-    "source": "Lafayette Travel",
-    "url": "https://www.lafayettetravel.com/event/st-martinville-garden-club-christmas-tour-of-homes/27898/",
-    "allDay": true,
-    "verify": "The start time wasn't listed. Check the event page."
-   },
-   {
     "id": "f53242d9349",
     "cats": [
      "music"
@@ -756,7 +726,7 @@
     "endDate": "2026-12-11"
    }
   ],
-  "read_on": "2026-12-06"
+  "read_on": "2026-12-07"
  },
  "free:eventbrite": {
   "events": [
@@ -1080,6 +1050,19 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    },
    {
+    "id": "f4500614a69",
+    "cats": [
+     "health"
+    ],
+    "title": "Smoothie Monday Run",
+    "start": "2027-01-04T18:30",
+    "venue": "Smoothie King, 3012 E Milton Ave",
+    "map": "Smoothie King 3012 E Milton Ave Youngsville LA",
+    "desc": "A 3.1-mile group run from Smoothie King in Youngsville. Every Monday.",
+    "source": "Cajun Road Runners",
+    "url": "https://cajunroadrunners.com/group-runs/"
+   },
+   {
     "id": "f56552521a4",
     "cats": [
      "health"
@@ -1292,19 +1275,6 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    },
    {
-    "id": "fd0fb4ab651",
-    "cats": [
-     "health"
-    ],
-    "title": "Sunday Run Day",
-    "start": "2026-12-06T17:00",
-    "venue": "Corner Bar, Johnston St",
-    "map": "Corner Bar Johnston Street Lafayette LA",
-    "desc": "A social 3.5-mile run, and your first beer is free. Every Sunday (6 PM in summer).",
-    "source": "Cajun Road Runners",
-    "url": "https://cajunroadrunners.com/group-runs/"
-   },
-   {
     "id": "f4068846f13",
     "cats": [
      "health"
@@ -1357,7 +1327,7 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    }
   ],
-  "read_on": "2026-12-06"
+  "read_on": "2026-12-07"
  },
  "free:races": {
   "events": [
@@ -1630,6 +1600,6 @@
     "url": "https://runsignup.com/Race/LA/Lafayette/TheHubLafayetteRunwell5KWalkRun"
    }
   ],
-  "read_on": "2026-12-06"
+  "read_on": "2026-12-07"
  }
 }

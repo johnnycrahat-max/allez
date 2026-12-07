@@ -1,5 +1,5 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "sources": [
   {
    "name": "Moncus Park",
@@ -60,35 +60,13 @@
   "no matching category": 29,
   "cancelled or postponed": 1,
   "long-running exhibition": 12,
-  "outside the Lafayette area": 3
+  "outside the Lafayette area": 5
  },
  "added": [
   {
-   "title": "Mercy Kitchen's Christmas with Kris Jenner Brunch",
-   "start": "2026-12-20",
-   "venue": "Mercy Kitchen",
-   "cats": [
-    "food"
-   ],
-   "url": "https://www.lafayettetravel.com/event/mercy-kitchens-christmas-with-kris-jenner-brunch/49667/",
-   "verify": null,
-   "source": "Lafayette Travel"
-  },
-  {
-   "title": "New Year's Noon Carnival and Countdown",
-   "start": "2026-12-31",
-   "venue": "Children's Museum of Acadiana",
-   "cats": [
-    "music"
-   ],
-   "url": "https://www.lafayettetravel.com/event/new-years-noon-carnival-and-countdown/46019/",
-   "verify": null,
-   "source": "Lafayette Travel"
-  },
-  {
-   "title": "Sunday Run Day",
-   "start": "2027-01-03T17:00",
-   "venue": "Corner Bar, Johnston St",
+   "title": "Smoothie Monday Run",
+   "start": "2027-01-04T18:30",
+   "venue": "Smoothie King, 3012 E Milton Ave",
    "cats": [
     "health"
    ],
