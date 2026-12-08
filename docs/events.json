@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07T05:50-06:00",
- "today": "2026-12-07",
- "showThrough": "2027-01-04",
+ "updated": "2026-12-08T05:54-06:00",
+ "today": "2026-12-08",
+ "showThrough": "2027-01-05",
  "mode": "free",
  "sources": [
   {
@@ -74,19 +74,6 @@
    "url": "https://www.lafayettetravel.com/event/toy-drive%3a-american-factory-direct-furniture/49469/",
    "allDay": true,
    "endDate": "2026-12-11"
-  },
-  {
-   "id": "f1dc5479fb1",
-   "cats": [
-    "health"
-   ],
-   "title": "Smoothie Monday Run",
-   "start": "2026-12-07T18:30",
-   "venue": "Smoothie King, 3012 E Milton Ave",
-   "map": "Smoothie King 3012 E Milton Ave Youngsville LA",
-   "desc": "A 3.1-mile group run from Smoothie King in Youngsville. Every Monday.",
-   "source": "Cajun Road Runners",
-   "url": "https://cajunroadrunners.com/group-runs/"
   },
   {
    "id": "f788664834c",
@@ -947,6 +934,20 @@
    "desc": "A 3.1-mile group run from Smoothie King in Youngsville. Every Monday.",
    "source": "Cajun Road Runners",
    "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "f72f4452dba",
+   "cats": [
+    "health"
+   ],
+   "title": "Speedwork at the Track",
+   "start": "2027-01-05T17:00",
+   "venue": "UL Lafayette Track",
+   "map": "University of Louisiana at Lafayette track",
+   "desc": "The Cajun Road Runners Club's weekly track workout. Run any distance. Join the club through its RunSignup page.",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/",
+   "price": "Members only"
   },
   {
    "id": "mo1",

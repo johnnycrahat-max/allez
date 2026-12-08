@@ -122,7 +122,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-07"
+  "read_on": "2026-12-08"
  },
  "free:downtown": {
   "events": [
@@ -215,7 +215,7 @@
     "endDate": "2027-05-02"
    }
   ],
-  "read_on": "2026-12-07"
+  "read_on": "2026-12-08"
  },
  "free:aca": {
   "events": [
@@ -355,18 +355,18 @@
     "price": "$35"
    },
    {
-    "id": "fdec0fcaed1",
+    "id": "f48ac61dec6",
     "cats": [
      "music"
     ],
     "title": "Kate Gordon: Tender Terrain",
-    "start": "2026-12-07T09:00",
+    "start": "2026-12-08T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-07",
-    "end": "2026-12-07T17:00",
+    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-08",
+    "end": "2026-12-08T17:00",
     "free": true
    },
    {
@@ -445,24 +445,10 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-07"
+  "read_on": "2026-12-08"
  },
  "free:hilliard": {
   "events": [
-   {
-    "id": "fdfd81f8a97",
-    "cats": [
-     "music"
-    ],
-    "title": "Bienvenu Lecture Series: Dorothea Lange",
-    "start": "2027-01-21T17:00",
-    "venue": "Hilliard Art Museum",
-    "map": "710 E St Mary Blvd Lafayette LA",
-    "desc": "Join the Hilliard Art Museum for the 2026 John B. Bienvenu Lecture, a deep dive into the legacy of photographer Dorothea Lange, one of the greatest 20th century photographers, whose work is featured in the exhibition Century in Focus: 20th Century Photography…",
-    "source": "Hilliard Art Museum",
-    "url": "https://hilliardartmuseum.org/event/bienvenu-lecture-series-dorothea-lange/",
-    "end": "2027-01-21T18:30"
-   },
    {
     "id": "f3a1886f884",
     "cats": [
@@ -518,7 +504,7 @@
     "end": "2026-12-02T20:00"
    }
   ],
-  "read_on": "2026-12-07"
+  "read_on": "2026-12-08"
  },
  "free:lafayette_travel": {
   "events": [
@@ -726,7 +712,7 @@
     "endDate": "2026-12-11"
    }
   ],
-  "read_on": "2026-12-07"
+  "read_on": "2026-12-08"
  },
  "free:eventbrite": {
   "events": [
@@ -998,19 +984,6 @@
  "free:crrc": {
   "events": [
    {
-    "id": "f1dc5479fb1",
-    "cats": [
-     "health"
-    ],
-    "title": "Smoothie Monday Run",
-    "start": "2026-12-07T18:30",
-    "venue": "Smoothie King, 3012 E Milton Ave",
-    "map": "Smoothie King 3012 E Milton Ave Youngsville LA",
-    "desc": "A 3.1-mile group run from Smoothie King in Youngsville. Every Monday.",
-    "source": "Cajun Road Runners",
-    "url": "https://cajunroadrunners.com/group-runs/"
-   },
-   {
     "id": "f3766bfcfd2",
     "cats": [
      "health"
@@ -1111,6 +1084,20 @@
     ],
     "title": "Speedwork at the Track",
     "start": "2026-12-29T17:00",
+    "venue": "UL Lafayette Track",
+    "map": "University of Louisiana at Lafayette track",
+    "desc": "The Cajun Road Runners Club's weekly track workout. Run any distance. Join the club through its RunSignup page.",
+    "source": "Cajun Road Runners",
+    "url": "https://cajunroadrunners.com/group-runs/",
+    "price": "Members only"
+   },
+   {
+    "id": "f72f4452dba",
+    "cats": [
+     "health"
+    ],
+    "title": "Speedwork at the Track",
+    "start": "2027-01-05T17:00",
     "venue": "UL Lafayette Track",
     "map": "University of Louisiana at Lafayette track",
     "desc": "The Cajun Road Runners Club's weekly track workout. Run any distance. Join the club through its RunSignup page.",
@@ -1327,7 +1314,7 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    }
   ],
-  "read_on": "2026-12-07"
+  "read_on": "2026-12-08"
  },
  "free:races": {
   "events": [
@@ -1600,6 +1587,6 @@
     "url": "https://runsignup.com/Race/LA/Lafayette/TheHubLafayetteRunwell5KWalkRun"
    }
   ],
-  "read_on": "2026-12-07"
+  "read_on": "2026-12-08"
  }
 }

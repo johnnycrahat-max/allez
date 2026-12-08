@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "sources": [
   {
    "name": "Moncus Park",
@@ -64,9 +64,9 @@
  },
  "added": [
   {
-   "title": "Smoothie Monday Run",
-   "start": "2027-01-04T18:30",
-   "venue": "Smoothie King, 3012 E Milton Ave",
+   "title": "Speedwork at the Track",
+   "start": "2027-01-05T17:00",
+   "venue": "UL Lafayette Track",
    "cats": [
     "health"
    ],
