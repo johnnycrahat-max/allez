@@ -1,5 +1,5 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "sources": [
   {
    "name": "Moncus Park",
@@ -17,7 +17,7 @@
    "name": "Acadiana Center for the Arts",
    "ok": true,
    "notes": [],
-   "events": 7
+   "events": 8
   },
   {
    "name": "Hilliard Art Museum",
@@ -57,16 +57,27 @@
   }
  ],
  "dropped": {
-  "no matching category": 29,
+  "no matching category": 32,
   "cancelled or postponed": 1,
-  "long-running exhibition": 12,
-  "outside the Lafayette area": 5
+  "long-running exhibition": 11,
+  "outside the Lafayette area": 2
  },
  "added": [
   {
-   "title": "Speedwork at the Track",
-   "start": "2027-01-05T17:00",
-   "venue": "UL Lafayette Track",
+   "title": "Sebastian Lodrige: Burden | Artificial & Natural",
+   "start": "2026-12-09T09:00",
+   "venue": "Lafayette",
+   "cats": [
+    "music"
+   ],
+   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-09",
+   "verify": null,
+   "source": "Acadiana Center for the Arts"
+  },
+  {
+   "title": "Tap Room Wednesday Run",
+   "start": "2027-01-06T18:00",
+   "venue": "The Tap Room, River Ranch",
    "cats": [
     "health"
    ],

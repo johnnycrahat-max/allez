@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T05:54-06:00",
- "today": "2026-12-08",
- "showThrough": "2027-01-05",
+ "updated": "2026-12-09T06:26-06:00",
+ "today": "2026-12-09",
+ "showThrough": "2027-01-06",
  "mode": "free",
  "sources": [
   {
@@ -20,7 +20,7 @@
    "name": "Acadiana Center for the Arts",
    "ok": true,
    "notes": [],
-   "events": 7
+   "events": 8
   },
   {
    "name": "Hilliard Art Museum",
@@ -91,18 +91,19 @@
    "endDate": "2026-12-20"
   },
   {
-   "id": "f56552521a4",
+   "id": "fd3f5206d69",
    "cats": [
-    "health"
+    "music"
    ],
-   "title": "Speedwork at the Track",
-   "start": "2026-12-08T17:00",
-   "venue": "UL Lafayette Track",
-   "map": "University of Louisiana at Lafayette track",
-   "desc": "The Cajun Road Runners Club's weekly track workout. Run any distance. Join the club through its RunSignup page.",
-   "source": "Cajun Road Runners",
-   "url": "https://cajunroadrunners.com/group-runs/",
-   "price": "Members only"
+   "title": "Sebastian Lodrige: Burden | Artificial & Natural",
+   "start": "2026-12-09T09:00",
+   "venue": "Lafayette",
+   "map": "Lafayette LA",
+   "desc": "Listed by Acadiana Center for the Arts.",
+   "source": "Acadiana Center for the Arts",
+   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-09",
+   "endDate": "2026-12-23",
+   "free": true
   },
   {
    "id": "f06e2c57a34",
@@ -948,6 +949,19 @@
    "source": "Cajun Road Runners",
    "url": "https://cajunroadrunners.com/group-runs/",
    "price": "Members only"
+  },
+  {
+   "id": "f67ced11427",
+   "cats": [
+    "health"
+   ],
+   "title": "Tap Room Wednesday Run",
+   "start": "2027-01-06T18:00",
+   "venue": "The Tap Room, River Ranch",
+   "map": "The Tap Room River Ranch Lafayette LA",
+   "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/"
   },
   {
    "id": "mo1",
