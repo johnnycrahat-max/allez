@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T06:26-06:00",
- "today": "2026-12-09",
- "showThrough": "2027-01-06",
+ "updated": "2026-12-10T06:28-06:00",
+ "today": "2026-12-10",
+ "showThrough": "2027-01-07",
  "mode": "free",
  "sources": [
   {
@@ -91,49 +91,6 @@
    "endDate": "2026-12-20"
   },
   {
-   "id": "fd3f5206d69",
-   "cats": [
-    "music"
-   ],
-   "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-   "start": "2026-12-09T09:00",
-   "venue": "Lafayette",
-   "map": "Lafayette LA",
-   "desc": "Listed by Acadiana Center for the Arts.",
-   "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-09",
-   "endDate": "2026-12-23",
-   "free": true
-  },
-  {
-   "id": "f06e2c57a34",
-   "cats": [
-    "music"
-   ],
-   "title": "Artist Round Up: Dioramas",
-   "start": "2026-12-09T18:00",
-   "venue": "Acadiana Center for the Arts",
-   "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
-   "desc": "[et_pb_section fb_built=\"1\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\" global_colors_info=\"{}\"][et_pb_column type=\"4_4\"…",
-   "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/events/artist-round-up-dioramas/?occurrence=2026-12-09",
-   "end": "2026-12-09T20:00",
-   "free": true
-  },
-  {
-   "id": "f63d617d3bc",
-   "cats": [
-    "health"
-   ],
-   "title": "Tap Room Wednesday Run",
-   "start": "2026-12-09T18:00",
-   "venue": "The Tap Room, River Ranch",
-   "map": "The Tap Room River Ranch Lafayette LA",
-   "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
-   "source": "Cajun Road Runners",
-   "url": "https://cajunroadrunners.com/group-runs/"
-  },
-  {
    "id": "fce89e9c4e7",
    "cats": [
     "music"
@@ -161,6 +118,21 @@
    "url": "https://www.eventbrite.com/e/dance-this-holiday-tickets-2004102131424",
    "allDay": true,
    "seen": "2026-12-03"
+  },
+  {
+   "id": "f4a16566b6f",
+   "cats": [
+    "music"
+   ],
+   "title": "Sebastian Lodrige: Burden | Artificial & Natural",
+   "start": "2026-12-10T09:00",
+   "venue": "Lafayette",
+   "map": "Lafayette LA",
+   "desc": "Listed by Acadiana Center for the Arts.",
+   "source": "Acadiana Center for the Arts",
+   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-10",
+   "endDate": "2026-12-23",
+   "free": true
   },
   {
    "id": "f9170b8ddb9",
@@ -962,6 +934,34 @@
    "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
    "source": "Cajun Road Runners",
    "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "f3edbc8fd2d",
+   "cats": [
+    "health"
+   ],
+   "title": "Thursday at the Dog",
+   "start": "2027-01-07T18:00",
+   "venue": "Adopted Dog Brewing, 329 Dulles Dr",
+   "map": "Adopted Dog Brewing Lafayette LA",
+   "desc": "A 3.1-mile group run, then $1 off every beer. Every Thursday.",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "f8200748bae",
+   "cats": [
+    "music"
+   ],
+   "title": "South for Winter",
+   "start": "2027-01-07T19:30",
+   "venue": "Acadiana Center for the Arts",
+   "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
+   "desc": "[et_pb_section fb_built=\"1\" admin_label=\"Description\" _builder_version=\"4.27.9\" global_colors_info=\"{}\"][et_pb_row _builder_version=\"4.27.9\" _module_preset=\"default\" global_colors_info=\"{}\"][et_pb_column type=\"4_4\" _builder_version=\"4.27.9\"…",
+   "source": "Acadiana Center for the Arts",
+   "url": "https://acadianacenterforthearts.org/events/south-for-winter/?occurrence=2027-01-07",
+   "end": "2027-01-07T21:30",
+   "price": "$45"
   },
   {
    "id": "mo1",
