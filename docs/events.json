@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-10T06:28-06:00",
- "today": "2026-12-10",
- "showThrough": "2027-01-07",
+ "updated": "2026-12-11T06:16-06:00",
+ "today": "2026-12-11",
+ "showThrough": "2027-01-08",
  "mode": "free",
  "sources": [
   {
    "name": "Moncus Park",
    "ok": true,
    "notes": [],
-   "events": 7
+   "events": 6
   },
   {
    "name": "Downtown Lafayette",
    "ok": true,
    "notes": [],
-   "events": 1
+   "events": 2
   },
   {
    "name": "Acadiana Center for the Arts",
@@ -26,31 +26,28 @@
    "name": "Hilliard Art Museum",
    "ok": true,
    "notes": [],
-   "events": 2
+   "events": 1
   },
   {
    "name": "Lafayette Travel",
-   "ok": true,
+   "ok": false,
    "notes": [
-    "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 404"
+    "https://www.lafayettetravel.com/blog/stories/post/december-events-spotlight/: HTTP 403",
+    "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 403"
    ],
    "events": 11
   },
   {
    "name": "Eventbrite",
-   "ok": false,
-   "notes": [
-    "https://www.eventbrite.com/d/la--lafayette/all-events/: HTTP 405",
-    "https://www.eventbrite.com/d/la--lafayette/food-and-drink--events/: HTTP 405",
-    "https://www.eventbrite.com/d/la--lafayette/music--events/: HTTP 405"
-   ],
-   "events": 10
+   "ok": true,
+   "notes": [],
+   "events": 16
   },
   {
    "name": "Cajun Road Runners",
    "ok": true,
    "notes": [],
-   "events": 25
+   "events": 24
   },
   {
    "name": "My Mind is Racing",
@@ -91,78 +88,6 @@
    "endDate": "2026-12-20"
   },
   {
-   "id": "fce89e9c4e7",
-   "cats": [
-    "music"
-   ],
-   "title": "Hilliard Society Holiday Party",
-   "start": "2026-12-10",
-   "venue": "Hilliard Art Museum",
-   "map": "710 E St Mary Blvd Lafayette LA",
-   "desc": "Once a year, the Hilliard invites members of the Hilliard Society and Director’s Circle, the museum’s leading circle of support, to a festive evening in the galleries.",
-   "source": "Hilliard Art Museum",
-   "url": "https://hilliardartmuseum.org/event/hilliard-society-holiday-party-2/",
-   "allDay": true
-  },
-  {
-   "id": "f0d8e434288",
-   "cats": [
-    "music"
-   ],
-   "title": "Dance This Holiday",
-   "start": "2026-12-10",
-   "venue": "Wonderland Center for Performing Arts",
-   "map": "2807 Johnston Street Lafayette LA",
-   "desc": "Get into the holiday spirit, hit the dance floor, and celebrate the season together in person!",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/dance-this-holiday-tickets-2004102131424",
-   "allDay": true,
-   "seen": "2026-12-03"
-  },
-  {
-   "id": "f4a16566b6f",
-   "cats": [
-    "music"
-   ],
-   "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-   "start": "2026-12-10T09:00",
-   "venue": "Lafayette",
-   "map": "Lafayette LA",
-   "desc": "Listed by Acadiana Center for the Arts.",
-   "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-10",
-   "endDate": "2026-12-23",
-   "free": true
-  },
-  {
-   "id": "f9170b8ddb9",
-   "cats": [
-    "music"
-   ],
-   "title": "Merry Movie Night – Members & Legacy Circle",
-   "start": "2026-12-10T17:30",
-   "venue": "Lafayette",
-   "map": "Lafayette LA",
-   "desc": "Merry Movie Night Thursday, Dec. 10 | 5:30 to 8 PM | Doerle Pavilion Our annual member appreciation night is getting festive!",
-   "source": "Moncus Park",
-   "url": "https://moncuspark.org/calendar-events/merry-movie-night/",
-   "end": "2026-12-10T20:00",
-   "free": true
-  },
-  {
-   "id": "f578f0c9fee",
-   "cats": [
-    "health"
-   ],
-   "title": "Thursday at the Dog",
-   "start": "2026-12-10T18:00",
-   "venue": "Adopted Dog Brewing, 329 Dulles Dr",
-   "map": "Adopted Dog Brewing Lafayette LA",
-   "desc": "A 3.1-mile group run, then $1 off every beer. Every Thursday.",
-   "source": "Cajun Road Runners",
-   "url": "https://cajunroadrunners.com/group-runs/"
-  },
-  {
    "id": "f46defdc32c",
    "cats": [
     "music"
@@ -190,6 +115,52 @@
    "source": "Lafayette Travel",
    "url": "https://www.lafayettetravel.com/event/lafayette-comedy-presents-brian-posehn/49718/",
    "allDay": true
+  },
+  {
+   "id": "fe07284367c",
+   "cats": [
+    "food",
+    "volunteer"
+   ],
+   "title": "Random Acts of Kindness Spree in Lafayette",
+   "start": "2026-12-11",
+   "venue": "Carpe Diem Cafe & Wine Bar",
+   "map": "812 Jefferson Street Lafayette LA",
+   "desc": "Give back, spread kindness, and discover hidden gems of Lafayette with a remote interactive host.",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/random-acts-of-kindness-spree-in-lafayette-tickets-1997015815061",
+   "allDay": true,
+   "seen": "2026-12-11"
+  },
+  {
+   "id": "f7b92b0c727",
+   "cats": [
+    "music"
+   ],
+   "title": "Weekly SINGO Music Bingo Nights at New Orleans Original Daiquiris Lafayette",
+   "start": "2026-12-11",
+   "venue": "New Orleans Original Daiquiris",
+   "map": "1812 West Pinhook Road Lafayette LA",
+   "desc": "Weekly SINGO Music Bingo Nights at New Orleans Original Daiquiris - Lafayette",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/weekly-singo-music-bingo-nights-at-new-orleans-original-daiquiris-lafayette-tickets-1977411715672",
+   "allDay": true,
+   "seen": "2026-12-11"
+  },
+  {
+   "id": "f7a40aea650",
+   "cats": [
+    "music"
+   ],
+   "title": "Sebastian Lodrige: Burden | Artificial & Natural",
+   "start": "2026-12-11T09:00",
+   "venue": "Lafayette",
+   "map": "Lafayette LA",
+   "desc": "Listed by Acadiana Center for the Arts.",
+   "source": "Acadiana Center for the Arts",
+   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-11",
+   "endDate": "2026-12-23",
+   "free": true
   },
   {
    "id": "f494db5619b",
@@ -232,22 +203,22 @@
    "source": "Eventbrite",
    "url": "https://www.eventbrite.com/e/body-talk-girls-december-12-tickets-2003678978763",
    "allDay": true,
-   "seen": "2026-12-03"
+   "seen": "2026-12-11"
   },
   {
-   "id": "f816891be8c",
+   "id": "f02916f8b26",
    "cats": [
-    "volunteer"
+    "music"
    ],
-   "title": "Breakfast with Santa",
+   "title": "Creatures of the Night: Art Reception",
    "start": "2026-12-12",
-   "venue": "Fat Pat's Bar and Grill Broussard",
-   "map": "6925 Ambassador Caffery Parkway Broussard LA",
-   "desc": "Join us December 12 for Breakfast with Santa! Enjoy a festive breakfast, holiday photos, Christmas fun, and a Toys for Tots toy drive!",
+   "venue": "Atelier de la Nature",
+   "map": "1050 Andrew Gautreaux Rd Arnaudville LA",
+   "desc": "Join us for a special art reception celebrating the installations created for the 2026 Halloween Art & Nature Festival.",
    "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/breakfast-with-santa-tickets-2005477422958",
+   "url": "https://www.eventbrite.com/e/creatures-of-the-night-art-reception-tickets-2005169789819",
    "allDay": true,
-   "seen": "2026-12-03"
+   "seen": "2026-12-11"
   },
   {
    "id": "fc6a55caacb",
@@ -320,6 +291,22 @@
    "end": "2026-12-12T21:00"
   },
   {
+   "id": "f389a4a2cf6",
+   "cats": [
+    "music"
+   ],
+   "title": "TRAILRIDING 2 TRUTH w/ LIL' NATE, DJ VOS",
+   "start": "2026-12-13",
+   "venue": "Truth",
+   "map": "114 McKinley St Lafayette LA",
+   "desc": "Listed by Eventbrite.",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/trailriding-2-truth-w-lil-nate-dj-vos-tickets-2005822432892",
+   "allDay": true,
+   "verify": "The start time wasn't listed. Check the event page.",
+   "seen": "2026-12-11"
+  },
+  {
    "id": "fb550c9b986",
    "cats": [
     "health"
@@ -346,6 +333,20 @@
    "desc": "Champion’s Course 5k December 13, 2026 at 10am Moncus Park 2913 Johnston St. Lafayette LA 70503 Run Where the Champions Ran! The day before, athletes qualifying for the Junior Olympics raced this very course. On Sunday, December 13, 2026, it’s your turn!",
    "source": "My Mind is Racing",
    "url": "https://runsignup.com/Race/LA/Lafayette/ChampionSCourse5k"
+  },
+  {
+   "id": "fd054975098",
+   "cats": [
+    "music"
+   ],
+   "title": "An Afternoon with Keith Twitchell",
+   "start": "2026-12-13T13:00",
+   "venue": "Cavalier House Books - Lafayette",
+   "map": "Cavalier House Books - Lafayette Lafayette LA",
+   "desc": "Event in Downtown Lafayette.",
+   "source": "Downtown Lafayette",
+   "url": "https://www.downtownlafayette.org/events",
+   "end": "2026-12-13T15:00"
   },
   {
    "id": "f4068846f13",
@@ -414,6 +415,22 @@
    "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
    "source": "Cajun Road Runners",
    "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "fa35c2039c4",
+   "cats": [
+    "food",
+    "health"
+   ],
+   "title": "Hub City Coffee & Connect",
+   "start": "2026-12-17",
+   "venue": "Inspire Fitness and Wellnes",
+   "map": "810 South Saint Blaise Lane Youngsville LA",
+   "desc": "Join us for a special holiday Coffee & Connect, \"Fill Your Cup!\" Self-Care for Mind, Body and Soul.",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/hub-city-coffee-connect-tickets-2004769089313",
+   "allDay": true,
+   "seen": "2026-12-11"
   },
   {
    "id": "fd8fef678c4",
@@ -498,7 +515,7 @@
    "source": "Eventbrite",
    "url": "https://www.eventbrite.com/e/cooking-demonstration-featuring-jolie-meaux-tickets-2005650161624",
    "allDay": true,
-   "seen": "2026-12-03"
+   "seen": "2026-12-11"
   },
   {
    "id": "fcb72fdd255",
@@ -513,7 +530,7 @@
    "source": "Eventbrite",
    "url": "https://www.eventbrite.com/e/ivy-dugas-the-cajun-cousins-live-at-american-legion-post-77-tickets-1999303020153",
    "allDay": true,
-   "seen": "2026-12-03"
+   "seen": "2026-12-11"
   },
   {
    "id": "fd5dbc07300",
@@ -585,6 +602,21 @@
    "source": "Lafayette Travel",
    "url": "https://www.lafayettetravel.com/event/mercy-kitchens-christmas-with-kris-jenner-brunch/49667/",
    "allDay": true
+  },
+  {
+   "id": "f97fbdc528f",
+   "cats": [
+    "food"
+   ],
+   "title": "A Drag Brunch Christmas Special",
+   "start": "2026-12-20",
+   "venue": "Artmosphere",
+   "map": "902 Johnston Street Lafayette LA",
+   "desc": "Step into the Xmas Spirit with “Happy Fucking Holidays” A Drag Brunch Special!",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/a-drag-brunch-christmas-special-tickets-2005426584900",
+   "allDay": true,
+   "seen": "2026-12-11"
   },
   {
    "id": "f8e8bd8fdb9",
@@ -670,7 +702,7 @@
    "source": "Eventbrite",
    "url": "https://www.eventbrite.com/e/foodies-new-friends-lafayette-dinner-meet-giving-back-edition-tickets-1989270633013",
    "allDay": true,
-   "seen": "2026-12-03"
+   "seen": "2026-12-11"
   },
   {
    "id": "f30dbb600d0",
@@ -684,6 +716,22 @@
    "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
    "source": "Cajun Road Runners",
    "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "fbb6c2f31aa",
+   "cats": [
+    "music"
+   ],
+   "title": "NIGERIA STOLE CHRISTMAS w/ LIL' NATE, DJ PUGG, & DJ VOS",
+   "start": "2026-12-24",
+   "venue": "Grant Street Dancehall",
+   "map": "113 West Grant Street Lafayette LA",
+   "desc": "Listed by Eventbrite.",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/nigeria-stole-christmas-w-lil-nate-dj-pugg-dj-vos-tickets-2005665010036",
+   "allDay": true,
+   "verify": "The start time wasn't listed. Check the event page.",
+   "seen": "2026-12-11"
   },
   {
    "id": "f5a9a93b861",
@@ -712,7 +760,7 @@
    "url": "https://www.eventbrite.com/e/z-ro-live-in-concert-christmas-night-at-grant-street-tickets-2002982078315",
    "allDay": true,
    "verify": "The start time wasn't listed. Check the event page.",
-   "seen": "2026-12-03"
+   "seen": "2026-12-11"
   },
   {
    "id": "fab1c0ae0bd",
@@ -822,24 +870,7 @@
    "source": "Eventbrite",
    "url": "https://www.eventbrite.com/e/seth-spell-cajun-strong-at-american-legion-post-77-tickets-1999303231786",
    "allDay": true,
-   "seen": "2026-12-03"
-  },
-  {
-   "id": "f9571c86f60",
-   "cats": [
-    "music",
-    "food"
-   ],
-   "title": "Topgolf Lafayette - New Year’s Eve 2027",
-   "start": "2026-12-31",
-   "venue": "Topgolf Lafayette",
-   "map": "301 Meadow Farm Drive Lafayette LA",
-   "desc": "New year. Same crew. Better plans. Swing into 2027 with 4 hours of Topgolf game play, a chef-curated buffet, a live DJ & more!",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/topgolf-lafayette-new-years-eve-2027-tickets-2005423361258",
-   "allDay": true,
-   "verify": "The start time wasn't listed. Check the event page.",
-   "seen": "2026-12-03"
+   "seen": "2026-12-11"
   },
   {
    "id": "fab6f5c5c84",
