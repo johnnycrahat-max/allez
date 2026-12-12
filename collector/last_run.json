@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "sources": [
   {
    "name": "Moncus Park",
@@ -11,7 +11,7 @@
    "name": "Downtown Lafayette",
    "ok": true,
    "notes": [],
-   "events": 2
+   "events": 3
   },
   {
    "name": "Acadiana Center for the Arts",
@@ -23,170 +23,103 @@
    "name": "Hilliard Art Museum",
    "ok": true,
    "notes": [],
-   "events": 1
+   "events": 2
   },
   {
    "name": "Lafayette Travel",
-   "ok": false,
+   "ok": true,
    "notes": [
-    "https://www.lafayettetravel.com/blog/stories/post/december-events-spotlight/: HTTP 403",
-    "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 403"
+    "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 404"
    ],
-   "events": 11
+   "events": 9
   },
   {
    "name": "Eventbrite",
-   "ok": true,
-   "notes": [],
-   "events": 16
+   "ok": false,
+   "notes": [
+    "https://www.eventbrite.com/d/la--lafayette/all-events/: HTTP 405",
+    "https://www.eventbrite.com/d/la--lafayette/food-and-drink--events/: HTTP 405",
+    "https://www.eventbrite.com/d/la--lafayette/music--events/: HTTP 405"
+   ],
+   "events": 15
   },
   {
    "name": "Cajun Road Runners",
    "ok": true,
    "notes": [],
-   "events": 24
+   "events": 25
   },
   {
    "name": "My Mind is Racing",
    "ok": true,
    "notes": [],
-   "events": 3
+   "events": 2
   }
  ],
  "dropped": {
-  "no matching category": 24,
+  "no matching category": 32,
   "cancelled or postponed": 1,
-  "long-running exhibition": 2,
+  "long-running exhibition": 11,
   "outside the Lafayette area": 3
  },
  "added": [
   {
-   "title": "Random Acts of Kindness Spree in Lafayette",
-   "start": "2026-12-11",
-   "venue": "Carpe Diem Cafe & Wine Bar",
-   "cats": [
-    "food",
-    "volunteer"
-   ],
-   "url": "https://www.eventbrite.com/e/random-acts-of-kindness-spree-in-lafayette-tickets-1997015815061",
-   "verify": null,
-   "source": "Eventbrite"
-  },
-  {
-   "title": "Weekly SINGO Music Bingo Nights at New Orleans Original Daiquiris Lafayette",
-   "start": "2026-12-11",
-   "venue": "New Orleans Original Daiquiris",
-   "cats": [
-    "music"
-   ],
-   "url": "https://www.eventbrite.com/e/weekly-singo-music-bingo-nights-at-new-orleans-original-daiquiris-lafayette-tickets-1977411715672",
-   "verify": null,
-   "source": "Eventbrite"
-  },
-  {
    "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-   "start": "2026-12-11T09:00",
+   "start": "2026-12-12T09:00",
    "venue": "Lafayette",
    "cats": [
     "music"
    ],
-   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-11",
+   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-12",
    "verify": null,
    "source": "Acadiana Center for the Arts"
   },
   {
-   "title": "Creatures of the Night: Art Reception",
-   "start": "2026-12-12",
-   "venue": "Atelier de la Nature",
+   "title": "Woman to Woman…HEAL Presents: THE ART OF LOVING ME! The Bloom Continues",
+   "start": "2027-01-09",
+   "venue": "RustiQue Rose Event Center",
    "cats": [
     "music"
    ],
-   "url": "https://www.eventbrite.com/e/creatures-of-the-night-art-reception-tickets-2005169789819",
+   "url": "https://www.eventbrite.com/e/woman-to-womanheal-presents-the-art-of-loving-me-the-bloom-continues-tickets-2004320529659",
    "verify": null,
    "source": "Eventbrite"
   },
   {
-   "title": "TRAILRIDING 2 TRUTH w/ LIL' NATE, DJ VOS",
-   "start": "2026-12-13",
-   "venue": "Truth",
+   "title": "Saturday Long Run",
+   "start": "2027-01-09T06:00",
+   "venue": "Red Lerille's back lot, by Moncus Park",
+   "cats": [
+    "health"
+   ],
+   "url": "https://cajunroadrunners.com/group-runs/",
+   "verify": null,
+   "source": "Cajun Road Runners"
+  },
+  {
+   "title": "Create & Play Café",
+   "start": "2027-01-09T10:00",
+   "venue": "Lafayette",
    "cats": [
     "music"
    ],
-   "url": "https://www.eventbrite.com/e/trailriding-2-truth-w-lil-nate-dj-vos-tickets-2005822432892",
-   "verify": "The start time wasn't listed. Check the event page.",
-   "source": "Eventbrite"
+   "url": "https://hilliardartmuseum.org/event/create-play-cafe-2-7/2027-01-09/",
+   "verify": null,
+   "source": "Hilliard Art Museum"
   },
   {
-   "title": "An Afternoon with Keith Twitchell",
-   "start": "2026-12-13T13:00",
-   "venue": "Cavalier House Books - Lafayette",
+   "title": "January ArtWalk",
+   "start": "2027-01-09T17:00",
+   "venue": "Downtown Lafayette",
    "cats": [
     "music"
    ],
    "url": "https://www.downtownlafayette.org/events",
    "verify": null,
    "source": "Downtown Lafayette"
-  },
-  {
-   "title": "Hub City Coffee & Connect",
-   "start": "2026-12-17",
-   "venue": "Inspire Fitness and Wellnes",
-   "cats": [
-    "food",
-    "health"
-   ],
-   "url": "https://www.eventbrite.com/e/hub-city-coffee-connect-tickets-2004769089313",
-   "verify": null,
-   "source": "Eventbrite"
-  },
-  {
-   "title": "A Drag Brunch Christmas Special",
-   "start": "2026-12-20",
-   "venue": "Artmosphere",
-   "cats": [
-    "food"
-   ],
-   "url": "https://www.eventbrite.com/e/a-drag-brunch-christmas-special-tickets-2005426584900",
-   "verify": null,
-   "source": "Eventbrite"
-  },
-  {
-   "title": "NIGERIA STOLE CHRISTMAS w/ LIL' NATE, DJ PUGG, & DJ VOS",
-   "start": "2026-12-24",
-   "venue": "Grant Street Dancehall",
-   "cats": [
-    "music"
-   ],
-   "url": "https://www.eventbrite.com/e/nigeria-stole-christmas-w-lil-nate-dj-pugg-dj-vos-tickets-2005665010036",
-   "verify": "The start time wasn't listed. Check the event page.",
-   "source": "Eventbrite"
   }
  ],
- "gone": [
-  {
-   "title": "Breakfast with Santa",
-   "start": "2026-12-12",
-   "venue": "Fat Pat's Bar and Grill Broussard",
-   "cats": [
-    "volunteer"
-   ],
-   "url": "https://www.eventbrite.com/e/breakfast-with-santa-tickets-2005477422958",
-   "verify": null,
-   "source": "Eventbrite"
-  },
-  {
-   "title": "Topgolf Lafayette - New Year’s Eve 2027",
-   "start": "2026-12-31",
-   "venue": "Topgolf Lafayette",
-   "cats": [
-    "music",
-    "food"
-   ],
-   "url": "https://www.eventbrite.com/e/topgolf-lafayette-new-years-eve-2027-tickets-2005423361258",
-   "verify": "The start time wasn't listed. Check the event page.",
-   "source": "Eventbrite"
-  }
- ],
+ "gone": [],
  "moved": [],
  "needs_check": [
   {

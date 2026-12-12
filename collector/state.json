@@ -122,7 +122,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-11"
+  "read_on": "2026-12-12"
  },
  "free:downtown": {
   "events": [
@@ -229,7 +229,7 @@
     "endDate": "2027-05-02"
    }
   ],
-  "read_on": "2026-12-11"
+  "read_on": "2026-12-12"
  },
  "free:aca": {
   "events": [
@@ -369,18 +369,18 @@
     "price": "$35"
    },
    {
-    "id": "fd82ca1bd07",
+    "id": "f3c6d9fc6f3",
     "cats": [
      "music"
     ],
     "title": "Kate Gordon: Tender Terrain",
-    "start": "2026-12-11T09:00",
+    "start": "2026-12-12T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-11",
-    "end": "2026-12-11T17:00",
+    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-12",
+    "end": "2026-12-12T17:00",
     "free": true
    },
    {
@@ -399,17 +399,17 @@
     "price": "$30"
    },
    {
-    "id": "f7a40aea650",
+    "id": "f18f65e3b4e",
     "cats": [
      "music"
     ],
     "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-    "start": "2026-12-11T09:00",
+    "start": "2026-12-12T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-11",
+    "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-12",
     "endDate": "2026-12-23",
     "free": true
    },
@@ -474,7 +474,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-11"
+  "read_on": "2026-12-12"
  },
  "free:hilliard": {
   "events": [
@@ -533,7 +533,7 @@
     "end": "2026-12-02T20:00"
    }
   ],
-  "read_on": "2026-12-11"
+  "read_on": "2026-12-12"
  },
  "free:lafayette_travel": {
   "events": [
@@ -595,20 +595,6 @@
     "url": "https://www.lafayettetravel.com/event/la-tab-kreyol-zoom-meeting/40570/",
     "allDay": true,
     "verify": "The start time wasn't listed. Check the event page."
-   },
-   {
-    "id": "fbde458b2bb",
-    "cats": [
-     "music"
-    ],
-    "title": "Lafayette Comedy presents BRIAN POSEHN",
-    "start": "2026-12-11",
-    "venue": "DoubleTree by Hilton Lafayette",
-    "map": "DoubleTree by Hilton Lafayette Lafayette LA",
-    "desc": "Lafayette Comedy presents the return of BRIAN POSEHN (as seen on Mandalorian, Just Shoot Me, Seinfeld, The Big Bang Theory) on FRIDAY, DECEMBER 11th...",
-    "source": "Lafayette Travel",
-    "url": "https://www.lafayettetravel.com/event/lafayette-comedy-presents-brian-posehn/49718/",
-    "allDay": true
    },
    {
     "id": "f2560e0a3f6",
@@ -724,24 +710,9 @@
     "url": "https://www.lafayettetravel.com/event/the-nutcracker/45862/",
     "allDay": true,
     "verify": "The start time wasn't listed. Check the event page."
-   },
-   {
-    "id": "f6e824cf859",
-    "cats": [
-     "volunteer"
-    ],
-    "title": "Toy Drive: American Factory Direct Furniture",
-    "start": "2026-12-07",
-    "venue": "American Factory Direct Furniture",
-    "map": "American Factory Direct Furniture Lafayette LA",
-    "desc": "American Factory Direct Furniture is partnering with the Department of Children and Family Services this Holiday Season to serve the children of our...",
-    "source": "Lafayette Travel",
-    "url": "https://www.lafayettetravel.com/event/toy-drive%3a-american-factory-direct-furniture/49469/",
-    "allDay": true,
-    "endDate": "2026-12-11"
    }
   ],
-  "read_on": "2026-12-10"
+  "read_on": "2026-12-12"
  },
  "free:eventbrite": {
   "events": [
@@ -1309,6 +1280,19 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    },
    {
+    "id": "f1b54a5a629",
+    "cats": [
+     "health"
+    ],
+    "title": "Saturday Long Run",
+    "start": "2027-01-09T06:00",
+    "venue": "Red Lerille's back lot, by Moncus Park",
+    "map": "Red Lerille's Health and Racquet Club Lafayette LA",
+    "desc": "The Cajun Road Runners' weekly long run, starting at 6 AM sharp. Several distances, up to 10+ miles, with water stops along the way.",
+    "source": "Cajun Road Runners",
+    "url": "https://cajunroadrunners.com/group-runs/"
+   },
+   {
     "id": "f4068846f13",
     "cats": [
      "health"
@@ -1361,7 +1345,7 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    }
   ],
-  "read_on": "2026-12-11"
+  "read_on": "2026-12-12"
  },
  "free:races": {
   "events": [
@@ -1634,6 +1618,6 @@
     "url": "https://runsignup.com/Race/LA/Lafayette/TheHubLafayetteRunwell5KWalkRun"
    }
   ],
-  "read_on": "2026-12-11"
+  "read_on": "2026-12-12"
  }
 }

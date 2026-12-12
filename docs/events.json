@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11T06:16-06:00",
- "today": "2026-12-11",
- "showThrough": "2027-01-08",
+ "updated": "2026-12-12T05:58-06:00",
+ "today": "2026-12-12",
+ "showThrough": "2027-01-09",
  "mode": "free",
  "sources": [
   {
@@ -14,7 +14,7 @@
    "name": "Downtown Lafayette",
    "ok": true,
    "notes": [],
-   "events": 2
+   "events": 3
   },
   {
    "name": "Acadiana Center for the Arts",
@@ -26,52 +26,40 @@
    "name": "Hilliard Art Museum",
    "ok": true,
    "notes": [],
-   "events": 1
+   "events": 2
   },
   {
    "name": "Lafayette Travel",
-   "ok": false,
+   "ok": true,
    "notes": [
-    "https://www.lafayettetravel.com/blog/stories/post/december-events-spotlight/: HTTP 403",
-    "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 403"
+    "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 404"
    ],
-   "events": 11
+   "events": 9
   },
   {
    "name": "Eventbrite",
-   "ok": true,
-   "notes": [],
-   "events": 16
+   "ok": false,
+   "notes": [
+    "https://www.eventbrite.com/d/la--lafayette/all-events/: HTTP 405",
+    "https://www.eventbrite.com/d/la--lafayette/food-and-drink--events/: HTTP 405",
+    "https://www.eventbrite.com/d/la--lafayette/music--events/: HTTP 405"
+   ],
+   "events": 15
   },
   {
    "name": "Cajun Road Runners",
    "ok": true,
    "notes": [],
-   "events": 24
+   "events": 25
   },
   {
    "name": "My Mind is Racing",
    "ok": true,
    "notes": [],
-   "events": 3
+   "events": 2
   }
  ],
  "events": [
-  {
-   "id": "f6e824cf859",
-   "cats": [
-    "volunteer"
-   ],
-   "title": "Toy Drive: American Factory Direct Furniture",
-   "start": "2026-12-07",
-   "venue": "American Factory Direct Furniture",
-   "map": "American Factory Direct Furniture Lafayette LA",
-   "desc": "American Factory Direct Furniture is partnering with the Department of Children and Family Services this Holiday Season to serve the children of our...",
-   "source": "Lafayette Travel",
-   "url": "https://www.lafayettetravel.com/event/toy-drive%3a-american-factory-direct-furniture/49469/",
-   "allDay": true,
-   "endDate": "2026-12-11"
-  },
   {
    "id": "f788664834c",
    "cats": [
@@ -101,79 +89,6 @@
    "url": "https://www.lafayettetravel.com/event/christmas-at-the-bayou-christmas-concert/45864/",
    "allDay": true,
    "endDate": "2026-12-13"
-  },
-  {
-   "id": "fbde458b2bb",
-   "cats": [
-    "music"
-   ],
-   "title": "Lafayette Comedy presents BRIAN POSEHN",
-   "start": "2026-12-11",
-   "venue": "DoubleTree by Hilton Lafayette",
-   "map": "DoubleTree by Hilton Lafayette Lafayette LA",
-   "desc": "Lafayette Comedy presents the return of BRIAN POSEHN (as seen on Mandalorian, Just Shoot Me, Seinfeld, The Big Bang Theory) on FRIDAY, DECEMBER 11th...",
-   "source": "Lafayette Travel",
-   "url": "https://www.lafayettetravel.com/event/lafayette-comedy-presents-brian-posehn/49718/",
-   "allDay": true
-  },
-  {
-   "id": "fe07284367c",
-   "cats": [
-    "food",
-    "volunteer"
-   ],
-   "title": "Random Acts of Kindness Spree in Lafayette",
-   "start": "2026-12-11",
-   "venue": "Carpe Diem Cafe & Wine Bar",
-   "map": "812 Jefferson Street Lafayette LA",
-   "desc": "Give back, spread kindness, and discover hidden gems of Lafayette with a remote interactive host.",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/random-acts-of-kindness-spree-in-lafayette-tickets-1997015815061",
-   "allDay": true,
-   "seen": "2026-12-11"
-  },
-  {
-   "id": "f7b92b0c727",
-   "cats": [
-    "music"
-   ],
-   "title": "Weekly SINGO Music Bingo Nights at New Orleans Original Daiquiris Lafayette",
-   "start": "2026-12-11",
-   "venue": "New Orleans Original Daiquiris",
-   "map": "1812 West Pinhook Road Lafayette LA",
-   "desc": "Weekly SINGO Music Bingo Nights at New Orleans Original Daiquiris - Lafayette",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/weekly-singo-music-bingo-nights-at-new-orleans-original-daiquiris-lafayette-tickets-1977411715672",
-   "allDay": true,
-   "seen": "2026-12-11"
-  },
-  {
-   "id": "f7a40aea650",
-   "cats": [
-    "music"
-   ],
-   "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-   "start": "2026-12-11T09:00",
-   "venue": "Lafayette",
-   "map": "Lafayette LA",
-   "desc": "Listed by Acadiana Center for the Arts.",
-   "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-11",
-   "endDate": "2026-12-23",
-   "free": true
-  },
-  {
-   "id": "f494db5619b",
-   "cats": [
-    "health"
-   ],
-   "title": "Cajun Country Run",
-   "start": "2026-12-11T18:00",
-   "venue": "Lafayette",
-   "map": "Lafayette LA",
-   "desc": "Listed by My Mind is Racing.",
-   "source": "My Mind is Racing",
-   "url": "https://www.finishers.com/en/course/cajun-country-run"
   },
   {
    "id": "f5a47d8af70",
@@ -246,6 +161,21 @@
    "source": "Moncus Park",
    "url": "https://moncuspark.org/calendar-events/farmersmarket/",
    "end": "2026-12-12T12:00",
+   "free": true
+  },
+  {
+   "id": "f18f65e3b4e",
+   "cats": [
+    "music"
+   ],
+   "title": "Sebastian Lodrige: Burden | Artificial & Natural",
+   "start": "2026-12-12T09:00",
+   "venue": "Lafayette",
+   "map": "Lafayette LA",
+   "desc": "Listed by Acadiana Center for the Arts.",
+   "source": "Acadiana Center for the Arts",
+   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-12",
+   "endDate": "2026-12-23",
    "free": true
   },
   {
@@ -993,6 +923,61 @@
    "url": "https://acadianacenterforthearts.org/events/south-for-winter/?occurrence=2027-01-07",
    "end": "2027-01-07T21:30",
    "price": "$45"
+  },
+  {
+   "id": "fad5a8356b8",
+   "cats": [
+    "music"
+   ],
+   "title": "Woman to Woman…HEAL Presents: THE ART OF LOVING ME! The Bloom Continues",
+   "start": "2027-01-09",
+   "venue": "RustiQue Rose Event Center",
+   "map": "200 Midway Street Lafayette LA",
+   "desc": "The Art of Loving Me! An experience of self-love, sisterhood, inspiration, and creating your own signature fragrance! For women 18 and older",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/woman-to-womanheal-presents-the-art-of-loving-me-the-bloom-continues-tickets-2004320529659",
+   "allDay": true,
+   "seen": "2026-12-11"
+  },
+  {
+   "id": "f1b54a5a629",
+   "cats": [
+    "health"
+   ],
+   "title": "Saturday Long Run",
+   "start": "2027-01-09T06:00",
+   "venue": "Red Lerille's back lot, by Moncus Park",
+   "map": "Red Lerille's Health and Racquet Club Lafayette LA",
+   "desc": "The Cajun Road Runners' weekly long run, starting at 6 AM sharp. Several distances, up to 10+ miles, with water stops along the way.",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "fb8424f3dbd",
+   "cats": [
+    "music"
+   ],
+   "title": "Create & Play Café",
+   "start": "2027-01-09T10:00",
+   "venue": "Lafayette",
+   "map": "Lafayette LA",
+   "desc": "A monthly hands-on creative activity for kids ages 4 and up! \\n",
+   "source": "Hilliard Art Museum",
+   "url": "https://hilliardartmuseum.org/event/create-play-cafe-2-7/2027-01-09/"
+  },
+  {
+   "id": "f12c7910334",
+   "cats": [
+    "music"
+   ],
+   "title": "January ArtWalk",
+   "start": "2027-01-09T17:00",
+   "venue": "Downtown Lafayette",
+   "map": "Downtown Lafayette Lafayette LA",
+   "desc": "Artwalk event in Downtown Lafayette.",
+   "source": "Downtown Lafayette",
+   "url": "https://www.downtownlafayette.org/events",
+   "end": "2027-01-09T21:00"
   },
   {
    "id": "mo1",
