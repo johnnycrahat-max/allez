@@ -1,50 +1,47 @@
 {
- "updated": "2026-12-12T05:58-06:00",
- "today": "2026-12-12",
- "showThrough": "2027-01-09",
+ "updated": "2026-12-13T05:59-06:00",
+ "today": "2026-12-13",
+ "showThrough": "2027-01-10",
  "mode": "free",
  "sources": [
   {
    "name": "Moncus Park",
    "ok": true,
    "notes": [],
-   "events": 6
+   "events": 5
   },
   {
    "name": "Downtown Lafayette",
    "ok": true,
    "notes": [],
-   "events": 3
+   "events": 2
   },
   {
    "name": "Acadiana Center for the Arts",
    "ok": true,
    "notes": [],
-   "events": 8
+   "events": 7
   },
   {
    "name": "Hilliard Art Museum",
    "ok": true,
    "notes": [],
-   "events": 2
+   "events": 1
   },
   {
    "name": "Lafayette Travel",
-   "ok": true,
+   "ok": false,
    "notes": [
-    "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 404"
+    "https://www.lafayettetravel.com/blog/stories/post/december-events-spotlight/: HTTP 403",
+    "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 403"
    ],
-   "events": 9
+   "events": 8
   },
   {
    "name": "Eventbrite",
-   "ok": false,
-   "notes": [
-    "https://www.eventbrite.com/d/la--lafayette/all-events/: HTTP 405",
-    "https://www.eventbrite.com/d/la--lafayette/food-and-drink--events/: HTTP 405",
-    "https://www.eventbrite.com/d/la--lafayette/music--events/: HTTP 405"
-   ],
-   "events": 15
+   "ok": true,
+   "notes": [],
+   "events": 19
   },
   {
    "name": "Cajun Road Runners",
@@ -91,134 +88,35 @@
    "endDate": "2026-12-13"
   },
   {
-   "id": "f5a47d8af70",
-   "cats": [
-    "music"
-   ],
-   "title": "The Nutcracker",
-   "start": "2026-12-12",
-   "venue": "Heymann Center",
-   "map": "Heymann Center Lafayette LA",
-   "desc": "This full-length classical ballet in two acts features Lafayette Ballet Theatre professional company dancers, Principal guest artists from Pacific...",
-   "source": "Lafayette Travel",
-   "url": "https://www.lafayettetravel.com/event/the-nutcracker/45862/",
-   "allDay": true,
-   "verify": "The start time wasn't listed. Check the event page."
-  },
-  {
-   "id": "f1f1bf24124",
-   "cats": [
-    "music"
-   ],
-   "title": "Body Talk Girls, December 12",
-   "start": "2026-12-12",
-   "venue": "126 Heymann Blvd",
-   "map": "126 Heymann Boulevard Lafayette LA",
-   "desc": "Body Talk Girls: Saturday, December 12, 2026, 10AM-12PM",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/body-talk-girls-december-12-tickets-2003678978763",
-   "allDay": true,
-   "seen": "2026-12-11"
-  },
-  {
-   "id": "f02916f8b26",
-   "cats": [
-    "music"
-   ],
-   "title": "Creatures of the Night: Art Reception",
-   "start": "2026-12-12",
-   "venue": "Atelier de la Nature",
-   "map": "1050 Andrew Gautreaux Rd Arnaudville LA",
-   "desc": "Join us for a special art reception celebrating the installations created for the 2026 Halloween Art & Nature Festival.",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/creatures-of-the-night-art-reception-tickets-2005169789819",
-   "allDay": true,
-   "seen": "2026-12-11"
-  },
-  {
-   "id": "fc6a55caacb",
-   "cats": [
-    "health"
-   ],
-   "title": "Saturday Long Run",
-   "start": "2026-12-12T06:00",
-   "venue": "Red Lerille's back lot, by Moncus Park",
-   "map": "Red Lerille's Health and Racquet Club Lafayette LA",
-   "desc": "The Cajun Road Runners' weekly long run, starting at 6 AM sharp. Several distances, up to 10+ miles, with water stops along the way.",
-   "source": "Cajun Road Runners",
-   "url": "https://cajunroadrunners.com/group-runs/"
-  },
-  {
-   "id": "f940c290c4a",
+   "id": "f8d1893cc33",
    "cats": [
     "food"
    ],
-   "title": "Lafayette Farmers & Artisans Market",
-   "start": "2026-12-12T08:00",
-   "venue": "Moncus Park",
-   "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-   "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
-   "source": "Moncus Park",
-   "url": "https://moncuspark.org/calendar-events/farmersmarket/",
-   "end": "2026-12-12T12:00",
-   "free": true
+   "title": "Lafayette Locomotion Scavenger Hunt",
+   "start": "2026-12-13",
+   "venue": "Carpe Diem Cafe & Wine Bar",
+   "map": "812 Jefferson Street Lafayette LA",
+   "desc": "Lafayette Locomotion Scavenger Hunt",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/lafayette-locomotion-scavenger-hunt-tickets-1994048359321",
+   "allDay": true,
+   "seen": "2026-12-13"
   },
   {
-   "id": "f18f65e3b4e",
+   "id": "f653033607f",
    "cats": [
-    "music"
+    "food",
+    "volunteer"
    ],
-   "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-   "start": "2026-12-12T09:00",
-   "venue": "Lafayette",
-   "map": "Lafayette LA",
-   "desc": "Listed by Acadiana Center for the Arts.",
-   "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-12",
-   "endDate": "2026-12-23",
-   "free": true
-  },
-  {
-   "id": "f3a1886f884",
-   "cats": [
-    "music"
-   ],
-   "title": "Create & Play Café",
-   "start": "2026-12-12T10:00",
-   "venue": "Lafayette",
-   "map": "Lafayette LA",
-   "desc": "A monthly hands-on creative activity for kids ages 4 and up! \\n",
-   "source": "Hilliard Art Museum",
-   "url": "https://hilliardartmuseum.org/event/create-play-cafe-2-7/2026-12-12/"
-  },
-  {
-   "id": "f1660db263a",
-   "cats": [
-    "music"
-   ],
-   "title": "Artist Talk: Artists’ Alliance & Tattooed Walls",
-   "start": "2026-12-12T16:30",
-   "venue": "Acadiana Center for the Arts",
-   "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
-   "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
-   "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/events/artists-alliance-and-tattooed-walls/?occurrence=2026-12-12",
-   "end": "2026-12-12T18:30",
-   "free": true
-  },
-  {
-   "id": "fc67220d8b2",
-   "cats": [
-    "music"
-   ],
-   "title": "December ArtWalk",
-   "start": "2026-12-12T17:00",
-   "venue": "Downtown Lafayette",
-   "map": "Downtown Lafayette Lafayette LA",
-   "desc": "Artwalk event in Downtown Lafayette.",
-   "source": "Downtown Lafayette",
-   "url": "https://www.downtownlafayette.org/events",
-   "end": "2026-12-12T21:00"
+   "title": "Random Acts of Kindness Spree in Lafayette",
+   "start": "2026-12-13",
+   "venue": "Carpe Diem Cafe & Wine Bar",
+   "map": "812 Jefferson Street Lafayette LA",
+   "desc": "Give back, spread kindness, and discover hidden gems of Lafayette with a remote interactive host.",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/random-acts-of-kindness-spree-in-lafayette-tickets-1997015819073",
+   "allDay": true,
+   "seen": "2026-12-13"
   },
   {
    "id": "f389a4a2cf6",
@@ -234,7 +132,7 @@
    "url": "https://www.eventbrite.com/e/trailriding-2-truth-w-lil-nate-dj-vos-tickets-2005822432892",
    "allDay": true,
    "verify": "The start time wasn't listed. Check the event page.",
-   "seen": "2026-12-11"
+   "seen": "2026-12-13"
   },
   {
    "id": "fb550c9b986",
@@ -249,6 +147,21 @@
    "source": "Moncus Park",
    "url": "https://moncuspark.org/calendar-events/the-champions-course-5k/",
    "end": "2026-12-13T13:00",
+   "free": true
+  },
+  {
+   "id": "f15fdad6994",
+   "cats": [
+    "music"
+   ],
+   "title": "Sebastian Lodrige: Burden | Artificial & Natural",
+   "start": "2026-12-13T09:00",
+   "venue": "Lafayette",
+   "map": "Lafayette LA",
+   "desc": "Listed by Acadiana Center for the Arts.",
+   "source": "Acadiana Center for the Arts",
+   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-13",
+   "endDate": "2026-12-23",
    "free": true
   },
   {
@@ -347,6 +260,21 @@
    "url": "https://cajunroadrunners.com/group-runs/"
   },
   {
+   "id": "fb4125ecf73",
+   "cats": [
+    "food"
+   ],
+   "title": "Foodies + New Friends: Lafayette | Entrepreneur Edition",
+   "start": "2026-12-17",
+   "venue": "Restaurant of the Week",
+   "map": "Camellia Boulevard Lafayette LA",
+   "desc": "Life can get lonely, especially when you’re always working or focusing on your passions. Meet other entrepreneurs over dinner in your city!",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/foodies-new-friends-lafayette-entrepreneur-edition-tickets-1968865292089",
+   "allDay": true,
+   "seen": "2026-12-13"
+  },
+  {
    "id": "fa35c2039c4",
    "cats": [
     "food",
@@ -360,7 +288,7 @@
    "source": "Eventbrite",
    "url": "https://www.eventbrite.com/e/hub-city-coffee-connect-tickets-2004769089313",
    "allDay": true,
-   "seen": "2026-12-11"
+   "seen": "2026-12-13"
   },
   {
    "id": "fd8fef678c4",
@@ -388,6 +316,21 @@
    "source": "Lafayette Travel",
    "url": "https://www.lafayettetravel.com/event/marc-broussard/46290/",
    "allDay": true
+  },
+  {
+   "id": "f0c7e19bb32",
+   "cats": [
+    "music"
+   ],
+   "title": "Weekly SINGO Music Bingo Nights at New Orleans Original Daiquiris Lafayette",
+   "start": "2026-12-18",
+   "venue": "New Orleans Original Daiquiris",
+   "map": "1812 West Pinhook Road Lafayette LA",
+   "desc": "Weekly SINGO Music Bingo Nights at New Orleans Original Daiquiris - Lafayette",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/weekly-singo-music-bingo-nights-at-new-orleans-original-daiquiris-lafayette-tickets-1977411716675",
+   "allDay": true,
+   "seen": "2026-12-13"
   },
   {
    "id": "ff12997a876",
@@ -445,7 +388,7 @@
    "source": "Eventbrite",
    "url": "https://www.eventbrite.com/e/cooking-demonstration-featuring-jolie-meaux-tickets-2005650161624",
    "allDay": true,
-   "seen": "2026-12-11"
+   "seen": "2026-12-13"
   },
   {
    "id": "fcb72fdd255",
@@ -546,7 +489,7 @@
    "source": "Eventbrite",
    "url": "https://www.eventbrite.com/e/a-drag-brunch-christmas-special-tickets-2005426584900",
    "allDay": true,
-   "seen": "2026-12-11"
+   "seen": "2026-12-13"
   },
   {
    "id": "f8e8bd8fdb9",
@@ -632,7 +575,7 @@
    "source": "Eventbrite",
    "url": "https://www.eventbrite.com/e/foodies-new-friends-lafayette-dinner-meet-giving-back-edition-tickets-1989270633013",
    "allDay": true,
-   "seen": "2026-12-11"
+   "seen": "2026-12-13"
   },
   {
    "id": "f30dbb600d0",
@@ -661,7 +604,7 @@
    "url": "https://www.eventbrite.com/e/nigeria-stole-christmas-w-lil-nate-dj-pugg-dj-vos-tickets-2005665010036",
    "allDay": true,
    "verify": "The start time wasn't listed. Check the event page.",
-   "seen": "2026-12-11"
+   "seen": "2026-12-13"
   },
   {
    "id": "f5a9a93b861",
@@ -690,7 +633,7 @@
    "url": "https://www.eventbrite.com/e/z-ro-live-in-concert-christmas-night-at-grant-street-tickets-2002982078315",
    "allDay": true,
    "verify": "The start time wasn't listed. Check the event page.",
-   "seen": "2026-12-11"
+   "seen": "2026-12-13"
   },
   {
    "id": "fab1c0ae0bd",
@@ -925,6 +868,21 @@
    "price": "$45"
   },
   {
+   "id": "f62d7818012",
+   "cats": [
+    "music"
+   ],
+   "title": "Scott Sean White, Live, at Parish Church",
+   "start": "2027-01-09",
+   "venue": "Parish Church",
+   "map": "1400 W University Ave Lafayette LA",
+   "desc": "Enjoy singer-songwriter and storyteller Scott Sean White, Live, at Parish Church in Lafayette Louisiana",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/scott-sean-white-live-at-parish-church-tickets-2006407689410",
+   "allDay": true,
+   "seen": "2026-12-13"
+  },
+  {
    "id": "fad5a8356b8",
    "cats": [
     "music"
@@ -937,7 +895,7 @@
    "source": "Eventbrite",
    "url": "https://www.eventbrite.com/e/woman-to-womanheal-presents-the-art-of-loving-me-the-bloom-continues-tickets-2004320529659",
    "allDay": true,
-   "seen": "2026-12-11"
+   "seen": "2026-12-13"
   },
   {
    "id": "f1b54a5a629",
@@ -978,6 +936,19 @@
    "source": "Downtown Lafayette",
    "url": "https://www.downtownlafayette.org/events",
    "end": "2027-01-09T21:00"
+  },
+  {
+   "id": "f7949616af2",
+   "cats": [
+    "health"
+   ],
+   "title": "Sunday Run Day",
+   "start": "2027-01-10T17:00",
+   "venue": "Corner Bar, Johnston St",
+   "map": "Corner Bar Johnston Street Lafayette LA",
+   "desc": "A social 3.5-mile run, and your first beer is free. Every Sunday (6 PM in summer).",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/"
   },
   {
    "id": "mo1",

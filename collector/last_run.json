@@ -1,47 +1,44 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "sources": [
   {
    "name": "Moncus Park",
    "ok": true,
    "notes": [],
-   "events": 6
+   "events": 5
   },
   {
    "name": "Downtown Lafayette",
    "ok": true,
    "notes": [],
-   "events": 3
+   "events": 2
   },
   {
    "name": "Acadiana Center for the Arts",
    "ok": true,
    "notes": [],
-   "events": 8
+   "events": 7
   },
   {
    "name": "Hilliard Art Museum",
    "ok": true,
    "notes": [],
-   "events": 2
+   "events": 1
   },
   {
    "name": "Lafayette Travel",
-   "ok": true,
+   "ok": false,
    "notes": [
-    "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 404"
+    "https://www.lafayettetravel.com/blog/stories/post/december-events-spotlight/: HTTP 403",
+    "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 403"
    ],
-   "events": 9
+   "events": 8
   },
   {
    "name": "Eventbrite",
-   "ok": false,
-   "notes": [
-    "https://www.eventbrite.com/d/la--lafayette/all-events/: HTTP 405",
-    "https://www.eventbrite.com/d/la--lafayette/food-and-drink--events/: HTTP 405",
-    "https://www.eventbrite.com/d/la--lafayette/music--events/: HTTP 405"
-   ],
-   "events": 15
+   "ok": true,
+   "notes": [],
+   "events": 19
   },
   {
    "name": "Cajun Road Runners",
@@ -57,82 +54,94 @@
   }
  ],
  "dropped": {
-  "no matching category": 32,
+  "no matching category": 21,
   "cancelled or postponed": 1,
-  "long-running exhibition": 11,
+  "long-running exhibition": 2,
   "outside the Lafayette area": 3
  },
  "added": [
   {
-   "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-   "start": "2026-12-12T09:00",
-   "venue": "Lafayette",
+   "title": "Lafayette Locomotion Scavenger Hunt",
+   "start": "2026-12-13",
+   "venue": "Carpe Diem Cafe & Wine Bar",
    "cats": [
-    "music"
+    "food"
    ],
-   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-12",
-   "verify": null,
-   "source": "Acadiana Center for the Arts"
-  },
-  {
-   "title": "Woman to Woman…HEAL Presents: THE ART OF LOVING ME! The Bloom Continues",
-   "start": "2027-01-09",
-   "venue": "RustiQue Rose Event Center",
-   "cats": [
-    "music"
-   ],
-   "url": "https://www.eventbrite.com/e/woman-to-womanheal-presents-the-art-of-loving-me-the-bloom-continues-tickets-2004320529659",
+   "url": "https://www.eventbrite.com/e/lafayette-locomotion-scavenger-hunt-tickets-1994048359321",
    "verify": null,
    "source": "Eventbrite"
   },
   {
-   "title": "Saturday Long Run",
-   "start": "2027-01-09T06:00",
-   "venue": "Red Lerille's back lot, by Moncus Park",
+   "title": "Random Acts of Kindness Spree in Lafayette",
+   "start": "2026-12-13",
+   "venue": "Carpe Diem Cafe & Wine Bar",
+   "cats": [
+    "food",
+    "volunteer"
+   ],
+   "url": "https://www.eventbrite.com/e/random-acts-of-kindness-spree-in-lafayette-tickets-1997015819073",
+   "verify": null,
+   "source": "Eventbrite"
+  },
+  {
+   "title": "Sebastian Lodrige: Burden | Artificial & Natural",
+   "start": "2026-12-13T09:00",
+   "venue": "Lafayette",
+   "cats": [
+    "music"
+   ],
+   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-13",
+   "verify": null,
+   "source": "Acadiana Center for the Arts"
+  },
+  {
+   "title": "Foodies + New Friends: Lafayette | Entrepreneur Edition",
+   "start": "2026-12-17",
+   "venue": "Restaurant of the Week",
+   "cats": [
+    "food"
+   ],
+   "url": "https://www.eventbrite.com/e/foodies-new-friends-lafayette-entrepreneur-edition-tickets-1968865292089",
+   "verify": null,
+   "source": "Eventbrite"
+  },
+  {
+   "title": "Weekly SINGO Music Bingo Nights at New Orleans Original Daiquiris Lafayette",
+   "start": "2026-12-18",
+   "venue": "New Orleans Original Daiquiris",
+   "cats": [
+    "music"
+   ],
+   "url": "https://www.eventbrite.com/e/weekly-singo-music-bingo-nights-at-new-orleans-original-daiquiris-lafayette-tickets-1977411716675",
+   "verify": null,
+   "source": "Eventbrite"
+  },
+  {
+   "title": "Scott Sean White, Live, at Parish Church",
+   "start": "2027-01-09",
+   "venue": "Parish Church",
+   "cats": [
+    "music"
+   ],
+   "url": "https://www.eventbrite.com/e/scott-sean-white-live-at-parish-church-tickets-2006407689410",
+   "verify": null,
+   "source": "Eventbrite"
+  },
+  {
+   "title": "Sunday Run Day",
+   "start": "2027-01-10T17:00",
+   "venue": "Corner Bar, Johnston St",
    "cats": [
     "health"
    ],
    "url": "https://cajunroadrunners.com/group-runs/",
    "verify": null,
    "source": "Cajun Road Runners"
-  },
-  {
-   "title": "Create & Play Café",
-   "start": "2027-01-09T10:00",
-   "venue": "Lafayette",
-   "cats": [
-    "music"
-   ],
-   "url": "https://hilliardartmuseum.org/event/create-play-cafe-2-7/2027-01-09/",
-   "verify": null,
-   "source": "Hilliard Art Museum"
-  },
-  {
-   "title": "January ArtWalk",
-   "start": "2027-01-09T17:00",
-   "venue": "Downtown Lafayette",
-   "cats": [
-    "music"
-   ],
-   "url": "https://www.downtownlafayette.org/events",
-   "verify": null,
-   "source": "Downtown Lafayette"
   }
  ],
  "gone": [],
  "moved": [],
  "needs_check": [
-  {
-   "title": "The Nutcracker",
-   "start": "2026-12-12",
-   "venue": "Heymann Center",
-   "cats": [
-    "music"
-   ],
-   "url": "https://www.lafayettetravel.com/event/the-nutcracker/45862/",
-   "verify": "The start time wasn't listed. Check the event page.",
-   "source": "Lafayette Travel"
-  },
   {
    "title": "TRAILRIDING 2 TRUTH w/ LIL' NATE, DJ VOS",
    "start": "2026-12-13",
