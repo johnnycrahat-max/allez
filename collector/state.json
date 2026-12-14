@@ -122,7 +122,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-13"
+  "read_on": "2026-12-14"
  },
  "free:downtown": {
   "events": [
@@ -140,20 +140,6 @@
     "url": "https://www.downtownlafayette.org/events",
     "end": "2026-11-21T23:00",
     "verify": "The listing's end date is unclear. Check with the venue."
-   },
-   {
-    "id": "fd054975098",
-    "cats": [
-     "music"
-    ],
-    "title": "An Afternoon with Keith Twitchell",
-    "start": "2026-12-13T13:00",
-    "venue": "Cavalier House Books - Lafayette",
-    "map": "Cavalier House Books - Lafayette Lafayette LA",
-    "desc": "Event in Downtown Lafayette.",
-    "source": "Downtown Lafayette",
-    "url": "https://www.downtownlafayette.org/events",
-    "end": "2026-12-13T15:00"
    },
    {
     "id": "f12c7910334",
@@ -215,7 +201,7 @@
     "endDate": "2027-05-02"
    }
   ],
-  "read_on": "2026-12-13"
+  "read_on": "2026-12-14"
  },
  "free:aca": {
   "events": [
@@ -355,18 +341,18 @@
     "price": "$35"
    },
    {
-    "id": "fceb2e8516e",
+    "id": "f5ffc1af07e",
     "cats": [
      "music"
     ],
     "title": "Kate Gordon: Tender Terrain",
-    "start": "2026-12-13T09:00",
+    "start": "2026-12-14T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-13",
-    "end": "2026-12-13T17:00",
+    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-14",
+    "end": "2026-12-14T17:00",
     "free": true
    },
    {
@@ -400,17 +386,17 @@
     "free": true
    },
    {
-    "id": "f15fdad6994",
+    "id": "f670bb4cd1e",
     "cats": [
      "music"
     ],
     "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-    "start": "2026-12-13T09:00",
+    "start": "2026-12-14T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-13",
+    "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-14",
     "endDate": "2026-12-23",
     "free": true
    },
@@ -475,7 +461,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-13"
+  "read_on": "2026-12-14"
  },
  "free:hilliard": {
   "events": [
@@ -534,7 +520,7 @@
     "end": "2026-12-02T20:00"
    }
   ],
-  "read_on": "2026-12-13"
+  "read_on": "2026-12-14"
  },
  "free:lafayette_travel": {
   "events": [
@@ -553,19 +539,47 @@
     "start": "2026-12-19T07:30"
    },
    {
-    "id": "f46defdc32c",
+    "id": "f0fd41279c3",
+    "cats": [
+     "health"
+    ],
+    "title": "Courir de Mardi Gras & Chicken Run",
+    "start": "2027-02-09",
+    "venue": "Northwest Community Center Pavilion",
+    "map": "Northwest Community Center Pavilion Eunice LA",
+    "desc": "Courir de Mardi Gras & Chicken Run. Northwest Community Center Pavilion, 501 Samuel Dr., Eunice. 7 a.m. - 4 p.m. CajunTravel.com.",
+    "source": "Lafayette Travel",
+    "url": "https://www.lafayettetravel.com/event/courir-de-mardi-gras-%26-chicken-run/46634/",
+    "allDay": true
+   },
+   {
+    "id": "fa5a47af0d8",
+    "cats": [
+     "music",
+     "health"
+    ],
+    "title": "Courir de Mardi Gras - Old-Fashion Run",
+    "start": "2027-01-31",
+    "venue": "Vermilionville Living History Museum & Folklife Park",
+    "map": "Vermilionville Living History Museum & Folklife Park Lafayette LA",
+    "desc": "Come out to Vermilionville, the cultural arm of Bayou Vermilion District, to experience a traditional Mardi Gras run Sunday, February 23, 2025. The...",
+    "source": "Lafayette Travel",
+    "url": "https://www.lafayettetravel.com/event/courir-de-mardi-gras-old-fashion-run/46545/",
+    "allDay": true
+   },
+   {
+    "id": "fce44bb7a3a",
     "cats": [
      "music"
     ],
-    "title": "Christmas at The Bayou Christmas Concert",
-    "start": "2026-12-11",
-    "venue": "The Bayou Church",
-    "map": "The Bayou Church Lafayette LA",
-    "desc": "Christmas at The Bayou We invite you to join us for any of the following opportunities for you, your family, and friends to connect, find meaning, and...",
+    "title": "Greater Southwest Pageant and Grand Ball",
+    "start": "2027-02-09",
+    "venue": "Heymann Center",
+    "map": "Heymann Center Lafayette LA",
+    "desc": "Heymann Performing Arts Center and Frem F. Boustany Convention Center, 1373 S College Rd., Lafayette. 8 p.m. GoMardiGras.com.",
     "source": "Lafayette Travel",
-    "url": "https://www.lafayettetravel.com/event/christmas-at-the-bayou-christmas-concert/45864/",
-    "allDay": true,
-    "endDate": "2026-12-13"
+    "url": "https://www.lafayettetravel.com/event/greater-southwest-pageant-and-grand-ball/46632/",
+    "allDay": true
    },
    {
     "id": "f0ee975695a",
@@ -610,6 +624,22 @@
     "source": "Lafayette Travel",
     "url": "https://www.lafayettetravel.com/event/lafayette-comedy-presents-sean-patton/49720/",
     "allDay": true
+   },
+   {
+    "id": "ffbe4b63f44",
+    "cats": [
+     "music"
+    ],
+    "title": "Le Festival de Mardi Gras à Lafayette",
+    "start": "2027-02-05",
+    "venue": "Cajun Field",
+    "map": "Cajun Field Lafayette LA",
+    "desc": "Cajun Field, Lafayette. Carnival rides & games, live music, food vendors, and parades roll through the festival grounds. Times vary. GoMardiGras.com....",
+    "source": "Lafayette Travel",
+    "url": "https://www.lafayettetravel.com/event/le-festival-de-mardi-gras-%c3%a0-lafayette/46626/",
+    "allDay": true,
+    "endDate": "2027-02-09",
+    "featured": true
    },
    {
     "id": "f7be281db14",
@@ -669,6 +699,21 @@
     "endDate": "2026-12-20"
    },
    {
+    "id": "f6506b7cc43",
+    "cats": [
+     "health"
+    ],
+    "title": "Opelousas Mardi Gras Parade & Celebration",
+    "start": "2027-02-09",
+    "venue": "E Landry, turn left on Liberty and travel back up Vine St.",
+    "map": "E Landry, turn left on Liberty and travel back up Vine St. Opelousas LA",
+    "desc": "Opelousas Mardi Gras Parade & Celebration. Parade runs down E Landry, turn left on Liberty and travel back up Vine St. Opelousas. 11 a.m. – 2 p.m....",
+    "source": "Lafayette Travel",
+    "url": "https://www.lafayettetravel.com/event/opelousas-mardi-gras-parade-%26-celebration/46633/",
+    "allDay": true,
+    "featured": true
+   },
+   {
     "id": "f46e6d9ebb3",
     "cats": [
      "music"
@@ -696,24 +741,9 @@
     "source": "Lafayette Travel",
     "url": "https://www.lafayettetravel.com/event/the-creole-nutcracker/49095/",
     "allDay": true
-   },
-   {
-    "id": "f5a47d8af70",
-    "cats": [
-     "music"
-    ],
-    "title": "The Nutcracker",
-    "start": "2026-12-12",
-    "venue": "Heymann Center",
-    "map": "Heymann Center Lafayette LA",
-    "desc": "This full-length classical ballet in two acts features Lafayette Ballet Theatre professional company dancers, Principal guest artists from Pacific...",
-    "source": "Lafayette Travel",
-    "url": "https://www.lafayettetravel.com/event/the-nutcracker/45862/",
-    "allDay": true,
-    "verify": "The start time wasn't listed. Check the event page."
    }
   ],
-  "read_on": "2026-12-12"
+  "read_on": "2026-12-14"
  },
  "free:eventbrite": {
   "events": [
@@ -1147,6 +1177,19 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    },
    {
+    "id": "f9af9d9ebae",
+    "cats": [
+     "health"
+    ],
+    "title": "Smoothie Monday Run",
+    "start": "2027-01-11T18:30",
+    "venue": "Smoothie King, 3012 E Milton Ave",
+    "map": "Smoothie King 3012 E Milton Ave Youngsville LA",
+    "desc": "A 3.1-mile group run from Smoothie King in Youngsville. Every Monday.",
+    "source": "Cajun Road Runners",
+    "url": "https://cajunroadrunners.com/group-runs/"
+   },
+   {
     "id": "fbaba995164",
     "cats": [
      "health"
@@ -1359,19 +1402,6 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    },
    {
-    "id": "f4068846f13",
-    "cats": [
-     "health"
-    ],
-    "title": "Sunday Run Day",
-    "start": "2026-12-13T17:00",
-    "venue": "Corner Bar, Johnston St",
-    "map": "Corner Bar Johnston Street Lafayette LA",
-    "desc": "A social 3.5-mile run, and your first beer is free. Every Sunday (6 PM in summer).",
-    "source": "Cajun Road Runners",
-    "url": "https://cajunroadrunners.com/group-runs/"
-   },
-   {
     "id": "f8e8bd8fdb9",
     "cats": [
      "health"
@@ -1424,7 +1454,7 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    }
   ],
-  "read_on": "2026-12-13"
+  "read_on": "2026-12-14"
  },
  "free:races": {
   "events": [
@@ -1697,6 +1727,6 @@
     "url": "https://runsignup.com/Race/LA/Lafayette/TheHubLafayetteRunwell5KWalkRun"
    }
   ],
-  "read_on": "2026-12-13"
+  "read_on": "2026-12-14"
  }
 }

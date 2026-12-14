@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-13T05:59-06:00",
- "today": "2026-12-13",
- "showThrough": "2027-01-10",
+ "updated": "2026-12-14T06:30-06:00",
+ "today": "2026-12-14",
+ "showThrough": "2027-01-11",
  "mode": "free",
  "sources": [
   {
    "name": "Moncus Park",
    "ok": true,
    "notes": [],
-   "events": 5
+   "events": 4
   },
   {
    "name": "Downtown Lafayette",
    "ok": true,
    "notes": [],
-   "events": 2
+   "events": 1
   },
   {
    "name": "Acadiana Center for the Arts",
@@ -30,18 +30,21 @@
   },
   {
    "name": "Lafayette Travel",
-   "ok": false,
+   "ok": true,
    "notes": [
-    "https://www.lafayettetravel.com/blog/stories/post/december-events-spotlight/: HTTP 403",
-    "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 403"
+    "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 404"
    ],
-   "events": 8
+   "events": 7
   },
   {
    "name": "Eventbrite",
-   "ok": true,
-   "notes": [],
-   "events": 19
+   "ok": false,
+   "notes": [
+    "https://www.eventbrite.com/d/la--lafayette/all-events/: HTTP 405",
+    "https://www.eventbrite.com/d/la--lafayette/food-and-drink--events/: HTTP 405",
+    "https://www.eventbrite.com/d/la--lafayette/music--events/: HTTP 405"
+   ],
+   "events": 15
   },
   {
    "name": "Cajun Road Runners",
@@ -53,7 +56,7 @@
    "name": "My Mind is Racing",
    "ok": true,
    "notes": [],
-   "events": 2
+   "events": 1
   }
  ],
  "events": [
@@ -73,136 +76,19 @@
    "endDate": "2026-12-20"
   },
   {
-   "id": "f46defdc32c",
-   "cats": [
-    "music"
-   ],
-   "title": "Christmas at The Bayou Christmas Concert",
-   "start": "2026-12-11",
-   "venue": "The Bayou Church",
-   "map": "The Bayou Church Lafayette LA",
-   "desc": "Christmas at The Bayou We invite you to join us for any of the following opportunities for you, your family, and friends to connect, find meaning, and...",
-   "source": "Lafayette Travel",
-   "url": "https://www.lafayettetravel.com/event/christmas-at-the-bayou-christmas-concert/45864/",
-   "allDay": true,
-   "endDate": "2026-12-13"
-  },
-  {
-   "id": "f8d1893cc33",
-   "cats": [
-    "food"
-   ],
-   "title": "Lafayette Locomotion Scavenger Hunt",
-   "start": "2026-12-13",
-   "venue": "Carpe Diem Cafe & Wine Bar",
-   "map": "812 Jefferson Street Lafayette LA",
-   "desc": "Lafayette Locomotion Scavenger Hunt",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/lafayette-locomotion-scavenger-hunt-tickets-1994048359321",
-   "allDay": true,
-   "seen": "2026-12-13"
-  },
-  {
-   "id": "f653033607f",
-   "cats": [
-    "food",
-    "volunteer"
-   ],
-   "title": "Random Acts of Kindness Spree in Lafayette",
-   "start": "2026-12-13",
-   "venue": "Carpe Diem Cafe & Wine Bar",
-   "map": "812 Jefferson Street Lafayette LA",
-   "desc": "Give back, spread kindness, and discover hidden gems of Lafayette with a remote interactive host.",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/random-acts-of-kindness-spree-in-lafayette-tickets-1997015819073",
-   "allDay": true,
-   "seen": "2026-12-13"
-  },
-  {
-   "id": "f389a4a2cf6",
-   "cats": [
-    "music"
-   ],
-   "title": "TRAILRIDING 2 TRUTH w/ LIL' NATE, DJ VOS",
-   "start": "2026-12-13",
-   "venue": "Truth",
-   "map": "114 McKinley St Lafayette LA",
-   "desc": "Listed by Eventbrite.",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/trailriding-2-truth-w-lil-nate-dj-vos-tickets-2005822432892",
-   "allDay": true,
-   "verify": "The start time wasn't listed. Check the event page.",
-   "seen": "2026-12-13"
-  },
-  {
-   "id": "fb550c9b986",
-   "cats": [
-    "health"
-   ],
-   "title": "The Champions Course 5K",
-   "start": "2026-12-13T09:00",
-   "venue": "Moncus Park",
-   "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-   "desc": "🏃‍♀️ RUN WHERE THE CHAMPIONS RAN! 🏃‍♂️ The day after some of the country’s best young runners compete for national titles at Moncus Park, it’s YOUR turn to take on the course!",
-   "source": "Moncus Park",
-   "url": "https://moncuspark.org/calendar-events/the-champions-course-5k/",
-   "end": "2026-12-13T13:00",
-   "free": true
-  },
-  {
-   "id": "f15fdad6994",
+   "id": "f670bb4cd1e",
    "cats": [
     "music"
    ],
    "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-   "start": "2026-12-13T09:00",
+   "start": "2026-12-14T09:00",
    "venue": "Lafayette",
    "map": "Lafayette LA",
    "desc": "Listed by Acadiana Center for the Arts.",
    "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-13",
+   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-14",
    "endDate": "2026-12-23",
    "free": true
-  },
-  {
-   "id": "f039a2d57da",
-   "cats": [
-    "health"
-   ],
-   "title": "Champion’s Course 5k",
-   "start": "2026-12-13T10:00",
-   "venue": "Lafayette",
-   "map": "2913 Johnston St. Lafayette LA",
-   "desc": "Champion’s Course 5k December 13, 2026 at 10am Moncus Park 2913 Johnston St. Lafayette LA 70503 Run Where the Champions Ran! The day before, athletes qualifying for the Junior Olympics raced this very course. On Sunday, December 13, 2026, it’s your turn!",
-   "source": "My Mind is Racing",
-   "url": "https://runsignup.com/Race/LA/Lafayette/ChampionSCourse5k"
-  },
-  {
-   "id": "fd054975098",
-   "cats": [
-    "music"
-   ],
-   "title": "An Afternoon with Keith Twitchell",
-   "start": "2026-12-13T13:00",
-   "venue": "Cavalier House Books - Lafayette",
-   "map": "Cavalier House Books - Lafayette Lafayette LA",
-   "desc": "Event in Downtown Lafayette.",
-   "source": "Downtown Lafayette",
-   "url": "https://www.downtownlafayette.org/events",
-   "end": "2026-12-13T15:00"
-  },
-  {
-   "id": "f4068846f13",
-   "cats": [
-    "health"
-   ],
-   "title": "Sunday Run Day",
-   "start": "2026-12-13T17:00",
-   "venue": "Corner Bar, Johnston St",
-   "map": "Corner Bar Johnston Street Lafayette LA",
-   "desc": "A social 3.5-mile run, and your first beer is free. Every Sunday (6 PM in summer).",
-   "source": "Cajun Road Runners",
-   "url": "https://cajunroadrunners.com/group-runs/"
   },
   {
    "id": "fb5cb85b11a",
@@ -947,6 +833,19 @@
    "venue": "Corner Bar, Johnston St",
    "map": "Corner Bar Johnston Street Lafayette LA",
    "desc": "A social 3.5-mile run, and your first beer is free. Every Sunday (6 PM in summer).",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "f9af9d9ebae",
+   "cats": [
+    "health"
+   ],
+   "title": "Smoothie Monday Run",
+   "start": "2027-01-11T18:30",
+   "venue": "Smoothie King, 3012 E Milton Ave",
+   "map": "Smoothie King 3012 E Milton Ave Youngsville LA",
+   "desc": "A 3.1-mile group run from Smoothie King in Youngsville. Every Monday.",
    "source": "Cajun Road Runners",
    "url": "https://cajunroadrunners.com/group-runs/"
   },
