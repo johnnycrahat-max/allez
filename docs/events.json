@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-14T06:30-06:00",
- "today": "2026-12-14",
- "showThrough": "2027-01-11",
+ "updated": "2026-12-15T06:20-06:00",
+ "today": "2026-12-15",
+ "showThrough": "2027-01-12",
  "mode": "free",
  "sources": [
   {
    "name": "Moncus Park",
    "ok": true,
    "notes": [],
-   "events": 4
+   "events": 3
   },
   {
    "name": "Downtown Lafayette",
@@ -76,47 +76,19 @@
    "endDate": "2026-12-20"
   },
   {
-   "id": "f670bb4cd1e",
+   "id": "f1dcf08f222",
    "cats": [
     "music"
    ],
    "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-   "start": "2026-12-14T09:00",
+   "start": "2026-12-15T09:00",
    "venue": "Lafayette",
    "map": "Lafayette LA",
    "desc": "Listed by Acadiana Center for the Arts.",
    "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-14",
+   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-15",
    "endDate": "2026-12-23",
    "free": true
-  },
-  {
-   "id": "fb5cb85b11a",
-   "cats": [
-    "health"
-   ],
-   "title": "Pack Walks at Moncus Park",
-   "start": "2026-12-14T18:00",
-   "venue": "Lafayette",
-   "map": "Lafayette LA",
-   "desc": "Pack Walks at Moncus Park Grab the leash and bring your best friend out for Pack Walks, a free themed evening walk series where dogs and their humans get to connect, move, and be part of the pack.",
-   "source": "Moncus Park",
-   "url": "https://moncuspark.org/calendar-events/pack-walks-summer-2026/",
-   "end": "2026-12-14T19:00",
-   "free": true
-  },
-  {
-   "id": "f3766bfcfd2",
-   "cats": [
-    "health"
-   ],
-   "title": "Smoothie Monday Run",
-   "start": "2026-12-14T18:30",
-   "venue": "Smoothie King, 3012 E Milton Ave",
-   "map": "Smoothie King 3012 E Milton Ave Youngsville LA",
-   "desc": "A 3.1-mile group run from Smoothie King in Youngsville. Every Monday.",
-   "source": "Cajun Road Runners",
-   "url": "https://cajunroadrunners.com/group-runs/"
   },
   {
    "id": "fbaba995164",
@@ -848,6 +820,20 @@
    "desc": "A 3.1-mile group run from Smoothie King in Youngsville. Every Monday.",
    "source": "Cajun Road Runners",
    "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "f6e056f0042",
+   "cats": [
+    "health"
+   ],
+   "title": "Speedwork at the Track",
+   "start": "2027-01-12T17:00",
+   "venue": "UL Lafayette Track",
+   "map": "University of Louisiana at Lafayette track",
+   "desc": "The Cajun Road Runners Club's weekly track workout. Run any distance. Join the club through its RunSignup page.",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/",
+   "price": "Members only"
   },
   {
    "id": "mo1",

@@ -1,11 +1,11 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "sources": [
   {
    "name": "Moncus Park",
    "ok": true,
    "notes": [],
-   "events": 4
+   "events": 3
   },
   {
    "name": "Downtown Lafayette",
@@ -57,7 +57,7 @@
   }
  ],
  "dropped": {
-  "no matching category": 28,
+  "no matching category": 27,
   "cancelled or postponed": 1,
   "long-running exhibition": 11,
   "outside the Lafayette area": 3
@@ -65,19 +65,19 @@
  "added": [
   {
    "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-   "start": "2026-12-14T09:00",
+   "start": "2026-12-15T09:00",
    "venue": "Lafayette",
    "cats": [
     "music"
    ],
-   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-14",
+   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-15",
    "verify": null,
    "source": "Acadiana Center for the Arts"
   },
   {
-   "title": "Smoothie Monday Run",
-   "start": "2027-01-11T18:30",
-   "venue": "Smoothie King, 3012 E Milton Ave",
+   "title": "Speedwork at the Track",
+   "start": "2027-01-12T17:00",
+   "venue": "UL Lafayette Track",
    "cats": [
     "health"
    ],

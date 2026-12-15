@@ -122,7 +122,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-14"
+  "read_on": "2026-12-15"
  },
  "free:downtown": {
   "events": [
@@ -201,7 +201,7 @@
     "endDate": "2027-05-02"
    }
   ],
-  "read_on": "2026-12-14"
+  "read_on": "2026-12-15"
  },
  "free:aca": {
   "events": [
@@ -341,18 +341,18 @@
     "price": "$35"
    },
    {
-    "id": "f5ffc1af07e",
+    "id": "fbbf0d589f0",
     "cats": [
      "music"
     ],
     "title": "Kate Gordon: Tender Terrain",
-    "start": "2026-12-14T09:00",
+    "start": "2026-12-15T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-14",
-    "end": "2026-12-14T17:00",
+    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-15",
+    "end": "2026-12-15T17:00",
     "free": true
    },
    {
@@ -386,17 +386,17 @@
     "free": true
    },
    {
-    "id": "f670bb4cd1e",
+    "id": "f1dcf08f222",
     "cats": [
      "music"
     ],
     "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-    "start": "2026-12-14T09:00",
+    "start": "2026-12-15T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-14",
+    "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-15",
     "endDate": "2026-12-23",
     "free": true
    },
@@ -461,10 +461,24 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-14"
+  "read_on": "2026-12-15"
  },
  "free:hilliard": {
   "events": [
+   {
+    "id": "ff85f0f7317",
+    "cats": [
+     "music"
+    ],
+    "title": "A Guided Tour of Current Exhibitions",
+    "start": "2027-01-15T12:00",
+    "venue": "Hilliard Art Museum",
+    "map": "710 E St Mary Blvd Lafayette LA",
+    "desc": "Take time to experience the art on view with Barbara Helveston, the Hilliard’s Director of Education and Public Programs. Through conversation and shared observations, explore the stories and ideas behind the museum’s current exhibitions.",
+    "source": "Hilliard Art Museum",
+    "url": "https://hilliardartmuseum.org/event/guided-tour-of-current-exhibitions/",
+    "end": "2027-01-15T13:00"
+   },
    {
     "id": "f3a1886f884",
     "cats": [
@@ -520,7 +534,7 @@
     "end": "2026-12-02T20:00"
    }
   ],
-  "read_on": "2026-12-14"
+  "read_on": "2026-12-15"
  },
  "free:lafayette_travel": {
   "events": [
@@ -743,7 +757,7 @@
     "allDay": true
    }
   ],
-  "read_on": "2026-12-14"
+  "read_on": "2026-12-15"
  },
  "free:eventbrite": {
   "events": [
@@ -1125,19 +1139,6 @@
  "free:crrc": {
   "events": [
    {
-    "id": "f3766bfcfd2",
-    "cats": [
-     "health"
-    ],
-    "title": "Smoothie Monday Run",
-    "start": "2026-12-14T18:30",
-    "venue": "Smoothie King, 3012 E Milton Ave",
-    "map": "Smoothie King 3012 E Milton Ave Youngsville LA",
-    "desc": "A 3.1-mile group run from Smoothie King in Youngsville. Every Monday.",
-    "source": "Cajun Road Runners",
-    "url": "https://cajunroadrunners.com/group-runs/"
-   },
-   {
     "id": "f60d537a075",
     "cats": [
      "health"
@@ -1238,6 +1239,20 @@
     ],
     "title": "Speedwork at the Track",
     "start": "2027-01-05T17:00",
+    "venue": "UL Lafayette Track",
+    "map": "University of Louisiana at Lafayette track",
+    "desc": "The Cajun Road Runners Club's weekly track workout. Run any distance. Join the club through its RunSignup page.",
+    "source": "Cajun Road Runners",
+    "url": "https://cajunroadrunners.com/group-runs/",
+    "price": "Members only"
+   },
+   {
+    "id": "f6e056f0042",
+    "cats": [
+     "health"
+    ],
+    "title": "Speedwork at the Track",
+    "start": "2027-01-12T17:00",
     "venue": "UL Lafayette Track",
     "map": "University of Louisiana at Lafayette track",
     "desc": "The Cajun Road Runners Club's weekly track workout. Run any distance. Join the club through its RunSignup page.",
@@ -1454,7 +1469,7 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    }
   ],
-  "read_on": "2026-12-14"
+  "read_on": "2026-12-15"
  },
  "free:races": {
   "events": [
@@ -1727,6 +1742,6 @@
     "url": "https://runsignup.com/Race/LA/Lafayette/TheHubLafayetteRunwell5KWalkRun"
    }
   ],
-  "read_on": "2026-12-14"
+  "read_on": "2026-12-15"
  }
 }
