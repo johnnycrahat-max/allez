@@ -122,7 +122,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-15"
+  "read_on": "2026-12-16"
  },
  "free:downtown": {
   "events": [
@@ -201,10 +201,55 @@
     "endDate": "2027-05-02"
    }
   ],
-  "read_on": "2026-12-15"
+  "read_on": "2026-12-16"
  },
  "free:aca": {
   "events": [
+   {
+    "id": "ff36ae9e66f",
+    "cats": [
+     "music"
+    ],
+    "title": "ArtSpark Info Session: Acadia Parish Library",
+    "start": "2026-12-29T15:00",
+    "venue": "Acadia Parish Library",
+    "map": "1125 N Parkerson Ave, Crowley, LA 70526 Lafayette LA",
+    "desc": "Acadiana's creative industries are an important contributor to the region's economic vitality and cultural identity.",
+    "source": "Acadiana Center for the Arts",
+    "url": "https://acadianacenterforthearts.org/events/artspark-info-session-acadia-parish-library-2/?occurrence=2026-12-29",
+    "end": "2026-12-29T16:00",
+    "free": true
+   },
+   {
+    "id": "fc50ca7761c",
+    "cats": [
+     "music"
+    ],
+    "title": "ArtSpark Info Session: Lafayette Parish",
+    "start": "2027-01-15T18:00",
+    "venue": "Parc Village",
+    "map": "2323 Moss St Lafayette LA",
+    "desc": "Acadiana's creative industries are an important contributor to the region's economic vitality and cultural identity.",
+    "source": "Acadiana Center for the Arts",
+    "url": "https://acadianacenterforthearts.org/events/artspark-info-session-lafayette/?occurrence=2027-01-15",
+    "end": "2027-01-15T19:30",
+    "free": true
+   },
+   {
+    "id": "fa159284187",
+    "cats": [
+     "music"
+    ],
+    "title": "ArtSpark Info Session: Vermilion Parish",
+    "start": "2027-01-05T17:30",
+    "venue": "Abbey Players",
+    "map": "200 S State St, Abbeville, LA 70510 Lafayette LA",
+    "desc": "Acadiana's creative industries are an important contributor to the region's economic vitality and cultural identity.",
+    "source": "Acadiana Center for the Arts",
+    "url": "https://acadianacenterforthearts.org/events/artspark-info-session-vermilion/?occurrence=2027-01-05",
+    "end": "2027-01-05T19:30",
+    "free": true
+   },
    {
     "id": "f06e2c57a34",
     "cats": [
@@ -341,18 +386,18 @@
     "price": "$35"
    },
    {
-    "id": "fbbf0d589f0",
+    "id": "fe658c2fa5c",
     "cats": [
      "music"
     ],
     "title": "Kate Gordon: Tender Terrain",
-    "start": "2026-12-15T09:00",
+    "start": "2026-12-16T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-15",
-    "end": "2026-12-15T17:00",
+    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-16",
+    "end": "2026-12-16T17:00",
     "free": true
    },
    {
@@ -371,41 +416,26 @@
     "price": "$30"
    },
    {
-    "id": "f67f9b21ec9",
-    "cats": [
-     "music"
-    ],
-    "title": "President’s Circle Opening Reception",
-    "start": "2027-02-11T18:00",
-    "venue": "Acadiana Center for the Arts",
-    "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
-    "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
-    "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/events/presidents-circle-february-2027/?occurrence=2027-02-11",
-    "end": "2027-02-11T20:00",
-    "free": true
-   },
-   {
-    "id": "f1dcf08f222",
+    "id": "f12e2b0b822",
     "cats": [
      "music"
     ],
     "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-    "start": "2026-12-15T09:00",
+    "start": "2026-12-16T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-15",
+    "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-16",
     "endDate": "2026-12-23",
     "free": true
    },
    {
-    "id": "f8200748bae",
+    "id": "f3297e26602",
     "cats": [
      "music"
     ],
-    "title": "South for Winter",
+    "title": "South for Winter with support from Jared Crenshaw",
     "start": "2027-01-07T19:30",
     "venue": "Acadiana Center for the Arts",
     "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
@@ -461,7 +491,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-15"
+  "read_on": "2026-12-16"
  },
  "free:hilliard": {
   "events": [
@@ -534,7 +564,7 @@
     "end": "2026-12-02T20:00"
    }
   ],
-  "read_on": "2026-12-15"
+  "read_on": "2026-12-16"
  },
  "free:lafayette_travel": {
   "events": [
@@ -757,7 +787,7 @@
     "allDay": true
    }
   ],
-  "read_on": "2026-12-15"
+  "read_on": "2026-12-16"
  },
  "free:eventbrite": {
   "events": [
@@ -1191,20 +1221,6 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    },
    {
-    "id": "fbaba995164",
-    "cats": [
-     "health"
-    ],
-    "title": "Speedwork at the Track",
-    "start": "2026-12-15T17:00",
-    "venue": "UL Lafayette Track",
-    "map": "University of Louisiana at Lafayette track",
-    "desc": "The Cajun Road Runners Club's weekly track workout. Run any distance. Join the club through its RunSignup page.",
-    "source": "Cajun Road Runners",
-    "url": "https://cajunroadrunners.com/group-runs/",
-    "price": "Members only"
-   },
-   {
     "id": "f72d8311a19",
     "cats": [
      "health"
@@ -1306,6 +1322,19 @@
     ],
     "title": "Tap Room Wednesday Run",
     "start": "2027-01-06T18:00",
+    "venue": "The Tap Room, River Ranch",
+    "map": "The Tap Room River Ranch Lafayette LA",
+    "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
+    "source": "Cajun Road Runners",
+    "url": "https://cajunroadrunners.com/group-runs/"
+   },
+   {
+    "id": "f3dce4cb46f",
+    "cats": [
+     "health"
+    ],
+    "title": "Tap Room Wednesday Run",
+    "start": "2027-01-13T18:00",
     "venue": "The Tap Room, River Ranch",
     "map": "The Tap Room River Ranch Lafayette LA",
     "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
@@ -1469,7 +1498,7 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    }
   ],
-  "read_on": "2026-12-15"
+  "read_on": "2026-12-16"
  },
  "free:races": {
   "events": [
@@ -1487,21 +1516,6 @@
     "url": "http://www.ostomy.org/5k"
    },
    {
-    "id": "f0cc031259a",
-    "cats": [
-     "music",
-     "health"
-    ],
-    "title": "2026 Courir du Festival 5K, Presented By b1BANK",
-    "start": "2026-04-25T08:00",
-    "venue": "Lafayette",
-    "map": "Lafayette LA",
-    "desc": "Your favorite 5K, presented by b1BANK is back, and we will kick off on Saturday, April 25th by Scène Ochsner Lafayette General Fais Do Do!",
-    "source": "My Mind is Racing",
-    "url": "https://runsignup.com/Race/LA/Lafayette/2017CourirduFestival5KpresentedbyStuller",
-    "featured": true
-   },
-   {
     "id": "ff65c85d650",
     "cats": [
      "health"
@@ -1513,6 +1527,21 @@
     "desc": "Join us for the 5th Annual JPJ Memorial 1-mile Turkey Trot! The JPJ Memorial Turkey Trot is a timed 1-mile run/walk Thanksgiving morning through Moncus Park in memory of JeanPaul Judice.",
     "source": "My Mind is Racing",
     "url": "https://www.jpjturkeytrot.com",
+    "featured": true
+   },
+   {
+    "id": "f98e2291fde",
+    "cats": [
+     "music",
+     "health"
+    ],
+    "title": "2027 Courir du Festival 5K, Presented By b1BANK",
+    "start": "2027-04-24T08:00",
+    "venue": "Lafayette",
+    "map": "Lafayette LA",
+    "desc": "Your favorite 5K, presented by b1BANK is back, and we will kick off on Saturday, April 24th by Scène Ochsner Lafayette General Fais Do Do!",
+    "source": "My Mind is Racing",
+    "url": "https://runsignup.com/Race/LA/Lafayette/CourirduFestival5KpresentedbyStuller",
     "featured": true
    },
    {
@@ -1742,6 +1771,6 @@
     "url": "https://runsignup.com/Race/LA/Lafayette/TheHubLafayetteRunwell5KWalkRun"
    }
   ],
-  "read_on": "2026-12-15"
+  "read_on": "2026-12-16"
  }
 }

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T06:20-06:00",
- "today": "2026-12-15",
- "showThrough": "2027-01-12",
+ "updated": "2026-12-16T05:37-06:00",
+ "today": "2026-12-16",
+ "showThrough": "2027-01-13",
  "mode": "free",
  "sources": [
   {
@@ -20,7 +20,7 @@
    "name": "Acadiana Center for the Arts",
    "ok": true,
    "notes": [],
-   "events": 7
+   "events": 9
   },
   {
    "name": "Hilliard Art Museum",
@@ -76,33 +76,19 @@
    "endDate": "2026-12-20"
   },
   {
-   "id": "f1dcf08f222",
+   "id": "f12e2b0b822",
    "cats": [
     "music"
    ],
    "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-   "start": "2026-12-15T09:00",
+   "start": "2026-12-16T09:00",
    "venue": "Lafayette",
    "map": "Lafayette LA",
    "desc": "Listed by Acadiana Center for the Arts.",
    "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-15",
+   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-16",
    "endDate": "2026-12-23",
    "free": true
-  },
-  {
-   "id": "fbaba995164",
-   "cats": [
-    "health"
-   ],
-   "title": "Speedwork at the Track",
-   "start": "2026-12-15T17:00",
-   "venue": "UL Lafayette Track",
-   "map": "University of Louisiana at Lafayette track",
-   "desc": "The Cajun Road Runners Club's weekly track workout. Run any distance. Join the club through its RunSignup page.",
-   "source": "Cajun Road Runners",
-   "url": "https://cajunroadrunners.com/group-runs/",
-   "price": "Members only"
   },
   {
    "id": "ff80b1bf142",
@@ -548,6 +534,21 @@
    "url": "https://cajunroadrunners.com/group-runs/"
   },
   {
+   "id": "ff36ae9e66f",
+   "cats": [
+    "music"
+   ],
+   "title": "ArtSpark Info Session: Acadia Parish Library",
+   "start": "2026-12-29T15:00",
+   "venue": "Acadia Parish Library",
+   "map": "1125 N Parkerson Ave, Crowley, LA 70526 Lafayette LA",
+   "desc": "Acadiana's creative industries are an important contributor to the region's economic vitality and cultural identity.",
+   "source": "Acadiana Center for the Arts",
+   "url": "https://acadianacenterforthearts.org/events/artspark-info-session-acadia-parish-library-2/?occurrence=2026-12-29",
+   "end": "2026-12-29T16:00",
+   "free": true
+  },
+  {
    "id": "f55ec54324b",
    "cats": [
     "health"
@@ -685,6 +686,21 @@
    "price": "Members only"
   },
   {
+   "id": "fa159284187",
+   "cats": [
+    "music"
+   ],
+   "title": "ArtSpark Info Session: Vermilion Parish",
+   "start": "2027-01-05T17:30",
+   "venue": "Abbey Players",
+   "map": "200 S State St, Abbeville, LA 70510 Lafayette LA",
+   "desc": "Acadiana's creative industries are an important contributor to the region's economic vitality and cultural identity.",
+   "source": "Acadiana Center for the Arts",
+   "url": "https://acadianacenterforthearts.org/events/artspark-info-session-vermilion/?occurrence=2027-01-05",
+   "end": "2027-01-05T19:30",
+   "free": true
+  },
+  {
    "id": "f67ced11427",
    "cats": [
     "health"
@@ -711,11 +727,11 @@
    "url": "https://cajunroadrunners.com/group-runs/"
   },
   {
-   "id": "f8200748bae",
+   "id": "f3297e26602",
    "cats": [
     "music"
    ],
-   "title": "South for Winter",
+   "title": "South for Winter with support from Jared Crenshaw",
    "start": "2027-01-07T19:30",
    "venue": "Acadiana Center for the Arts",
    "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
@@ -836,6 +852,19 @@
    "price": "Members only"
   },
   {
+   "id": "f3dce4cb46f",
+   "cats": [
+    "health"
+   ],
+   "title": "Tap Room Wednesday Run",
+   "start": "2027-01-13T18:00",
+   "venue": "The Tap Room, River Ranch",
+   "map": "The Tap Room River Ranch Lafayette LA",
+   "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
    "id": "mo1",
    "cats": [
     "music"
@@ -934,21 +963,6 @@
    "desc": "Spend time with patients, give caregivers a break, and help with light errands. Requires a background check and orientation.",
    "source": "Idealist",
    "url": "https://www.idealist.org/en/volunteer-in-lafayette-la"
-  },
-  {
-   "id": "d7",
-   "cats": [
-    "music"
-   ],
-   "ongoing": "Early Dec · date TBA",
-   "until": "2026-12-15",
-   "title": "Festival of Lights",
-   "venue": "The Oil Center",
-   "map": "Oil Center Lafayette LA",
-   "desc": "The Oil Center's annual holiday lighting celebration. Last year's was Friday, Dec 5, starting at 5:30 PM.",
-   "source": "KPEL",
-   "url": "https://kpel965.com/ixp/33/p/oil-center-festival-of-lights-2025/",
-   "verify": "The 2026 date hasn't been posted yet."
   }
  ]
 }

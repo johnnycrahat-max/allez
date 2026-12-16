@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "sources": [
   {
    "name": "Moncus Park",
@@ -17,7 +17,7 @@
    "name": "Acadiana Center for the Arts",
    "ok": true,
    "notes": [],
-   "events": 7
+   "events": 9
   },
   {
    "name": "Hilliard Art Museum",
@@ -65,19 +65,52 @@
  "added": [
   {
    "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-   "start": "2026-12-15T09:00",
+   "start": "2026-12-16T09:00",
    "venue": "Lafayette",
    "cats": [
     "music"
    ],
-   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-15",
+   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-16",
    "verify": null,
    "source": "Acadiana Center for the Arts"
   },
   {
-   "title": "Speedwork at the Track",
-   "start": "2027-01-12T17:00",
-   "venue": "UL Lafayette Track",
+   "title": "ArtSpark Info Session: Acadia Parish Library",
+   "start": "2026-12-29T15:00",
+   "venue": "Acadia Parish Library",
+   "cats": [
+    "music"
+   ],
+   "url": "https://acadianacenterforthearts.org/events/artspark-info-session-acadia-parish-library-2/?occurrence=2026-12-29",
+   "verify": null,
+   "source": "Acadiana Center for the Arts"
+  },
+  {
+   "title": "ArtSpark Info Session: Vermilion Parish",
+   "start": "2027-01-05T17:30",
+   "venue": "Abbey Players",
+   "cats": [
+    "music"
+   ],
+   "url": "https://acadianacenterforthearts.org/events/artspark-info-session-vermilion/?occurrence=2027-01-05",
+   "verify": null,
+   "source": "Acadiana Center for the Arts"
+  },
+  {
+   "title": "South for Winter with support from Jared Crenshaw",
+   "start": "2027-01-07T19:30",
+   "venue": "Acadiana Center for the Arts",
+   "cats": [
+    "music"
+   ],
+   "url": "https://acadianacenterforthearts.org/events/south-for-winter/?occurrence=2027-01-07",
+   "verify": null,
+   "source": "Acadiana Center for the Arts"
+  },
+  {
+   "title": "Tap Room Wednesday Run",
+   "start": "2027-01-13T18:00",
+   "venue": "The Tap Room, River Ranch",
    "cats": [
     "health"
    ],
@@ -86,7 +119,19 @@
    "source": "Cajun Road Runners"
   }
  ],
- "gone": [],
+ "gone": [
+  {
+   "title": "South for Winter",
+   "start": "2027-01-07T19:30",
+   "venue": "Acadiana Center for the Arts",
+   "cats": [
+    "music"
+   ],
+   "url": "https://acadianacenterforthearts.org/events/south-for-winter/?occurrence=2027-01-07",
+   "verify": null,
+   "source": "Acadiana Center for the Arts"
+  }
+ ],
  "moved": [],
  "needs_check": [
   {
