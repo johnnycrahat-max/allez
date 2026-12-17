@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T05:37-06:00",
- "today": "2026-12-16",
- "showThrough": "2027-01-13",
+ "updated": "2026-12-17T11:03-06:00",
+ "today": "2026-12-17",
+ "showThrough": "2027-01-14",
  "mode": "free",
  "sources": [
   {
@@ -20,7 +20,7 @@
    "name": "Acadiana Center for the Arts",
    "ok": true,
    "notes": [],
-   "events": 9
+   "events": 10
   },
   {
    "name": "Hilliard Art Museum",
@@ -76,34 +76,6 @@
    "endDate": "2026-12-20"
   },
   {
-   "id": "f12e2b0b822",
-   "cats": [
-    "music"
-   ],
-   "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-   "start": "2026-12-16T09:00",
-   "venue": "Lafayette",
-   "map": "Lafayette LA",
-   "desc": "Listed by Acadiana Center for the Arts.",
-   "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-16",
-   "endDate": "2026-12-23",
-   "free": true
-  },
-  {
-   "id": "ff80b1bf142",
-   "cats": [
-    "health"
-   ],
-   "title": "Tap Room Wednesday Run",
-   "start": "2026-12-16T18:00",
-   "venue": "The Tap Room, River Ranch",
-   "map": "The Tap Room River Ranch Lafayette LA",
-   "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
-   "source": "Cajun Road Runners",
-   "url": "https://cajunroadrunners.com/group-runs/"
-  },
-  {
    "id": "fb4125ecf73",
    "cats": [
     "food"
@@ -133,6 +105,21 @@
    "url": "https://www.eventbrite.com/e/hub-city-coffee-connect-tickets-2004769089313",
    "allDay": true,
    "seen": "2026-12-13"
+  },
+  {
+   "id": "f03e2308240",
+   "cats": [
+    "music"
+   ],
+   "title": "Sebastian Lodrige: Burden | Artificial & Natural",
+   "start": "2026-12-17T09:00",
+   "venue": "Lafayette",
+   "map": "Lafayette LA",
+   "desc": "Listed by Acadiana Center for the Arts.",
+   "source": "Acadiana Center for the Arts",
+   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-17",
+   "endDate": "2026-12-23",
+   "free": true
   },
   {
    "id": "fd8fef678c4",
@@ -863,6 +850,34 @@
    "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
    "source": "Cajun Road Runners",
    "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "fe8f3db8b30",
+   "cats": [
+    "health"
+   ],
+   "title": "Thursday at the Dog",
+   "start": "2027-01-14T18:00",
+   "venue": "Adopted Dog Brewing, 329 Dulles Dr",
+   "map": "Adopted Dog Brewing Lafayette LA",
+   "desc": "A 3.1-mile group run, then $1 off every beer. Every Thursday.",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "f4e6f5a4c17",
+   "cats": [
+    "music"
+   ],
+   "title": "We Will Rock You (Streva Productions)",
+   "start": "2027-01-14T19:00",
+   "venue": "Lafayette",
+   "map": "Lafayette LA",
+   "desc": "WE WILL ROCK YOU, produced by Streva Productions and directed by Jenny Ballard, the worldwide smash-hit musical by Queen and Ben Elton is coming to Acadiana Center for the Arts January 14-16 for four electrifying performances!",
+   "source": "Acadiana Center for the Arts",
+   "url": "https://acadianacenterforthearts.org/events/we-will-rock-you/?occurrence=2027-01-14",
+   "endDate": "2027-01-16",
+   "free": true
   },
   {
    "id": "mo1",

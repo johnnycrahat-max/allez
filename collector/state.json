@@ -88,8 +88,7 @@
     "desc": "Merry Movie Night Thursday, Dec. 10 | 5:30 to 8 PM | Doerle Pavilion Our annual member appreciation night is getting festive!",
     "source": "Moncus Park",
     "url": "https://moncuspark.org/calendar-events/merry-movie-night/",
-    "end": "2026-12-10T20:00",
-    "free": true
+    "end": "2026-12-10T20:00"
    },
    {
     "id": "fb5cb85b11a",
@@ -103,8 +102,7 @@
     "desc": "Pack Walks at Moncus Park Grab the leash and bring your best friend out for Pack Walks, a free themed evening walk series where dogs and their humans get to connect, move, and be part of the pack.",
     "source": "Moncus Park",
     "url": "https://moncuspark.org/calendar-events/pack-walks-summer-2026/",
-    "end": "2026-12-14T19:00",
-    "free": true
+    "end": "2026-12-14T19:00"
    },
    {
     "id": "fb550c9b986",
@@ -118,11 +116,10 @@
     "desc": "🏃‍♀️ RUN WHERE THE CHAMPIONS RAN! 🏃‍♂️ The day after some of the country’s best young runners compete for national titles at Moncus Park, it’s YOUR turn to take on the course!",
     "source": "Moncus Park",
     "url": "https://moncuspark.org/calendar-events/the-champions-course-5k/",
-    "end": "2026-12-13T13:00",
-    "free": true
+    "end": "2026-12-13T13:00"
    }
   ],
-  "read_on": "2026-12-16"
+  "read_on": "2026-12-17"
  },
  "free:downtown": {
   "events": [
@@ -201,7 +198,7 @@
     "endDate": "2027-05-02"
    }
   ],
-  "read_on": "2026-12-16"
+  "read_on": "2026-12-17"
  },
  "free:aca": {
   "events": [
@@ -386,18 +383,18 @@
     "price": "$35"
    },
    {
-    "id": "fe658c2fa5c",
+    "id": "f3407d84e04",
     "cats": [
      "music"
     ],
     "title": "Kate Gordon: Tender Terrain",
-    "start": "2026-12-16T09:00",
+    "start": "2026-12-17T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-16",
-    "end": "2026-12-16T17:00",
+    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-17",
+    "end": "2026-12-17T17:00",
     "free": true
    },
    {
@@ -416,17 +413,17 @@
     "price": "$30"
    },
    {
-    "id": "f12e2b0b822",
+    "id": "f03e2308240",
     "cats": [
      "music"
     ],
     "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-    "start": "2026-12-16T09:00",
+    "start": "2026-12-17T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-16",
+    "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-17",
     "endDate": "2026-12-23",
     "free": true
    },
@@ -491,7 +488,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-16"
+  "read_on": "2026-12-17"
  },
  "free:hilliard": {
   "events": [
@@ -564,7 +561,7 @@
     "end": "2026-12-02T20:00"
    }
   ],
-  "read_on": "2026-12-16"
+  "read_on": "2026-12-17"
  },
  "free:lafayette_travel": {
   "events": [
@@ -787,7 +784,7 @@
     "allDay": true
    }
   ],
-  "read_on": "2026-12-16"
+  "read_on": "2026-12-17"
  },
  "free:eventbrite": {
   "events": [
@@ -1277,19 +1274,6 @@
     "price": "Members only"
    },
    {
-    "id": "ff80b1bf142",
-    "cats": [
-     "health"
-    ],
-    "title": "Tap Room Wednesday Run",
-    "start": "2026-12-16T18:00",
-    "venue": "The Tap Room, River Ranch",
-    "map": "The Tap Room River Ranch Lafayette LA",
-    "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
-    "source": "Cajun Road Runners",
-    "url": "https://cajunroadrunners.com/group-runs/"
-   },
-   {
     "id": "f30dbb600d0",
     "cats": [
      "health"
@@ -1387,6 +1371,19 @@
     ],
     "title": "Thursday at the Dog",
     "start": "2027-01-07T18:00",
+    "venue": "Adopted Dog Brewing, 329 Dulles Dr",
+    "map": "Adopted Dog Brewing Lafayette LA",
+    "desc": "A 3.1-mile group run, then $1 off every beer. Every Thursday.",
+    "source": "Cajun Road Runners",
+    "url": "https://cajunroadrunners.com/group-runs/"
+   },
+   {
+    "id": "fe8f3db8b30",
+    "cats": [
+     "health"
+    ],
+    "title": "Thursday at the Dog",
+    "start": "2027-01-14T18:00",
     "venue": "Adopted Dog Brewing, 329 Dulles Dr",
     "map": "Adopted Dog Brewing Lafayette LA",
     "desc": "A 3.1-mile group run, then $1 off every beer. Every Thursday.",
@@ -1498,7 +1495,7 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    }
   ],
-  "read_on": "2026-12-16"
+  "read_on": "2026-12-17"
  },
  "free:races": {
   "events": [
@@ -1771,6 +1768,6 @@
     "url": "https://runsignup.com/Race/LA/Lafayette/TheHubLafayetteRunwell5KWalkRun"
    }
   ],
-  "read_on": "2026-12-16"
+  "read_on": "2026-12-17"
  }
 }
