@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "sources": [
   {
    "name": "Moncus Park",
@@ -17,13 +17,13 @@
    "name": "Acadiana Center for the Arts",
    "ok": true,
    "notes": [],
-   "events": 10
+   "events": 11
   },
   {
    "name": "Hilliard Art Museum",
    "ok": true,
    "notes": [],
-   "events": 1
+   "events": 2
   },
   {
    "name": "Lafayette Travel",
@@ -41,13 +41,13 @@
     "https://www.eventbrite.com/d/la--lafayette/food-and-drink--events/: HTTP 405",
     "https://www.eventbrite.com/d/la--lafayette/music--events/: HTTP 405"
    ],
-   "events": 15
+   "events": 13
   },
   {
    "name": "Cajun Road Runners",
    "ok": true,
    "notes": [],
-   "events": 25
+   "events": 24
   },
   {
    "name": "My Mind is Racing",
@@ -65,34 +65,34 @@
  "added": [
   {
    "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-   "start": "2026-12-17T09:00",
+   "start": "2026-12-18T09:00",
    "venue": "Lafayette",
    "cats": [
     "music"
    ],
-   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-17",
+   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-18",
    "verify": null,
    "source": "Acadiana Center for the Arts"
   },
   {
-   "title": "Thursday at the Dog",
-   "start": "2027-01-14T18:00",
-   "venue": "Adopted Dog Brewing, 329 Dulles Dr",
-   "cats": [
-    "health"
-   ],
-   "url": "https://cajunroadrunners.com/group-runs/",
-   "verify": null,
-   "source": "Cajun Road Runners"
-  },
-  {
-   "title": "We Will Rock You (Streva Productions)",
-   "start": "2027-01-14T19:00",
-   "venue": "Lafayette",
+   "title": "A Guided Tour of Current Exhibitions",
+   "start": "2027-01-15T12:00",
+   "venue": "Hilliard Art Museum",
    "cats": [
     "music"
    ],
-   "url": "https://acadianacenterforthearts.org/events/we-will-rock-you/?occurrence=2027-01-14",
+   "url": "https://hilliardartmuseum.org/event/guided-tour-of-current-exhibitions/",
+   "verify": null,
+   "source": "Hilliard Art Museum"
+  },
+  {
+   "title": "ArtSpark Info Session: Lafayette Parish",
+   "start": "2027-01-15T18:00",
+   "venue": "Parc Village",
+   "cats": [
+    "music"
+   ],
+   "url": "https://acadianacenterforthearts.org/events/artspark-info-session-lafayette/?occurrence=2027-01-15",
    "verify": null,
    "source": "Acadiana Center for the Arts"
   }
