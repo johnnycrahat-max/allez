@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "sources": [
   {
    "name": "Moncus Park",
@@ -31,7 +31,7 @@
    "notes": [
     "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 404"
    ],
-   "events": 7
+   "events": 6
   },
   {
    "name": "Eventbrite",
@@ -41,13 +41,13 @@
     "https://www.eventbrite.com/d/la--lafayette/food-and-drink--events/: HTTP 405",
     "https://www.eventbrite.com/d/la--lafayette/music--events/: HTTP 405"
    ],
-   "events": 13
+   "events": 12
   },
   {
    "name": "Cajun Road Runners",
    "ok": true,
    "notes": [],
-   "events": 24
+   "events": 25
   },
   {
    "name": "My Mind is Racing",
@@ -65,36 +65,25 @@
  "added": [
   {
    "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-   "start": "2026-12-18T09:00",
+   "start": "2026-12-19T09:00",
    "venue": "Lafayette",
    "cats": [
     "music"
    ],
-   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-18",
+   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-19",
    "verify": null,
    "source": "Acadiana Center for the Arts"
   },
   {
-   "title": "A Guided Tour of Current Exhibitions",
-   "start": "2027-01-15T12:00",
-   "venue": "Hilliard Art Museum",
+   "title": "Saturday Long Run",
+   "start": "2027-01-16T06:00",
+   "venue": "Red Lerille's back lot, by Moncus Park",
    "cats": [
-    "music"
+    "health"
    ],
-   "url": "https://hilliardartmuseum.org/event/guided-tour-of-current-exhibitions/",
+   "url": "https://cajunroadrunners.com/group-runs/",
    "verify": null,
-   "source": "Hilliard Art Museum"
-  },
-  {
-   "title": "ArtSpark Info Session: Lafayette Parish",
-   "start": "2027-01-15T18:00",
-   "venue": "Parc Village",
-   "cats": [
-    "music"
-   ],
-   "url": "https://acadianacenterforthearts.org/events/artspark-info-session-lafayette/?occurrence=2027-01-15",
-   "verify": null,
-   "source": "Acadiana Center for the Arts"
+   "source": "Cajun Road Runners"
   }
  ],
  "gone": [],

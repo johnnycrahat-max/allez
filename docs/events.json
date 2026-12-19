@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T10:37-06:00",
- "today": "2026-12-18",
- "showThrough": "2027-01-15",
+ "updated": "2026-12-19T09:40-06:00",
+ "today": "2026-12-19",
+ "showThrough": "2027-01-16",
  "mode": "free",
  "sources": [
   {
@@ -34,7 +34,7 @@
    "notes": [
     "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 404"
    ],
-   "events": 7
+   "events": 6
   },
   {
    "name": "Eventbrite",
@@ -44,13 +44,13 @@
     "https://www.eventbrite.com/d/la--lafayette/food-and-drink--events/: HTTP 405",
     "https://www.eventbrite.com/d/la--lafayette/music--events/: HTTP 405"
    ],
-   "events": 13
+   "events": 12
   },
   {
    "name": "Cajun Road Runners",
    "ok": true,
    "notes": [],
-   "events": 24
+   "events": 25
   },
   {
    "name": "My Mind is Racing",
@@ -74,50 +74,6 @@
    "url": "https://www.lafayettetravel.com/event/old-time-winter-traditions/45999/",
    "allDay": true,
    "endDate": "2026-12-20"
-  },
-  {
-   "id": "f7be281db14",
-   "cats": [
-    "music"
-   ],
-   "title": "Marc Broussard",
-   "start": "2026-12-18",
-   "venue": "Grand Opera House of the South",
-   "map": "Grand Opera House of the South Crowley LA",
-   "desc": "Crowley, LA 8PM - Doors open at 7PM 337-785-0440",
-   "source": "Lafayette Travel",
-   "url": "https://www.lafayettetravel.com/event/marc-broussard/46290/",
-   "allDay": true
-  },
-  {
-   "id": "f0c7e19bb32",
-   "cats": [
-    "music"
-   ],
-   "title": "Weekly SINGO Music Bingo Nights at New Orleans Original Daiquiris Lafayette",
-   "start": "2026-12-18",
-   "venue": "New Orleans Original Daiquiris",
-   "map": "1812 West Pinhook Road Lafayette LA",
-   "desc": "Weekly SINGO Music Bingo Nights at New Orleans Original Daiquiris - Lafayette",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/weekly-singo-music-bingo-nights-at-new-orleans-original-daiquiris-lafayette-tickets-1977411716675",
-   "allDay": true,
-   "seen": "2026-12-13"
-  },
-  {
-   "id": "f410bafa1e1",
-   "cats": [
-    "music"
-   ],
-   "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-   "start": "2026-12-18T09:00",
-   "venue": "Lafayette",
-   "map": "Lafayette LA",
-   "desc": "Listed by Acadiana Center for the Arts.",
-   "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-18",
-   "endDate": "2026-12-23",
-   "free": true
   },
   {
    "id": "ff12997a876",
@@ -232,6 +188,21 @@
    "source": "Moncus Park",
    "url": "https://moncuspark.org/calendar-events/farmersmarket/",
    "end": "2026-12-19T12:00",
+   "free": true
+  },
+  {
+   "id": "f8ca4de9030",
+   "cats": [
+    "music"
+   ],
+   "title": "Sebastian Lodrige: Burden | Artificial & Natural",
+   "start": "2026-12-19T09:00",
+   "venue": "Lafayette",
+   "map": "Lafayette LA",
+   "desc": "Listed by Acadiana Center for the Arts.",
+   "source": "Acadiana Center for the Arts",
+   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-19",
+   "endDate": "2026-12-23",
    "free": true
   },
   {
@@ -863,6 +834,19 @@
    "url": "https://acadianacenterforthearts.org/events/artspark-info-session-lafayette/?occurrence=2027-01-15",
    "end": "2027-01-15T19:30",
    "free": true
+  },
+  {
+   "id": "f0d6368ca3a",
+   "cats": [
+    "health"
+   ],
+   "title": "Saturday Long Run",
+   "start": "2027-01-16T06:00",
+   "venue": "Red Lerille's back lot, by Moncus Park",
+   "map": "Red Lerille's Health and Racquet Club Lafayette LA",
+   "desc": "The Cajun Road Runners' weekly long run, starting at 6 AM sharp. Several distances, up to 10+ miles, with water stops along the way.",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/"
   },
   {
    "id": "mo1",

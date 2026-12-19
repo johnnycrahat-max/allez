@@ -119,7 +119,7 @@
     "end": "2026-12-13T13:00"
    }
   ],
-  "read_on": "2026-12-18"
+  "read_on": "2026-12-19"
  },
  "free:downtown": {
   "events": [
@@ -198,7 +198,7 @@
     "endDate": "2027-05-02"
    }
   ],
-  "read_on": "2026-12-18"
+  "read_on": "2026-12-19"
  },
  "free:aca": {
   "events": [
@@ -383,19 +383,34 @@
     "price": "$35"
    },
    {
-    "id": "f36e201fef7",
+    "id": "f8e2202e4be",
     "cats": [
      "music"
     ],
     "title": "Kate Gordon: Tender Terrain",
-    "start": "2026-12-18T09:00",
+    "start": "2026-12-19T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-18",
-    "end": "2026-12-18T17:00",
+    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-19",
+    "end": "2026-12-19T17:00",
     "free": true
+   },
+   {
+    "id": "f47622e65c8",
+    "cats": [
+     "music"
+    ],
+    "title": "Lisa LeBlanc",
+    "start": "2027-03-18T19:30",
+    "venue": "Acadiana Center for the Arts",
+    "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
+    "desc": "[et_pb_section fb_built=\"1\" admin_label=\"Description\" _builder_version=\"4.27.9\" global_colors_info=\"{}\"][et_pb_row _builder_version=\"4.27.9\" _module_preset=\"default\" global_colors_info=\"{}\"][et_pb_column type=\"4_4\" _builder_version=\"4.27.9\"…",
+    "source": "Acadiana Center for the Arts",
+    "url": "https://acadianacenterforthearts.org/events/lisa-leblanc/?occurrence=2027-03-18",
+    "end": "2027-03-18T21:30",
+    "price": "$45"
    },
    {
     "id": "f7e441a745e",
@@ -413,17 +428,17 @@
     "price": "$30"
    },
    {
-    "id": "f410bafa1e1",
+    "id": "f8ca4de9030",
     "cats": [
      "music"
     ],
     "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-    "start": "2026-12-18T09:00",
+    "start": "2026-12-19T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-18",
+    "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-19",
     "endDate": "2026-12-23",
     "free": true
    },
@@ -488,7 +503,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-18"
+  "read_on": "2026-12-19"
  },
  "free:hilliard": {
   "events": [
@@ -515,7 +530,7 @@
     "start": "2026-12-12T10:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
-    "desc": "A monthly hands-on creative activity for kids ages 4 and up! \\n",
+    "desc": "A monthly hands-on creative activity for kids ages 4 and up!",
     "source": "Hilliard Art Museum",
     "url": "https://hilliardartmuseum.org/event/create-play-cafe-2-7/2026-12-12/"
    },
@@ -547,6 +562,34 @@
     "allDay": true
    },
    {
+    "id": "fce89e9c4e7",
+    "cats": [
+     "music"
+    ],
+    "title": "Hilliard Society Holiday Party",
+    "start": "2026-12-10",
+    "venue": "Hilliard Art Museum",
+    "map": "710 E St Mary Blvd Lafayette LA",
+    "desc": "Once a year, the Hilliard invites members of the Hilliard Society and Director’s Circle, the museum’s leading circle of support, to a festive evening in the galleries.",
+    "source": "Hilliard Art Museum",
+    "url": "https://hilliardartmuseum.org/event/hilliard-society-holiday-party-2/",
+    "allDay": true
+   },
+   {
+    "id": "fcbf17158a5",
+    "cats": [
+     "music"
+    ],
+    "title": "Museum Makers: Exploring Cyanotype Through Nature",
+    "start": "2026-12-02T17:00",
+    "venue": "Hilliard Art Museum",
+    "map": "710 E St Mary Blvd Lafayette LA",
+    "desc": "Explore cyanotype, a historic photographic process distinguished by its rich blue tones, in a hands-on workshop with artist Jeni Battaglia Guidry.",
+    "source": "Hilliard Art Museum",
+    "url": "https://hilliardartmuseum.org/event/museum-makers-exploring-cyanotype-through-nature/",
+    "end": "2026-12-02T20:00"
+   },
+   {
     "id": "fcbf17158a5",
     "cats": [
      "music"
@@ -561,7 +604,7 @@
     "end": "2026-12-02T20:00"
    }
   ],
-  "read_on": "2026-12-18"
+  "read_on": "2026-12-19"
  },
  "free:lafayette_travel": {
   "events": [
@@ -683,20 +726,6 @@
     "featured": true
    },
    {
-    "id": "f7be281db14",
-    "cats": [
-     "music"
-    ],
-    "title": "Marc Broussard",
-    "start": "2026-12-18",
-    "venue": "Grand Opera House of the South",
-    "map": "Grand Opera House of the South Crowley LA",
-    "desc": "Crowley, LA 8PM - Doors open at 7PM 337-785-0440",
-    "source": "Lafayette Travel",
-    "url": "https://www.lafayettetravel.com/event/marc-broussard/46290/",
-    "allDay": true
-   },
-   {
     "id": "f4085105c8d",
     "cats": [
      "food"
@@ -784,7 +813,7 @@
     "allDay": true
    }
   ],
-  "read_on": "2026-12-18"
+  "read_on": "2026-12-19"
  },
  "free:eventbrite": {
   "events": [
@@ -1430,6 +1459,19 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    },
    {
+    "id": "f0d6368ca3a",
+    "cats": [
+     "health"
+    ],
+    "title": "Saturday Long Run",
+    "start": "2027-01-16T06:00",
+    "venue": "Red Lerille's back lot, by Moncus Park",
+    "map": "Red Lerille's Health and Racquet Club Lafayette LA",
+    "desc": "The Cajun Road Runners' weekly long run, starting at 6 AM sharp. Several distances, up to 10+ miles, with water stops along the way.",
+    "source": "Cajun Road Runners",
+    "url": "https://cajunroadrunners.com/group-runs/"
+   },
+   {
     "id": "f8e8bd8fdb9",
     "cats": [
      "health"
@@ -1482,7 +1524,7 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    }
   ],
-  "read_on": "2026-12-18"
+  "read_on": "2026-12-19"
  },
  "free:races": {
   "events": [
@@ -1755,6 +1797,6 @@
     "url": "https://runsignup.com/Race/LA/Lafayette/TheHubLafayetteRunwell5KWalkRun"
    }
   ],
-  "read_on": "2026-12-18"
+  "read_on": "2026-12-19"
  }
 }
