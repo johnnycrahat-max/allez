@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-19T09:40-06:00",
- "today": "2026-12-19",
- "showThrough": "2027-01-16",
+ "updated": "2026-12-20T09:56-06:00",
+ "today": "2026-12-20",
+ "showThrough": "2027-01-17",
  "mode": "free",
  "sources": [
   {
    "name": "Moncus Park",
    "ok": true,
    "notes": [],
-   "events": 3
+   "events": 2
   },
   {
    "name": "Downtown Lafayette",
@@ -20,7 +20,7 @@
    "name": "Acadiana Center for the Arts",
    "ok": true,
    "notes": [],
-   "events": 11
+   "events": 9
   },
   {
    "name": "Hilliard Art Museum",
@@ -34,7 +34,7 @@
    "notes": [
     "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 404"
    ],
-   "events": 6
+   "events": 3
   },
   {
    "name": "Eventbrite",
@@ -44,7 +44,7 @@
     "https://www.eventbrite.com/d/la--lafayette/food-and-drink--events/: HTTP 405",
     "https://www.eventbrite.com/d/la--lafayette/music--events/: HTTP 405"
    ],
-   "events": 12
+   "events": 10
   },
   {
    "name": "Cajun Road Runners",
@@ -56,7 +56,7 @@
    "name": "My Mind is Racing",
    "ok": true,
    "notes": [],
-   "events": 1
+   "events": 0
   }
  ],
  "events": [
@@ -74,151 +74,6 @@
    "url": "https://www.lafayettetravel.com/event/old-time-winter-traditions/45999/",
    "allDay": true,
    "endDate": "2026-12-20"
-  },
-  {
-   "id": "ff12997a876",
-   "cats": [
-    "music"
-   ],
-   "title": "Ballet de Noël Acadien",
-   "start": "2026-12-18T18:30",
-   "venue": "Acadiana Center for the Arts",
-   "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
-   "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
-   "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-18",
-   "endDate": "2026-12-19",
-   "free": true
-  },
-  {
-   "id": "f2560e0a3f6",
-   "cats": [
-    "music"
-   ],
-   "title": "Lafayette Comedy presents SEAN PATTON",
-   "start": "2026-12-19",
-   "venue": "DoubleTree by Hilton Lafayette",
-   "map": "DoubleTree by Hilton Lafayette Lafayette LA",
-   "desc": "Lafayette Comedy presents comedian SEAN PATTON (as seen on Peacock, FX's English Teacher, Late Night with Jimmy Fallon) at Club 337 on Saturday,...",
-   "source": "Lafayette Travel",
-   "url": "https://www.lafayettetravel.com/event/lafayette-comedy-presents-sean-patton/49720/",
-   "allDay": true
-  },
-  {
-   "id": "f53242d9349",
-   "cats": [
-    "music"
-   ],
-   "title": "The Creole Nutcracker",
-   "start": "2026-12-19",
-   "venue": "Heymann Center",
-   "map": "Heymann Center Lafayette LA",
-   "desc": "THE CREOLE NUTCRACKER DECEMBER 19, 2026 7:00 PM The Creole Nutcracker puts a Louisiana twist on the 19th Century fairytale and immerses the audience...",
-   "source": "Lafayette Travel",
-   "url": "https://www.lafayettetravel.com/event/the-creole-nutcracker/49095/",
-   "allDay": true
-  },
-  {
-   "id": "fe71f0621a5",
-   "cats": [
-    "music"
-   ],
-   "title": "Cooking Demonstration Featuring Jolie Meaux",
-   "start": "2026-12-19",
-   "venue": "Prairie Acadian Cultural Center",
-   "map": "250 Park Avenue Eunice LA",
-   "desc": "Head on over to the Prairie Acadian Cultural Center for a free cooking demonstration!",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/cooking-demonstration-featuring-jolie-meaux-tickets-2005650161624",
-   "allDay": true,
-   "seen": "2026-12-13"
-  },
-  {
-   "id": "fcb72fdd255",
-   "cats": [
-    "music"
-   ],
-   "title": "Ivy Dugas & the Cajun Cousins Live at American Legion Post 77",
-   "start": "2026-12-19",
-   "venue": "American Legion Post 77",
-   "map": "213 American Legion Drive Rayne LA",
-   "desc": "Dance to Ivy Dugas & the Cajun Cousins live at American Legion Post 77 in Rayne for an evening of authentic Cajun music and dancing!",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/ivy-dugas-the-cajun-cousins-live-at-american-legion-post-77-tickets-1999303020153",
-   "allDay": true,
-   "seen": "2026-12-11"
-  },
-  {
-   "id": "fd5dbc07300",
-   "cats": [
-    "health"
-   ],
-   "title": "Saturday Long Run",
-   "start": "2026-12-19T06:00",
-   "venue": "Red Lerille's back lot, by Moncus Park",
-   "map": "Red Lerille's Health and Racquet Club Lafayette LA",
-   "desc": "The Cajun Road Runners' weekly long run, starting at 6 AM sharp. Several distances, up to 10+ miles, with water stops along the way.",
-   "source": "Cajun Road Runners",
-   "url": "https://cajunroadrunners.com/group-runs/"
-  },
-  {
-   "id": "fdf46437b18",
-   "cats": [
-    "health"
-   ],
-   "title": "Cajun Country Run 2026 — Half Marathon, 10K, 5K & Fun Run",
-   "venue": "Acadiana Park",
-   "map": "Acadiana Park Lafayette LA",
-   "desc": "Acadiana's oldest half marathon. USATF-certified all-road half marathon (single loop), plus 10K and 5K on road or trail and a 1-mile fun run at...",
-   "source": "Lafayette Travel",
-   "url": "https://www.lafayettetravel.com/event/cajun-country-run-2026-%e2%80%94-half-marathon-10k-5k-%26-fun-run/49713/",
-   "featured": true,
-   "start": "2026-12-19T07:30"
-  },
-  {
-   "id": "f82d4e2b918",
-   "cats": [
-    "food"
-   ],
-   "title": "Lafayette Farmers & Artisans Market",
-   "start": "2026-12-19T08:00",
-   "venue": "Moncus Park",
-   "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-   "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
-   "source": "Moncus Park",
-   "url": "https://moncuspark.org/calendar-events/farmersmarket/",
-   "end": "2026-12-19T12:00",
-   "free": true
-  },
-  {
-   "id": "f8ca4de9030",
-   "cats": [
-    "music"
-   ],
-   "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-   "start": "2026-12-19T09:00",
-   "venue": "Lafayette",
-   "map": "Lafayette LA",
-   "desc": "Listed by Acadiana Center for the Arts.",
-   "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-19",
-   "endDate": "2026-12-23",
-   "free": true
-  },
-  {
-   "id": "f49817f62ff",
-   "cats": [
-    "music"
-   ],
-   "title": "Ballet de Noël Acadien",
-   "start": "2026-12-19T18:30",
-   "venue": "Acadiana Center for the Arts",
-   "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
-   "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
-   "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-19",
-   "end": "2026-12-19T20:30",
-   "free": true
   },
   {
    "id": "f4085105c8d",
@@ -248,6 +103,21 @@
    "url": "https://www.eventbrite.com/e/a-drag-brunch-christmas-special-tickets-2005426584900",
    "allDay": true,
    "seen": "2026-12-13"
+  },
+  {
+   "id": "feae5cec95e",
+   "cats": [
+    "music"
+   ],
+   "title": "Sebastian Lodrige: Burden | Artificial & Natural",
+   "start": "2026-12-20T09:00",
+   "venue": "Lafayette",
+   "map": "Lafayette LA",
+   "desc": "Listed by Acadiana Center for the Arts.",
+   "source": "Acadiana Center for the Arts",
+   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-20",
+   "endDate": "2026-12-23",
+   "free": true
   },
   {
    "id": "f8e8bd8fdb9",
@@ -845,6 +715,19 @@
    "venue": "Red Lerille's back lot, by Moncus Park",
    "map": "Red Lerille's Health and Racquet Club Lafayette LA",
    "desc": "The Cajun Road Runners' weekly long run, starting at 6 AM sharp. Several distances, up to 10+ miles, with water stops along the way.",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "fa2c9077e13",
+   "cats": [
+    "health"
+   ],
+   "title": "Sunday Run Day",
+   "start": "2027-01-17T17:00",
+   "venue": "Corner Bar, Johnston St",
+   "map": "Corner Bar Johnston Street Lafayette LA",
+   "desc": "A social 3.5-mile run, and your first beer is free. Every Sunday (6 PM in summer).",
    "source": "Cajun Road Runners",
    "url": "https://cajunroadrunners.com/group-runs/"
   },

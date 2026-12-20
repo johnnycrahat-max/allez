@@ -119,7 +119,7 @@
     "end": "2026-12-13T13:00"
    }
   ],
-  "read_on": "2026-12-19"
+  "read_on": "2026-12-20"
  },
  "free:downtown": {
   "events": [
@@ -198,7 +198,7 @@
     "endDate": "2027-05-02"
    }
   ],
-  "read_on": "2026-12-19"
+  "read_on": "2026-12-20"
  },
  "free:aca": {
   "events": [
@@ -383,34 +383,19 @@
     "price": "$35"
    },
    {
-    "id": "f8e2202e4be",
+    "id": "ff1fedea07d",
     "cats": [
      "music"
     ],
     "title": "Kate Gordon: Tender Terrain",
-    "start": "2026-12-19T09:00",
+    "start": "2026-12-20T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-19",
-    "end": "2026-12-19T17:00",
+    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-20",
+    "end": "2026-12-20T17:00",
     "free": true
-   },
-   {
-    "id": "f47622e65c8",
-    "cats": [
-     "music"
-    ],
-    "title": "Lisa LeBlanc",
-    "start": "2027-03-18T19:30",
-    "venue": "Acadiana Center for the Arts",
-    "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
-    "desc": "[et_pb_section fb_built=\"1\" admin_label=\"Description\" _builder_version=\"4.27.9\" global_colors_info=\"{}\"][et_pb_row _builder_version=\"4.27.9\" _module_preset=\"default\" global_colors_info=\"{}\"][et_pb_column type=\"4_4\" _builder_version=\"4.27.9\"…",
-    "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/events/lisa-leblanc/?occurrence=2027-03-18",
-    "end": "2027-03-18T21:30",
-    "price": "$45"
    },
    {
     "id": "f7e441a745e",
@@ -428,17 +413,17 @@
     "price": "$30"
    },
    {
-    "id": "f8ca4de9030",
+    "id": "feae5cec95e",
     "cats": [
      "music"
     ],
     "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-    "start": "2026-12-19T09:00",
+    "start": "2026-12-20T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-19",
+    "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-20",
     "endDate": "2026-12-23",
     "free": true
    },
@@ -503,7 +488,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-19"
+  "read_on": "2026-12-20"
  },
  "free:hilliard": {
   "events": [
@@ -530,7 +515,7 @@
     "start": "2026-12-12T10:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
-    "desc": "A monthly hands-on creative activity for kids ages 4 and up!",
+    "desc": "A monthly hands-on creative activity for kids ages 4 and up! \\n",
     "source": "Hilliard Art Museum",
     "url": "https://hilliardartmuseum.org/event/create-play-cafe-2-7/2026-12-12/"
    },
@@ -562,34 +547,6 @@
     "allDay": true
    },
    {
-    "id": "fce89e9c4e7",
-    "cats": [
-     "music"
-    ],
-    "title": "Hilliard Society Holiday Party",
-    "start": "2026-12-10",
-    "venue": "Hilliard Art Museum",
-    "map": "710 E St Mary Blvd Lafayette LA",
-    "desc": "Once a year, the Hilliard invites members of the Hilliard Society and Director’s Circle, the museum’s leading circle of support, to a festive evening in the galleries.",
-    "source": "Hilliard Art Museum",
-    "url": "https://hilliardartmuseum.org/event/hilliard-society-holiday-party-2/",
-    "allDay": true
-   },
-   {
-    "id": "fcbf17158a5",
-    "cats": [
-     "music"
-    ],
-    "title": "Museum Makers: Exploring Cyanotype Through Nature",
-    "start": "2026-12-02T17:00",
-    "venue": "Hilliard Art Museum",
-    "map": "710 E St Mary Blvd Lafayette LA",
-    "desc": "Explore cyanotype, a historic photographic process distinguished by its rich blue tones, in a hands-on workshop with artist Jeni Battaglia Guidry.",
-    "source": "Hilliard Art Museum",
-    "url": "https://hilliardartmuseum.org/event/museum-makers-exploring-cyanotype-through-nature/",
-    "end": "2026-12-02T20:00"
-   },
-   {
     "id": "fcbf17158a5",
     "cats": [
      "music"
@@ -604,23 +561,25 @@
     "end": "2026-12-02T20:00"
    }
   ],
-  "read_on": "2026-12-19"
+  "read_on": "2026-12-20"
  },
  "free:lafayette_travel": {
   "events": [
    {
-    "id": "fdf46437b18",
+    "id": "f4813bc1731",
     "cats": [
-     "health"
+     "music"
     ],
-    "title": "Cajun Country Run 2026 — Half Marathon, 10K, 5K & Fun Run",
-    "venue": "Acadiana Park",
-    "map": "Acadiana Park Lafayette LA",
-    "desc": "Acadiana's oldest half marathon. USATF-certified all-road half marathon (single loop), plus 10K and 5K on road or trail and a 1-mile fun run at...",
+    "title": "Celtic Bayou Festival",
+    "start": "2027-03-12",
+    "venue": "Chez La Fete and Parc Putnam",
+    "map": "Chez La Fete and Parc Putnam Lafayette LA",
+    "desc": "Celtic Bayou Festival is the BEST Celtic music festival in the South! Join us March 13-14, 2026, at Chez La Fête & Parc Putnam as we celebrate St....",
     "source": "Lafayette Travel",
-    "url": "https://www.lafayettetravel.com/event/cajun-country-run-2026-%e2%80%94-half-marathon-10k-5k-%26-fun-run/49713/",
-    "featured": true,
-    "start": "2026-12-19T07:30"
+    "url": "https://www.lafayettetravel.com/event/celtic-bayou-festival/46983/",
+    "allDay": true,
+    "verify": "The start time wasn't listed. Check the event page.",
+    "featured": true
    },
    {
     "id": "f0fd41279c3",
@@ -694,20 +653,6 @@
     "url": "https://www.lafayettetravel.com/event/la-tab-kreyol-zoom-meeting/40570/",
     "allDay": true,
     "verify": "The start time wasn't listed. Check the event page."
-   },
-   {
-    "id": "f2560e0a3f6",
-    "cats": [
-     "music"
-    ],
-    "title": "Lafayette Comedy presents SEAN PATTON",
-    "start": "2026-12-19",
-    "venue": "DoubleTree by Hilton Lafayette",
-    "map": "DoubleTree by Hilton Lafayette Lafayette LA",
-    "desc": "Lafayette Comedy presents comedian SEAN PATTON (as seen on Peacock, FX's English Teacher, Late Night with Jimmy Fallon) at Club 337 on Saturday,...",
-    "source": "Lafayette Travel",
-    "url": "https://www.lafayettetravel.com/event/lafayette-comedy-presents-sean-patton/49720/",
-    "allDay": true
    },
    {
     "id": "ffbe4b63f44",
@@ -797,23 +742,9 @@
     "url": "https://www.lafayettetravel.com/event/second-saturday-artwalk/29297/",
     "allDay": true,
     "verify": "The start time wasn't listed. Check the event page."
-   },
-   {
-    "id": "f53242d9349",
-    "cats": [
-     "music"
-    ],
-    "title": "The Creole Nutcracker",
-    "start": "2026-12-19",
-    "venue": "Heymann Center",
-    "map": "Heymann Center Lafayette LA",
-    "desc": "THE CREOLE NUTCRACKER DECEMBER 19, 2026 7:00 PM The Creole Nutcracker puts a Louisiana twist on the 19th Century fairytale and immerses the audience...",
-    "source": "Lafayette Travel",
-    "url": "https://www.lafayettetravel.com/event/the-creole-nutcracker/49095/",
-    "allDay": true
    }
   ],
-  "read_on": "2026-12-19"
+  "read_on": "2026-12-20"
  },
  "free:eventbrite": {
   "events": [
@@ -1407,19 +1338,6 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    },
    {
-    "id": "fd5dbc07300",
-    "cats": [
-     "health"
-    ],
-    "title": "Saturday Long Run",
-    "start": "2026-12-19T06:00",
-    "venue": "Red Lerille's back lot, by Moncus Park",
-    "map": "Red Lerille's Health and Racquet Club Lafayette LA",
-    "desc": "The Cajun Road Runners' weekly long run, starting at 6 AM sharp. Several distances, up to 10+ miles, with water stops along the way.",
-    "source": "Cajun Road Runners",
-    "url": "https://cajunroadrunners.com/group-runs/"
-   },
-   {
     "id": "fab1c0ae0bd",
     "cats": [
      "health"
@@ -1522,9 +1440,22 @@
     "desc": "A social 3.5-mile run, and your first beer is free. Every Sunday (6 PM in summer).",
     "source": "Cajun Road Runners",
     "url": "https://cajunroadrunners.com/group-runs/"
+   },
+   {
+    "id": "fa2c9077e13",
+    "cats": [
+     "health"
+    ],
+    "title": "Sunday Run Day",
+    "start": "2027-01-17T17:00",
+    "venue": "Corner Bar, Johnston St",
+    "map": "Corner Bar Johnston Street Lafayette LA",
+    "desc": "A social 3.5-mile run, and your first beer is free. Every Sunday (6 PM in summer).",
+    "source": "Cajun Road Runners",
+    "url": "https://cajunroadrunners.com/group-runs/"
    }
   ],
-  "read_on": "2026-12-19"
+  "read_on": "2026-12-20"
  },
  "free:races": {
   "events": [
@@ -1797,6 +1728,6 @@
     "url": "https://runsignup.com/Race/LA/Lafayette/TheHubLafayetteRunwell5KWalkRun"
    }
   ],
-  "read_on": "2026-12-19"
+  "read_on": "2026-12-20"
  }
 }
