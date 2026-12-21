@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T09:56-06:00",
- "today": "2026-12-20",
- "showThrough": "2027-01-17",
+ "updated": "2026-12-21T14:03-06:00",
+ "today": "2026-12-21",
+ "showThrough": "2027-01-18",
  "mode": "free",
  "sources": [
   {
@@ -34,17 +34,13 @@
    "notes": [
     "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 404"
    ],
-   "events": 3
+   "events": 1
   },
   {
    "name": "Eventbrite",
-   "ok": false,
-   "notes": [
-    "https://www.eventbrite.com/d/la--lafayette/all-events/: HTTP 405",
-    "https://www.eventbrite.com/d/la--lafayette/food-and-drink--events/: HTTP 405",
-    "https://www.eventbrite.com/d/la--lafayette/music--events/: HTTP 405"
-   ],
-   "events": 10
+   "ok": true,
+   "notes": [],
+   "events": 17
   },
   {
    "name": "Cajun Road Runners",
@@ -61,78 +57,6 @@
  ],
  "events": [
   {
-   "id": "f788664834c",
-   "cats": [
-    "music"
-   ],
-   "title": "Old Time Winter Traditions",
-   "start": "2026-12-08",
-   "venue": "Vermilionville Living History Museum & Folklife Park",
-   "map": "Vermilionville Living History Museum & Folklife Park Lafayette LA",
-   "desc": "Vermilionville will be dressed up in Old-Time Holiday Style! Come and witness the arts and crafts of life back in the day in Acadiana—from candle...",
-   "source": "Lafayette Travel",
-   "url": "https://www.lafayettetravel.com/event/old-time-winter-traditions/45999/",
-   "allDay": true,
-   "endDate": "2026-12-20"
-  },
-  {
-   "id": "f4085105c8d",
-   "cats": [
-    "food"
-   ],
-   "title": "Mercy Kitchen's Christmas with Kris Jenner Brunch",
-   "start": "2026-12-20",
-   "venue": "Mercy Kitchen",
-   "map": "Mercy Kitchen Lafayette LA",
-   "desc": "Join us on December 20th for our Christmas with Kris themed Brunch! We will have DJ RV playing holiday tunes along with our Christmas cocktails and...",
-   "source": "Lafayette Travel",
-   "url": "https://www.lafayettetravel.com/event/mercy-kitchens-christmas-with-kris-jenner-brunch/49667/",
-   "allDay": true
-  },
-  {
-   "id": "f97fbdc528f",
-   "cats": [
-    "food"
-   ],
-   "title": "A Drag Brunch Christmas Special",
-   "start": "2026-12-20",
-   "venue": "Artmosphere",
-   "map": "902 Johnston Street Lafayette LA",
-   "desc": "Step into the Xmas Spirit with “Happy Fucking Holidays” A Drag Brunch Special!",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/a-drag-brunch-christmas-special-tickets-2005426584900",
-   "allDay": true,
-   "seen": "2026-12-13"
-  },
-  {
-   "id": "feae5cec95e",
-   "cats": [
-    "music"
-   ],
-   "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-   "start": "2026-12-20T09:00",
-   "venue": "Lafayette",
-   "map": "Lafayette LA",
-   "desc": "Listed by Acadiana Center for the Arts.",
-   "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-20",
-   "endDate": "2026-12-23",
-   "free": true
-  },
-  {
-   "id": "f8e8bd8fdb9",
-   "cats": [
-    "health"
-   ],
-   "title": "Sunday Run Day",
-   "start": "2026-12-20T17:00",
-   "venue": "Corner Bar, Johnston St",
-   "map": "Corner Bar Johnston Street Lafayette LA",
-   "desc": "A social 3.5-mile run, and your first beer is free. Every Sunday (6 PM in summer).",
-   "source": "Cajun Road Runners",
-   "url": "https://cajunroadrunners.com/group-runs/"
-  },
-  {
    "id": "fd786861ebd",
    "cats": [
     "music"
@@ -145,6 +69,52 @@
    "source": "Acadiana Center for the Arts",
    "url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-20",
    "endDate": "2026-12-21",
+   "free": true
+  },
+  {
+   "id": "f70c57a6290",
+   "cats": [
+    "food"
+   ],
+   "title": "Lafayette Locomotion Scavenger Hunt",
+   "start": "2026-12-21",
+   "venue": "Carpe Diem Cafe & Wine Bar",
+   "map": "812 Jefferson Street Lafayette LA",
+   "desc": "Lafayette Locomotion Scavenger Hunt",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/lafayette-locomotion-scavenger-hunt-tickets-1994048376372",
+   "allDay": true,
+   "seen": "2026-12-21"
+  },
+  {
+   "id": "f47c626546b",
+   "cats": [
+    "food",
+    "volunteer"
+   ],
+   "title": "Random Acts of Kindness Spree in Lafayette",
+   "start": "2026-12-21",
+   "venue": "Carpe Diem Cafe & Wine Bar",
+   "map": "812 Jefferson Street Lafayette LA",
+   "desc": "Give back, spread kindness, and discover hidden gems of Lafayette with a remote interactive host.",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/random-acts-of-kindness-spree-in-lafayette-tickets-1997015836124",
+   "allDay": true,
+   "seen": "2026-12-21"
+  },
+  {
+   "id": "f48e6b83373",
+   "cats": [
+    "music"
+   ],
+   "title": "Sebastian Lodrige: Burden | Artificial & Natural",
+   "start": "2026-12-21T09:00",
+   "venue": "Lafayette",
+   "map": "Lafayette LA",
+   "desc": "Listed by Acadiana Center for the Arts.",
+   "source": "Acadiana Center for the Arts",
+   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-21",
+   "endDate": "2026-12-23",
    "free": true
   },
   {
@@ -203,7 +173,7 @@
    "source": "Eventbrite",
    "url": "https://www.eventbrite.com/e/foodies-new-friends-lafayette-dinner-meet-giving-back-edition-tickets-1989270633013",
    "allDay": true,
-   "seen": "2026-12-13"
+   "seen": "2026-12-21"
   },
   {
    "id": "f30dbb600d0",
@@ -232,7 +202,7 @@
    "url": "https://www.eventbrite.com/e/nigeria-stole-christmas-w-lil-nate-dj-pugg-dj-vos-tickets-2005665010036",
    "allDay": true,
    "verify": "The start time wasn't listed. Check the event page.",
-   "seen": "2026-12-13"
+   "seen": "2026-12-21"
   },
   {
    "id": "f5a9a93b861",
@@ -248,6 +218,21 @@
    "url": "https://cajunroadrunners.com/group-runs/"
   },
   {
+   "id": "fb183a9fd61",
+   "cats": [
+    "music"
+   ],
+   "title": "Weekly SINGO Music Bingo Nights at New Orleans Original Daiquiris Lafayette",
+   "start": "2026-12-25",
+   "venue": "New Orleans Original Daiquiris",
+   "map": "1812 West Pinhook Road Lafayette LA",
+   "desc": "Weekly SINGO Music Bingo Nights at New Orleans Original Daiquiris - Lafayette",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/weekly-singo-music-bingo-nights-at-new-orleans-original-daiquiris-lafayette-tickets-1977411717678",
+   "allDay": true,
+   "seen": "2026-12-21"
+  },
+  {
    "id": "f2b9185346f",
    "cats": [
     "music"
@@ -261,7 +246,7 @@
    "url": "https://www.eventbrite.com/e/z-ro-live-in-concert-christmas-night-at-grant-street-tickets-2002982078315",
    "allDay": true,
    "verify": "The start time wasn't listed. Check the event page.",
-   "seen": "2026-12-13"
+   "seen": "2026-12-21"
   },
   {
    "id": "fab1c0ae0bd",
@@ -374,19 +359,21 @@
    "allDay": true
   },
   {
-   "id": "fbb77b6cf8c",
+   "id": "f9571c86f60",
    "cats": [
-    "music"
+    "music",
+    "food"
    ],
-   "title": "Seth Spell & Cajun Strong at American Legion Post 77",
+   "title": "Topgolf Lafayette - New Year’s Eve 2027",
    "start": "2026-12-31",
-   "venue": "American Legion Post 77",
-   "map": "213 American Legion Drive Rayne LA",
-   "desc": "Ring in the New Year with Seth Spell & Cajun Strong at American Legion Post 77 in Rayne with live Cajun music and dancing!",
+   "venue": "Topgolf Lafayette",
+   "map": "301 Meadow Farm Drive Lafayette LA",
+   "desc": "New year. Same crew. Better plans. Swing into 2027 with 4 hours of Topgolf game play, a chef-curated buffet, a live DJ & more!",
    "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/seth-spell-cajun-strong-at-american-legion-post-77-tickets-1999303231786",
+   "url": "https://www.eventbrite.com/e/topgolf-lafayette-new-years-eve-2027-tickets-2005423361258",
    "allDay": true,
-   "seen": "2026-12-11"
+   "verify": "The start time wasn't listed. Check the event page.",
+   "seen": "2026-12-21"
   },
   {
    "id": "fab6f5c5c84",
@@ -526,6 +513,37 @@
    "price": "$45"
   },
   {
+   "id": "f0ad05ab86a",
+   "cats": [
+    "music",
+    "volunteer"
+   ],
+   "title": "Cypress Street Studios featuring Belle Grove",
+   "start": "2027-01-08",
+   "venue": "AOC Community Media",
+   "map": "101 Jefferson Street Lafayette LA",
+   "desc": "CSS is an immersive training event where volunteers learn the art of live show production, focusing on camera operation and directing.",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/cypress-street-studios-featuring-belle-grove-tickets-2006587898420",
+   "allDay": true,
+   "seen": "2026-12-21"
+  },
+  {
+   "id": "ff6a9962a20",
+   "cats": [
+    "music"
+   ],
+   "title": "Dj Rhett & The Couyons of Comedy",
+   "start": "2027-01-08",
+   "venue": "808 S St Blaise Ln",
+   "map": "808 South Saint Blaise Lane Youngsville LA",
+   "desc": "Get ready for a hilarious night of Cajun comedy with DJ Rhett & The Couyons of Comedy, LIVE at Black Bull Youngsville! Jan. 8 | $20 | 21+",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/dj-rhett-the-couyons-of-comedy-tickets-2006473635657",
+   "allDay": true,
+   "seen": "2026-12-21"
+  },
+  {
    "id": "f62d7818012",
    "cats": [
     "music"
@@ -538,7 +556,7 @@
    "source": "Eventbrite",
    "url": "https://www.eventbrite.com/e/scott-sean-white-live-at-parish-church-tickets-2006407689410",
    "allDay": true,
-   "seen": "2026-12-13"
+   "seen": "2026-12-21"
   },
   {
    "id": "fad5a8356b8",
@@ -553,7 +571,7 @@
    "source": "Eventbrite",
    "url": "https://www.eventbrite.com/e/woman-to-womanheal-presents-the-art-of-loving-me-the-bloom-continues-tickets-2004320529659",
    "allDay": true,
-   "seen": "2026-12-13"
+   "seen": "2026-12-21"
   },
   {
    "id": "f1b54a5a629",
@@ -594,6 +612,21 @@
    "source": "Downtown Lafayette",
    "url": "https://www.downtownlafayette.org/events",
    "end": "2027-01-09T21:00"
+  },
+  {
+   "id": "fd49a45c6f8",
+   "cats": [
+    "food"
+   ],
+   "title": "Dream Castle's Meet and Greet Mixer Dinner & Open House",
+   "start": "2027-01-10",
+   "venue": "Dream Castle Event Venue",
+   "map": "1036 Bakers Hughes Drive Broussard LA",
+   "desc": "Planning an event? Dream Castle presents our Dream Team for your All-inclusive Wedding Event",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/dream-castles-meet-and-greet-mixer-dinner-open-house-tickets-2007319070375",
+   "allDay": true,
+   "seen": "2026-12-21"
   },
   {
    "id": "f7949616af2",
@@ -728,6 +761,19 @@
    "venue": "Corner Bar, Johnston St",
    "map": "Corner Bar Johnston Street Lafayette LA",
    "desc": "A social 3.5-mile run, and your first beer is free. Every Sunday (6 PM in summer).",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "fc80c59b111",
+   "cats": [
+    "health"
+   ],
+   "title": "Smoothie Monday Run",
+   "start": "2027-01-18T18:30",
+   "venue": "Smoothie King, 3012 E Milton Ave",
+   "map": "Smoothie King 3012 E Milton Ave Youngsville LA",
+   "desc": "A 3.1-mile group run from Smoothie King in Youngsville. Every Monday.",
    "source": "Cajun Road Runners",
    "url": "https://cajunroadrunners.com/group-runs/"
   },
