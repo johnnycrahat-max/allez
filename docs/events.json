@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T14:03-06:00",
- "today": "2026-12-21",
- "showThrough": "2027-01-18",
+ "updated": "2026-12-22T11:50-06:00",
+ "today": "2026-12-22",
+ "showThrough": "2027-01-19",
  "mode": "free",
  "sources": [
   {
@@ -20,7 +20,7 @@
    "name": "Acadiana Center for the Arts",
    "ok": true,
    "notes": [],
-   "events": 9
+   "events": 7
   },
   {
    "name": "Hilliard Art Museum",
@@ -38,9 +38,13 @@
   },
   {
    "name": "Eventbrite",
-   "ok": true,
-   "notes": [],
-   "events": 17
+   "ok": false,
+   "notes": [
+    "https://www.eventbrite.com/d/la--lafayette/all-events/: HTTP 405",
+    "https://www.eventbrite.com/d/la--lafayette/food-and-drink--events/: HTTP 405",
+    "https://www.eventbrite.com/d/la--lafayette/music--events/: HTTP 405"
+   ],
+   "events": 15
   },
   {
    "name": "Cajun Road Runners",
@@ -57,93 +61,19 @@
  ],
  "events": [
   {
-   "id": "fd786861ebd",
-   "cats": [
-    "music"
-   ],
-   "title": "Ballet de Noël Acadien",
-   "start": "2026-12-20T18:30",
-   "venue": "Acadiana Center for the Arts",
-   "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
-   "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
-   "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-20",
-   "endDate": "2026-12-21",
-   "free": true
-  },
-  {
-   "id": "f70c57a6290",
-   "cats": [
-    "food"
-   ],
-   "title": "Lafayette Locomotion Scavenger Hunt",
-   "start": "2026-12-21",
-   "venue": "Carpe Diem Cafe & Wine Bar",
-   "map": "812 Jefferson Street Lafayette LA",
-   "desc": "Lafayette Locomotion Scavenger Hunt",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/lafayette-locomotion-scavenger-hunt-tickets-1994048376372",
-   "allDay": true,
-   "seen": "2026-12-21"
-  },
-  {
-   "id": "f47c626546b",
-   "cats": [
-    "food",
-    "volunteer"
-   ],
-   "title": "Random Acts of Kindness Spree in Lafayette",
-   "start": "2026-12-21",
-   "venue": "Carpe Diem Cafe & Wine Bar",
-   "map": "812 Jefferson Street Lafayette LA",
-   "desc": "Give back, spread kindness, and discover hidden gems of Lafayette with a remote interactive host.",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/random-acts-of-kindness-spree-in-lafayette-tickets-1997015836124",
-   "allDay": true,
-   "seen": "2026-12-21"
-  },
-  {
-   "id": "f48e6b83373",
+   "id": "f173e75a7c6",
    "cats": [
     "music"
    ],
    "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-   "start": "2026-12-21T09:00",
+   "start": "2026-12-22T09:00",
    "venue": "Lafayette",
    "map": "Lafayette LA",
    "desc": "Listed by Acadiana Center for the Arts.",
    "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-21",
+   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-22",
    "endDate": "2026-12-23",
    "free": true
-  },
-  {
-   "id": "f17720663d5",
-   "cats": [
-    "music"
-   ],
-   "title": "Ballet de Noël Acadien",
-   "start": "2026-12-21T18:30",
-   "venue": "Acadiana Center for the Arts",
-   "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
-   "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
-   "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-21",
-   "end": "2026-12-21T20:30",
-   "free": true
-  },
-  {
-   "id": "f60d537a075",
-   "cats": [
-    "health"
-   ],
-   "title": "Smoothie Monday Run",
-   "start": "2026-12-21T18:30",
-   "venue": "Smoothie King, 3012 E Milton Ave",
-   "map": "Smoothie King 3012 E Milton Ave Youngsville LA",
-   "desc": "A 3.1-mile group run from Smoothie King in Youngsville. Every Monday.",
-   "source": "Cajun Road Runners",
-   "url": "https://cajunroadrunners.com/group-runs/"
   },
   {
    "id": "f72d8311a19",
@@ -776,6 +706,20 @@
    "desc": "A 3.1-mile group run from Smoothie King in Youngsville. Every Monday.",
    "source": "Cajun Road Runners",
    "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "fadd0bd5c8c",
+   "cats": [
+    "health"
+   ],
+   "title": "Speedwork at the Track",
+   "start": "2027-01-19T17:00",
+   "venue": "UL Lafayette Track",
+   "map": "University of Louisiana at Lafayette track",
+   "desc": "The Cajun Road Runners Club's weekly track workout. Run any distance. Join the club through its RunSignup page.",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/",
+   "price": "Members only"
   },
   {
    "id": "mo1",

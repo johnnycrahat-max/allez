@@ -119,7 +119,7 @@
     "end": "2026-12-13T13:00"
    }
   ],
-  "read_on": "2026-12-21"
+  "read_on": "2026-12-22"
  },
  "free:downtown": {
   "events": [
@@ -198,7 +198,7 @@
     "endDate": "2027-05-02"
    }
   ],
-  "read_on": "2026-12-21"
+  "read_on": "2026-12-22"
  },
  "free:aca": {
   "events": [
@@ -383,18 +383,18 @@
     "price": "$35"
    },
    {
-    "id": "fb6f5a9d1b2",
+    "id": "fbfab628cec",
     "cats": [
      "music"
     ],
     "title": "Kate Gordon: Tender Terrain",
-    "start": "2026-12-21T09:00",
+    "start": "2026-12-22T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-21",
-    "end": "2026-12-21T17:00",
+    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-22",
+    "end": "2026-12-22T17:00",
     "free": true
    },
    {
@@ -428,17 +428,17 @@
     "price": "$30"
    },
    {
-    "id": "f48e6b83373",
+    "id": "f173e75a7c6",
     "cats": [
      "music"
     ],
     "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-    "start": "2026-12-21T09:00",
+    "start": "2026-12-22T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-21",
+    "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-22",
     "endDate": "2026-12-23",
     "free": true
    },
@@ -503,7 +503,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-21"
+  "read_on": "2026-12-22"
  },
  "free:hilliard": {
   "events": [
@@ -576,7 +576,7 @@
     "end": "2026-12-02T20:00"
    }
   ],
-  "read_on": "2026-12-21"
+  "read_on": "2026-12-22"
  },
  "free:lafayette_travel": {
   "events": [
@@ -760,7 +760,7 @@
     "verify": "The start time wasn't listed. Check the event page."
    }
   ],
-  "read_on": "2026-12-21"
+  "read_on": "2026-12-22"
  },
  "free:eventbrite": {
   "events": [
@@ -1128,19 +1128,6 @@
  "free:crrc": {
   "events": [
    {
-    "id": "f60d537a075",
-    "cats": [
-     "health"
-    ],
-    "title": "Smoothie Monday Run",
-    "start": "2026-12-21T18:30",
-    "venue": "Smoothie King, 3012 E Milton Ave",
-    "map": "Smoothie King 3012 E Milton Ave Youngsville LA",
-    "desc": "A 3.1-mile group run from Smoothie King in Youngsville. Every Monday.",
-    "source": "Cajun Road Runners",
-    "url": "https://cajunroadrunners.com/group-runs/"
-   },
-   {
     "id": "f8a0bde5387",
     "cats": [
      "health"
@@ -1241,6 +1228,20 @@
     ],
     "title": "Speedwork at the Track",
     "start": "2027-01-12T17:00",
+    "venue": "UL Lafayette Track",
+    "map": "University of Louisiana at Lafayette track",
+    "desc": "The Cajun Road Runners Club's weekly track workout. Run any distance. Join the club through its RunSignup page.",
+    "source": "Cajun Road Runners",
+    "url": "https://cajunroadrunners.com/group-runs/",
+    "price": "Members only"
+   },
+   {
+    "id": "fadd0bd5c8c",
+    "cats": [
+     "health"
+    ],
+    "title": "Speedwork at the Track",
+    "start": "2027-01-19T17:00",
     "venue": "UL Lafayette Track",
     "map": "University of Louisiana at Lafayette track",
     "desc": "The Cajun Road Runners Club's weekly track workout. Run any distance. Join the club through its RunSignup page.",
@@ -1457,7 +1458,7 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    }
   ],
-  "read_on": "2026-12-21"
+  "read_on": "2026-12-22"
  },
  "free:races": {
   "events": [
@@ -1547,17 +1548,31 @@
     "url": "https://www.finishers.com/en/course/cajun-country-run"
    },
    {
-    "id": "fc388ea69c5",
+    "id": "f01874ca616",
     "cats": [
      "health"
     ],
     "title": "Cajun Country Run (1/2 Marathon, 10k, 5k & Fun Run)",
-    "start": "2026-12-19T07:30",
+    "start": "2027-12-18T07:30",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "**PLEASE REGISTER ON OUR WEBSITE @ www.CajunCountry.RUN ** with fees!! Don't worry we will transfer your information to RunSignUP after.",
     "source": "My Mind is Racing",
     "url": "http://www.cajuncountry.run",
+    "featured": true
+   },
+   {
+    "id": "f18ad8381fe",
+    "cats": [
+     "health"
+    ],
+    "title": "Cajun Country Run 2026 — Half Marathon, 10K, 5K & Fun Run",
+    "start": "2026-12-18T18:00",
+    "venue": "Lafayette",
+    "map": "1205 E. Alexander St. Lafayette LA",
+    "desc": "Cajun Country Run 2026 — Half Marathon, 10K, 5K & Fun Run. Saturday, December 19, 2026 at Acadiana Park, 1205 E. Alexander St, Lafayette, LA 70501. This event benefits T.R.A.I.L. (Transportation Recreation Alternatives in Louisiana).",
+    "source": "My Mind is Racing",
+    "url": "http://latrail.org/ccr",
     "featured": true
    },
    {
@@ -1652,19 +1667,6 @@
     "url": "https://www.healthykidsrunningseries.org/race-locations/lafayette/"
    },
    {
-    "id": "f21568a24c8",
-    "cats": [
-     "health"
-    ],
-    "title": "Hit the Road with Hospice of Acadiana 5K Memorial Run & 1 Mile Walk",
-    "start": "2026-03-28T08:00",
-    "venue": "Lafayette",
-    "map": "2600 Johnston Street Lafayette LA",
-    "desc": "Hit The Road With Hospice Of Acadiana Saturday, March 29, 2025 Race starts at 8:00 AM 2600 Johnston Street Lafayette, LA 70503 Join Hospice of Acadiana for the 7th Annual “Hit the Road with Hospice of Acadiana 5K Memorial Run/1 Mile Walk” on March 29, 2025 at…",
-    "source": "My Mind is Racing",
-    "url": "https://runsignup.com/Race/LA/Lafayette/HittheRoadwithHospiceofAcadiana5KMemorialRun1MileWalk"
-   },
-   {
     "id": "f90f8f0b22e",
     "cats": [
      "health"
@@ -1730,6 +1732,6 @@
     "url": "https://runsignup.com/Race/LA/Lafayette/TheHubLafayetteRunwell5KWalkRun"
    }
   ],
-  "read_on": "2026-12-21"
+  "read_on": "2026-12-22"
  }
 }
