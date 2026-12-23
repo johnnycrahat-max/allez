@@ -119,7 +119,7 @@
     "end": "2026-12-13T13:00"
    }
   ],
-  "read_on": "2026-12-22"
+  "read_on": "2026-12-23"
  },
  "free:downtown": {
   "events": [
@@ -198,7 +198,7 @@
     "endDate": "2027-05-02"
    }
   ],
-  "read_on": "2026-12-22"
+  "read_on": "2026-12-23"
  },
  "free:aca": {
   "events": [
@@ -383,18 +383,18 @@
     "price": "$35"
    },
    {
-    "id": "fbfab628cec",
+    "id": "ff126d5d8c1",
     "cats": [
      "music"
     ],
     "title": "Kate Gordon: Tender Terrain",
-    "start": "2026-12-22T09:00",
+    "start": "2026-12-23T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-22",
-    "end": "2026-12-22T17:00",
+    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-23",
+    "end": "2026-12-23T17:00",
     "free": true
    },
    {
@@ -428,18 +428,18 @@
     "price": "$30"
    },
    {
-    "id": "f173e75a7c6",
+    "id": "f9a0337b5b1",
     "cats": [
      "music"
     ],
     "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-    "start": "2026-12-22T09:00",
+    "start": "2026-12-23T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-22",
-    "endDate": "2026-12-23",
+    "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-23",
+    "end": "2026-12-23T17:00",
     "free": true
    },
    {
@@ -503,7 +503,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-22"
+  "read_on": "2026-12-23"
  },
  "free:hilliard": {
   "events": [
@@ -576,7 +576,7 @@
     "end": "2026-12-02T20:00"
    }
   ],
-  "read_on": "2026-12-22"
+  "read_on": "2026-12-23"
  },
  "free:lafayette_travel": {
   "events": [
@@ -760,7 +760,7 @@
     "verify": "The start time wasn't listed. Check the event page."
    }
   ],
-  "read_on": "2026-12-22"
+  "read_on": "2026-12-23"
  },
  "free:eventbrite": {
   "events": [
@@ -1180,20 +1180,6 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    },
    {
-    "id": "f72d8311a19",
-    "cats": [
-     "health"
-    ],
-    "title": "Speedwork at the Track",
-    "start": "2026-12-22T17:00",
-    "venue": "UL Lafayette Track",
-    "map": "University of Louisiana at Lafayette track",
-    "desc": "The Cajun Road Runners Club's weekly track workout. Run any distance. Join the club through its RunSignup page.",
-    "source": "Cajun Road Runners",
-    "url": "https://cajunroadrunners.com/group-runs/",
-    "price": "Members only"
-   },
-   {
     "id": "f55ec54324b",
     "cats": [
      "health"
@@ -1295,6 +1281,19 @@
     ],
     "title": "Tap Room Wednesday Run",
     "start": "2027-01-13T18:00",
+    "venue": "The Tap Room, River Ranch",
+    "map": "The Tap Room River Ranch Lafayette LA",
+    "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
+    "source": "Cajun Road Runners",
+    "url": "https://cajunroadrunners.com/group-runs/"
+   },
+   {
+    "id": "f6e67414208",
+    "cats": [
+     "health"
+    ],
+    "title": "Tap Room Wednesday Run",
+    "start": "2027-01-20T18:00",
     "venue": "The Tap Room, River Ranch",
     "map": "The Tap Room River Ranch Lafayette LA",
     "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
@@ -1458,7 +1457,7 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    }
   ],
-  "read_on": "2026-12-22"
+  "read_on": "2026-12-23"
  },
  "free:races": {
   "events": [
@@ -1732,6 +1731,6 @@
     "url": "https://runsignup.com/Race/LA/Lafayette/TheHubLafayetteRunwell5KWalkRun"
    }
   ],
-  "read_on": "2026-12-22"
+  "read_on": "2026-12-23"
  }
 }
