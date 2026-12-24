@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "sources": [
   {
    "name": "Moncus Park",
@@ -29,18 +29,14 @@
    "name": "Lafayette Travel",
    "ok": true,
    "notes": [
-    "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 403"
+    "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 404"
    ],
    "events": 1
   },
   {
    "name": "Eventbrite",
-   "ok": false,
-   "notes": [
-    "https://www.eventbrite.com/d/la--lafayette/all-events/: HTTP 405",
-    "https://www.eventbrite.com/d/la--lafayette/food-and-drink--events/: HTTP 405",
-    "https://www.eventbrite.com/d/la--lafayette/music--events/: HTTP 405"
-   ],
+   "ok": true,
+   "notes": [],
    "events": 15
   },
   {
@@ -57,33 +53,56 @@
   }
  ],
  "dropped": {
-  "no matching category": 24,
+  "no matching category": 33,
   "cancelled or postponed": 1,
   "long-running exhibition": 10,
-  "outside the Lafayette area": 3
+  "outside the Lafayette area": 5
  },
  "added": [
   {
-   "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-   "start": "2026-12-23T09:00",
-   "venue": "Lafayette",
+   "title": "Lafayette Locomotion Scavenger Hunt",
+   "start": "2026-12-24",
+   "venue": "Carpe Diem Cafe & Wine Bar",
    "cats": [
-    "music"
+    "food"
    ],
-   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-23",
+   "url": "https://www.eventbrite.com/e/lafayette-locomotion-scavenger-hunt-tickets-1994048381387",
    "verify": null,
-   "source": "Acadiana Center for the Arts"
+   "source": "Eventbrite"
   },
   {
-   "title": "Tap Room Wednesday Run",
-   "start": "2027-01-20T18:00",
-   "venue": "The Tap Room, River Ranch",
+   "title": "Random Acts of Kindness Spree in Lafayette",
+   "start": "2026-12-24",
+   "venue": "Carpe Diem Cafe & Wine Bar",
+   "cats": [
+    "food",
+    "volunteer"
+   ],
+   "url": "https://www.eventbrite.com/e/random-acts-of-kindness-spree-in-lafayette-tickets-1997015841139",
+   "verify": null,
+   "source": "Eventbrite"
+  },
+  {
+   "title": "Thursday at the Dog",
+   "start": "2027-01-21T18:00",
+   "venue": "Adopted Dog Brewing, 329 Dulles Dr",
    "cats": [
     "health"
    ],
    "url": "https://cajunroadrunners.com/group-runs/",
    "verify": null,
    "source": "Cajun Road Runners"
+  },
+  {
+   "title": "When I Go Away: Remembering Jo-El Sonnier",
+   "start": "2027-01-21T19:30",
+   "venue": "Acadiana Center for the Arts",
+   "cats": [
+    "music"
+   ],
+   "url": "https://acadianacenterforthearts.org/events/when-i-go-away-remembering-jo-el-sonnier/?occurrence=2027-01-21",
+   "verify": null,
+   "source": "Acadiana Center for the Arts"
   }
  ],
  "gone": [],

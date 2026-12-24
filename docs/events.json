@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T11:43-06:00",
- "today": "2026-12-23",
- "showThrough": "2027-01-20",
+ "updated": "2026-12-24T11:32-06:00",
+ "today": "2026-12-24",
+ "showThrough": "2027-01-21",
  "mode": "free",
  "sources": [
   {
@@ -32,18 +32,14 @@
    "name": "Lafayette Travel",
    "ok": true,
    "notes": [
-    "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 403"
+    "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 404"
    ],
    "events": 1
   },
   {
    "name": "Eventbrite",
-   "ok": false,
-   "notes": [
-    "https://www.eventbrite.com/d/la--lafayette/all-events/: HTTP 405",
-    "https://www.eventbrite.com/d/la--lafayette/food-and-drink--events/: HTTP 405",
-    "https://www.eventbrite.com/d/la--lafayette/music--events/: HTTP 405"
-   ],
+   "ok": true,
+   "notes": [],
    "events": 15
   },
   {
@@ -61,48 +57,19 @@
  ],
  "events": [
   {
-   "id": "f46899c7038",
+   "id": "f49b1f0f5b5",
    "cats": [
-    "food",
-    "volunteer"
+    "food"
    ],
-   "title": "Foodies + New Friends: Lafayette Dinner Meet | Giving Back Edition",
-   "start": "2026-12-23",
-   "venue": "Park Bistro",
-   "map": "407 Brook Avenue Lafayette LA",
-   "desc": "Join us for cozy dinners with locals to share experiences, make new connections, and support local businesses while giving back!",
+   "title": "Lafayette Locomotion Scavenger Hunt",
+   "start": "2026-12-24",
+   "venue": "Carpe Diem Cafe & Wine Bar",
+   "map": "812 Jefferson Street Lafayette LA",
+   "desc": "Lafayette Locomotion Scavenger Hunt",
    "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-lafayette-dinner-meet-giving-back-edition-tickets-1989270633013",
+   "url": "https://www.eventbrite.com/e/lafayette-locomotion-scavenger-hunt-tickets-1994048381387",
    "allDay": true,
-   "seen": "2026-12-21"
-  },
-  {
-   "id": "f9a0337b5b1",
-   "cats": [
-    "music"
-   ],
-   "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-   "start": "2026-12-23T09:00",
-   "venue": "Lafayette",
-   "map": "Lafayette LA",
-   "desc": "Listed by Acadiana Center for the Arts.",
-   "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-23",
-   "end": "2026-12-23T17:00",
-   "free": true
-  },
-  {
-   "id": "f30dbb600d0",
-   "cats": [
-    "health"
-   ],
-   "title": "Tap Room Wednesday Run",
-   "start": "2026-12-23T18:00",
-   "venue": "The Tap Room, River Ranch",
-   "map": "The Tap Room River Ranch Lafayette LA",
-   "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
-   "source": "Cajun Road Runners",
-   "url": "https://cajunroadrunners.com/group-runs/"
+   "seen": "2026-12-24"
   },
   {
    "id": "fbb6c2f31aa",
@@ -118,7 +85,23 @@
    "url": "https://www.eventbrite.com/e/nigeria-stole-christmas-w-lil-nate-dj-pugg-dj-vos-tickets-2005665010036",
    "allDay": true,
    "verify": "The start time wasn't listed. Check the event page.",
-   "seen": "2026-12-21"
+   "seen": "2026-12-24"
+  },
+  {
+   "id": "f4147b826bd",
+   "cats": [
+    "food",
+    "volunteer"
+   ],
+   "title": "Random Acts of Kindness Spree in Lafayette",
+   "start": "2026-12-24",
+   "venue": "Carpe Diem Cafe & Wine Bar",
+   "map": "812 Jefferson Street Lafayette LA",
+   "desc": "Give back, spread kindness, and discover hidden gems of Lafayette with a remote interactive host.",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/random-acts-of-kindness-spree-in-lafayette-tickets-1997015841139",
+   "allDay": true,
+   "seen": "2026-12-24"
   },
   {
    "id": "f5a9a93b861",
@@ -146,7 +129,7 @@
    "source": "Eventbrite",
    "url": "https://www.eventbrite.com/e/weekly-singo-music-bingo-nights-at-new-orleans-original-daiquiris-lafayette-tickets-1977411717678",
    "allDay": true,
-   "seen": "2026-12-21"
+   "seen": "2026-12-24"
   },
   {
    "id": "f2b9185346f",
@@ -162,7 +145,7 @@
    "url": "https://www.eventbrite.com/e/z-ro-live-in-concert-christmas-night-at-grant-street-tickets-2002982078315",
    "allDay": true,
    "verify": "The start time wasn't listed. Check the event page.",
-   "seen": "2026-12-21"
+   "seen": "2026-12-24"
   },
   {
    "id": "fab1c0ae0bd",
@@ -289,7 +272,7 @@
    "url": "https://www.eventbrite.com/e/topgolf-lafayette-new-years-eve-2027-tickets-2005423361258",
    "allDay": true,
    "verify": "The start time wasn't listed. Check the event page.",
-   "seen": "2026-12-21"
+   "seen": "2026-12-24"
   },
   {
    "id": "fab6f5c5c84",
@@ -442,7 +425,7 @@
    "source": "Eventbrite",
    "url": "https://www.eventbrite.com/e/cypress-street-studios-featuring-belle-grove-tickets-2006587898420",
    "allDay": true,
-   "seen": "2026-12-21"
+   "seen": "2026-12-24"
   },
   {
    "id": "ff6a9962a20",
@@ -457,7 +440,7 @@
    "source": "Eventbrite",
    "url": "https://www.eventbrite.com/e/dj-rhett-the-couyons-of-comedy-tickets-2006473635657",
    "allDay": true,
-   "seen": "2026-12-21"
+   "seen": "2026-12-24"
   },
   {
    "id": "f62d7818012",
@@ -472,7 +455,7 @@
    "source": "Eventbrite",
    "url": "https://www.eventbrite.com/e/scott-sean-white-live-at-parish-church-tickets-2006407689410",
    "allDay": true,
-   "seen": "2026-12-21"
+   "seen": "2026-12-24"
   },
   {
    "id": "fad5a8356b8",
@@ -487,7 +470,7 @@
    "source": "Eventbrite",
    "url": "https://www.eventbrite.com/e/woman-to-womanheal-presents-the-art-of-loving-me-the-bloom-continues-tickets-2004320529659",
    "allDay": true,
-   "seen": "2026-12-21"
+   "seen": "2026-12-24"
   },
   {
    "id": "f1b54a5a629",
@@ -542,7 +525,7 @@
    "source": "Eventbrite",
    "url": "https://www.eventbrite.com/e/dream-castles-meet-and-greet-mixer-dinner-open-house-tickets-2007319070375",
    "allDay": true,
-   "seen": "2026-12-21"
+   "seen": "2026-12-24"
   },
   {
    "id": "f7949616af2",
@@ -719,6 +702,34 @@
    "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
    "source": "Cajun Road Runners",
    "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "f8b6582011b",
+   "cats": [
+    "health"
+   ],
+   "title": "Thursday at the Dog",
+   "start": "2027-01-21T18:00",
+   "venue": "Adopted Dog Brewing, 329 Dulles Dr",
+   "map": "Adopted Dog Brewing Lafayette LA",
+   "desc": "A 3.1-mile group run, then $1 off every beer. Every Thursday.",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "fad9e93a524",
+   "cats": [
+    "music"
+   ],
+   "title": "When I Go Away: Remembering Jo-El Sonnier",
+   "start": "2027-01-21T19:30",
+   "venue": "Acadiana Center for the Arts",
+   "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
+   "desc": "[et_pb_section fb_built=\"1\" admin_label=\"Description\" _builder_version=\"4.27.9\" global_colors_info=\"{}\"][et_pb_row _builder_version=\"4.27.9\" _module_preset=\"default\" global_colors_info=\"{}\"][et_pb_column type=\"4_4\" _builder_version=\"4.27.9\"…",
+   "source": "Acadiana Center for the Arts",
+   "url": "https://acadianacenterforthearts.org/events/when-i-go-away-remembering-jo-el-sonnier/?occurrence=2027-01-21",
+   "end": "2027-01-21T21:30",
+   "free": true
   },
   {
    "id": "mo1",

@@ -119,7 +119,7 @@
     "end": "2026-12-13T13:00"
    }
   ],
-  "read_on": "2026-12-23"
+  "read_on": "2026-12-24"
  },
  "free:downtown": {
   "events": [
@@ -198,7 +198,7 @@
     "endDate": "2027-05-02"
    }
   ],
-  "read_on": "2026-12-23"
+  "read_on": "2026-12-24"
  },
  "free:aca": {
   "events": [
@@ -383,18 +383,18 @@
     "price": "$35"
    },
    {
-    "id": "ff126d5d8c1",
+    "id": "ff54e2410ca",
     "cats": [
      "music"
     ],
     "title": "Kate Gordon: Tender Terrain",
-    "start": "2026-12-23T09:00",
+    "start": "2026-12-24T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-23",
-    "end": "2026-12-23T17:00",
+    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-24",
+    "end": "2026-12-24T17:00",
     "free": true
    },
    {
@@ -426,21 +426,6 @@
     "url": "https://acadianacenterforthearts.org/events/piano-plus-competition/?occurrence=2027-02-28",
     "end": "2027-02-28T17:00",
     "price": "$30"
-   },
-   {
-    "id": "f9a0337b5b1",
-    "cats": [
-     "music"
-    ],
-    "title": "Sebastian Lodrige: Burden | Artificial & Natural",
-    "start": "2026-12-23T09:00",
-    "venue": "Lafayette",
-    "map": "Lafayette LA",
-    "desc": "Listed by Acadiana Center for the Arts.",
-    "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/sebastian-lodrige/?occurrence=2026-12-23",
-    "end": "2026-12-23T17:00",
-    "free": true
    },
    {
     "id": "f3297e26602",
@@ -503,7 +488,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-23"
+  "read_on": "2026-12-24"
  },
  "free:hilliard": {
   "events": [
@@ -576,7 +561,7 @@
     "end": "2026-12-02T20:00"
    }
   ],
-  "read_on": "2026-12-23"
+  "read_on": "2026-12-24"
  },
  "free:lafayette_travel": {
   "events": [
@@ -760,7 +745,7 @@
     "verify": "The start time wasn't listed. Check the event page."
    }
   ],
-  "read_on": "2026-12-23"
+  "read_on": "2026-12-24"
  },
  "free:eventbrite": {
   "events": [
@@ -778,7 +763,7 @@
     "source": "Eventbrite",
     "url": "https://www.eventbrite.com/e/bourbon-bow-ties-grooms-showcase-tickets-2006792415135",
     "allDay": true,
-    "seen": "2026-12-21"
+    "seen": "2026-12-24"
    },
    {
     "id": "f0ad05ab86a",
@@ -794,7 +779,7 @@
     "source": "Eventbrite",
     "url": "https://www.eventbrite.com/e/cypress-street-studios-featuring-belle-grove-tickets-2006587898420",
     "allDay": true,
-    "seen": "2026-12-21"
+    "seen": "2026-12-24"
    },
    {
     "id": "ff6a9962a20",
@@ -809,7 +794,7 @@
     "source": "Eventbrite",
     "url": "https://www.eventbrite.com/e/dj-rhett-the-couyons-of-comedy-tickets-2006473635657",
     "allDay": true,
-    "seen": "2026-12-21"
+    "seen": "2026-12-24"
    },
    {
     "id": "fd49a45c6f8",
@@ -824,7 +809,7 @@
     "source": "Eventbrite",
     "url": "https://www.eventbrite.com/e/dream-castles-meet-and-greet-mixer-dinner-open-house-tickets-2007319070375",
     "allDay": true,
-    "seen": "2026-12-21"
+    "seen": "2026-12-24"
    },
    {
     "id": "fd49a45c6f8",
@@ -839,39 +824,39 @@
     "source": "Eventbrite",
     "url": "https://www.eventbrite.com/e/dream-castles-meet-and-greet-mixer-dinner-open-house-tickets-2007319070375",
     "allDay": true,
-    "seen": "2026-12-21"
+    "seen": "2026-12-24"
    },
    {
-    "id": "f46899c7038",
+    "id": "fcc430e23d2",
     "cats": [
      "food",
      "volunteer"
     ],
     "title": "Foodies + New Friends: Lafayette Dinner Meet | Giving Back Edition",
-    "start": "2026-12-23",
+    "start": "2027-01-23",
     "venue": "Park Bistro",
     "map": "407 Brook Avenue Lafayette LA",
     "desc": "Join us for cozy dinners with locals to share experiences, make new connections, and support local businesses while giving back!",
     "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/foodies-new-friends-lafayette-dinner-meet-giving-back-edition-tickets-1989270633013",
+    "url": "https://www.eventbrite.com/e/foodies-new-friends-lafayette-dinner-meet-giving-back-edition-tickets-1989270634016",
     "allDay": true,
-    "seen": "2026-12-21"
+    "seen": "2026-12-24"
    },
    {
-    "id": "f46899c7038",
+    "id": "fcc430e23d2",
     "cats": [
      "food",
      "volunteer"
     ],
     "title": "Foodies + New Friends: Lafayette Dinner Meet | Giving Back Edition",
-    "start": "2026-12-23",
+    "start": "2027-01-23",
     "venue": "Park Bistro",
     "map": "407 Brook Avenue Lafayette LA",
     "desc": "Join us for cozy dinners with locals to share experiences, make new connections, and support local businesses while giving back!",
     "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/foodies-new-friends-lafayette-dinner-meet-giving-back-edition-tickets-1989270633013",
+    "url": "https://www.eventbrite.com/e/foodies-new-friends-lafayette-dinner-meet-giving-back-edition-tickets-1989270634016",
     "allDay": true,
-    "seen": "2026-12-21"
+    "seen": "2026-12-24"
    },
    {
     "id": "faf4eecd66c",
@@ -886,22 +871,22 @@
     "source": "Eventbrite",
     "url": "https://www.eventbrite.com/e/grown-saxy-presents-battle-of-the-sexes-3-tickets-2006525957152",
     "allDay": true,
-    "seen": "2026-12-21"
+    "seen": "2026-12-24"
    },
    {
-    "id": "f70c57a6290",
+    "id": "f49b1f0f5b5",
     "cats": [
      "food"
     ],
     "title": "Lafayette Locomotion Scavenger Hunt",
-    "start": "2026-12-21",
+    "start": "2026-12-24",
     "venue": "Carpe Diem Cafe & Wine Bar",
     "map": "812 Jefferson Street Lafayette LA",
     "desc": "Lafayette Locomotion Scavenger Hunt",
     "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/lafayette-locomotion-scavenger-hunt-tickets-1994048376372",
+    "url": "https://www.eventbrite.com/e/lafayette-locomotion-scavenger-hunt-tickets-1994048381387",
     "allDay": true,
-    "seen": "2026-12-21"
+    "seen": "2026-12-24"
    },
    {
     "id": "fff7419d85b",
@@ -916,7 +901,7 @@
     "source": "Eventbrite",
     "url": "https://www.eventbrite.com/e/mosaic-art-classes-lafayette-turkish-lamp-workshop-tickets-2004809508207",
     "allDay": true,
-    "seen": "2026-12-21"
+    "seen": "2026-12-24"
    },
    {
     "id": "fbb6c2f31aa",
@@ -932,7 +917,7 @@
     "url": "https://www.eventbrite.com/e/nigeria-stole-christmas-w-lil-nate-dj-pugg-dj-vos-tickets-2005665010036",
     "allDay": true,
     "verify": "The start time wasn't listed. Check the event page.",
-    "seen": "2026-12-21"
+    "seen": "2026-12-24"
    },
    {
     "id": "fbb6c2f31aa",
@@ -948,23 +933,23 @@
     "url": "https://www.eventbrite.com/e/nigeria-stole-christmas-w-lil-nate-dj-pugg-dj-vos-tickets-2005665010036",
     "allDay": true,
     "verify": "The start time wasn't listed. Check the event page.",
-    "seen": "2026-12-21"
+    "seen": "2026-12-24"
    },
    {
-    "id": "f47c626546b",
+    "id": "f4147b826bd",
     "cats": [
      "food",
      "volunteer"
     ],
     "title": "Random Acts of Kindness Spree in Lafayette",
-    "start": "2026-12-21",
+    "start": "2026-12-24",
     "venue": "Carpe Diem Cafe & Wine Bar",
     "map": "812 Jefferson Street Lafayette LA",
     "desc": "Give back, spread kindness, and discover hidden gems of Lafayette with a remote interactive host.",
     "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/random-acts-of-kindness-spree-in-lafayette-tickets-1997015836124",
+    "url": "https://www.eventbrite.com/e/random-acts-of-kindness-spree-in-lafayette-tickets-1997015841139",
     "allDay": true,
-    "seen": "2026-12-21"
+    "seen": "2026-12-24"
    },
    {
     "id": "f8c3360cceb",
@@ -980,7 +965,7 @@
     "source": "Eventbrite",
     "url": "https://www.eventbrite.com/e/roux-fest-gumbo-cookoff-powered-by-lagcoe-tickets-2001232393962",
     "allDay": true,
-    "seen": "2026-12-21"
+    "seen": "2026-12-24"
    },
    {
     "id": "f8c3360cceb",
@@ -996,7 +981,7 @@
     "source": "Eventbrite",
     "url": "https://www.eventbrite.com/e/roux-fest-gumbo-cookoff-powered-by-lagcoe-tickets-2001232393962",
     "allDay": true,
-    "seen": "2026-12-21"
+    "seen": "2026-12-24"
    },
    {
     "id": "f50e84e1fba",
@@ -1011,7 +996,7 @@
     "source": "Eventbrite",
     "url": "https://www.eventbrite.com/e/safe-sitter-march-31-tickets-1996465814996",
     "allDay": true,
-    "seen": "2026-12-21"
+    "seen": "2026-12-24"
    },
    {
     "id": "f62d7818012",
@@ -1026,7 +1011,7 @@
     "source": "Eventbrite",
     "url": "https://www.eventbrite.com/e/scott-sean-white-live-at-parish-church-tickets-2006407689410",
     "allDay": true,
-    "seen": "2026-12-21"
+    "seen": "2026-12-24"
    },
    {
     "id": "f62d7818012",
@@ -1041,7 +1026,7 @@
     "source": "Eventbrite",
     "url": "https://www.eventbrite.com/e/scott-sean-white-live-at-parish-church-tickets-2006407689410",
     "allDay": true,
-    "seen": "2026-12-21"
+    "seen": "2026-12-24"
    },
    {
     "id": "f9571c86f60",
@@ -1058,7 +1043,7 @@
     "url": "https://www.eventbrite.com/e/topgolf-lafayette-new-years-eve-2027-tickets-2005423361258",
     "allDay": true,
     "verify": "The start time wasn't listed. Check the event page.",
-    "seen": "2026-12-21"
+    "seen": "2026-12-24"
    },
    {
     "id": "fb183a9fd61",
@@ -1073,7 +1058,7 @@
     "source": "Eventbrite",
     "url": "https://www.eventbrite.com/e/weekly-singo-music-bingo-nights-at-new-orleans-original-daiquiris-lafayette-tickets-1977411717678",
     "allDay": true,
-    "seen": "2026-12-21"
+    "seen": "2026-12-24"
    },
    {
     "id": "fad5a8356b8",
@@ -1088,7 +1073,7 @@
     "source": "Eventbrite",
     "url": "https://www.eventbrite.com/e/woman-to-womanheal-presents-the-art-of-loving-me-the-bloom-continues-tickets-2004320529659",
     "allDay": true,
-    "seen": "2026-12-21"
+    "seen": "2026-12-24"
    },
    {
     "id": "f2b9185346f",
@@ -1104,7 +1089,7 @@
     "url": "https://www.eventbrite.com/e/z-ro-live-in-concert-christmas-night-at-grant-street-tickets-2002982078315",
     "allDay": true,
     "verify": "The start time wasn't listed. Check the event page.",
-    "seen": "2026-12-21"
+    "seen": "2026-12-24"
    },
    {
     "id": "f2b9185346f",
@@ -1120,10 +1105,10 @@
     "url": "https://www.eventbrite.com/e/z-ro-live-in-concert-christmas-night-at-grant-street-tickets-2002982078315",
     "allDay": true,
     "verify": "The start time wasn't listed. Check the event page.",
-    "seen": "2026-12-21"
+    "seen": "2026-12-24"
    }
   ],
-  "read_on": "2026-12-21"
+  "read_on": "2026-12-24"
  },
  "free:crrc": {
   "events": [
@@ -1236,19 +1221,6 @@
     "price": "Members only"
    },
    {
-    "id": "f30dbb600d0",
-    "cats": [
-     "health"
-    ],
-    "title": "Tap Room Wednesday Run",
-    "start": "2026-12-23T18:00",
-    "venue": "The Tap Room, River Ranch",
-    "map": "The Tap Room River Ranch Lafayette LA",
-    "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
-    "source": "Cajun Road Runners",
-    "url": "https://cajunroadrunners.com/group-runs/"
-   },
-   {
     "id": "f654ad59a60",
     "cats": [
      "health"
@@ -1346,6 +1318,19 @@
     ],
     "title": "Thursday at the Dog",
     "start": "2027-01-14T18:00",
+    "venue": "Adopted Dog Brewing, 329 Dulles Dr",
+    "map": "Adopted Dog Brewing Lafayette LA",
+    "desc": "A 3.1-mile group run, then $1 off every beer. Every Thursday.",
+    "source": "Cajun Road Runners",
+    "url": "https://cajunroadrunners.com/group-runs/"
+   },
+   {
+    "id": "f8b6582011b",
+    "cats": [
+     "health"
+    ],
+    "title": "Thursday at the Dog",
+    "start": "2027-01-21T18:00",
     "venue": "Adopted Dog Brewing, 329 Dulles Dr",
     "map": "Adopted Dog Brewing Lafayette LA",
     "desc": "A 3.1-mile group run, then $1 off every beer. Every Thursday.",
@@ -1457,7 +1442,7 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    }
   ],
-  "read_on": "2026-12-23"
+  "read_on": "2026-12-24"
  },
  "free:races": {
   "events": [
@@ -1731,6 +1716,6 @@
     "url": "https://runsignup.com/Race/LA/Lafayette/TheHubLafayetteRunwell5KWalkRun"
    }
   ],
-  "read_on": "2026-12-23"
+  "read_on": "2026-12-24"
  }
 }

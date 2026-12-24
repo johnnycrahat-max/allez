@@ -738,5 +738,25 @@
   "gone": 0,
   "moved": 0,
   "merged": 5
+ },
+ {
+  "date": "2026-12-24",
+  "mode": "free",
+  "total": 48,
+  "ongoing": 7,
+  "by_category": {
+   "music": 18,
+   "food": 6,
+   "volunteer": 2,
+   "health": 25
+  },
+  "sources_ok": 8,
+  "sources_total": 8,
+  "with_time_pct": 75,
+  "check_details": 3,
+  "added": 4,
+  "gone": 0,
+  "moved": 0,
+  "merged": 4
  }
 ]
