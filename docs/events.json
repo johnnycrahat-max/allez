@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T11:32-06:00",
- "today": "2026-12-24",
- "showThrough": "2027-01-21",
+ "updated": "2026-12-25T11:29-06:00",
+ "today": "2026-12-25",
+ "showThrough": "2027-01-22",
  "mode": "free",
  "sources": [
   {
@@ -38,15 +38,19 @@
   },
   {
    "name": "Eventbrite",
-   "ok": true,
-   "notes": [],
-   "events": 15
+   "ok": false,
+   "notes": [
+    "https://www.eventbrite.com/d/la--lafayette/all-events/: HTTP 405",
+    "https://www.eventbrite.com/d/la--lafayette/food-and-drink--events/: HTTP 405",
+    "https://www.eventbrite.com/d/la--lafayette/music--events/: HTTP 405"
+   ],
+   "events": 11
   },
   {
    "name": "Cajun Road Runners",
    "ok": true,
    "notes": [],
-   "events": 25
+   "events": 24
   },
   {
    "name": "My Mind is Racing",
@@ -56,66 +60,6 @@
   }
  ],
  "events": [
-  {
-   "id": "f49b1f0f5b5",
-   "cats": [
-    "food"
-   ],
-   "title": "Lafayette Locomotion Scavenger Hunt",
-   "start": "2026-12-24",
-   "venue": "Carpe Diem Cafe & Wine Bar",
-   "map": "812 Jefferson Street Lafayette LA",
-   "desc": "Lafayette Locomotion Scavenger Hunt",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/lafayette-locomotion-scavenger-hunt-tickets-1994048381387",
-   "allDay": true,
-   "seen": "2026-12-24"
-  },
-  {
-   "id": "fbb6c2f31aa",
-   "cats": [
-    "music"
-   ],
-   "title": "NIGERIA STOLE CHRISTMAS w/ LIL' NATE, DJ PUGG, & DJ VOS",
-   "start": "2026-12-24",
-   "venue": "Grant Street Dancehall",
-   "map": "113 West Grant Street Lafayette LA",
-   "desc": "Listed by Eventbrite.",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/nigeria-stole-christmas-w-lil-nate-dj-pugg-dj-vos-tickets-2005665010036",
-   "allDay": true,
-   "verify": "The start time wasn't listed. Check the event page.",
-   "seen": "2026-12-24"
-  },
-  {
-   "id": "f4147b826bd",
-   "cats": [
-    "food",
-    "volunteer"
-   ],
-   "title": "Random Acts of Kindness Spree in Lafayette",
-   "start": "2026-12-24",
-   "venue": "Carpe Diem Cafe & Wine Bar",
-   "map": "812 Jefferson Street Lafayette LA",
-   "desc": "Give back, spread kindness, and discover hidden gems of Lafayette with a remote interactive host.",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/random-acts-of-kindness-spree-in-lafayette-tickets-1997015841139",
-   "allDay": true,
-   "seen": "2026-12-24"
-  },
-  {
-   "id": "f5a9a93b861",
-   "cats": [
-    "health"
-   ],
-   "title": "Thursday at the Dog",
-   "start": "2026-12-24T18:00",
-   "venue": "Adopted Dog Brewing, 329 Dulles Dr",
-   "map": "Adopted Dog Brewing Lafayette LA",
-   "desc": "A 3.1-mile group run, then $1 off every beer. Every Thursday.",
-   "source": "Cajun Road Runners",
-   "url": "https://cajunroadrunners.com/group-runs/"
-  },
   {
    "id": "fb183a9fd61",
    "cats": [

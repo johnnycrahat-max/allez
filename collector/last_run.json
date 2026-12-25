@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "sources": [
   {
    "name": "Moncus Park",
@@ -35,15 +35,19 @@
   },
   {
    "name": "Eventbrite",
-   "ok": true,
-   "notes": [],
-   "events": 15
+   "ok": false,
+   "notes": [
+    "https://www.eventbrite.com/d/la--lafayette/all-events/: HTTP 405",
+    "https://www.eventbrite.com/d/la--lafayette/food-and-drink--events/: HTTP 405",
+    "https://www.eventbrite.com/d/la--lafayette/music--events/: HTTP 405"
+   ],
+   "events": 11
   },
   {
    "name": "Cajun Road Runners",
    "ok": true,
    "notes": [],
-   "events": 25
+   "events": 24
   },
   {
    "name": "My Mind is Racing",
@@ -53,72 +57,15 @@
   }
  ],
  "dropped": {
-  "no matching category": 33,
+  "no matching category": 23,
   "cancelled or postponed": 1,
   "long-running exhibition": 10,
-  "outside the Lafayette area": 5
+  "outside the Lafayette area": 3
  },
- "added": [
-  {
-   "title": "Lafayette Locomotion Scavenger Hunt",
-   "start": "2026-12-24",
-   "venue": "Carpe Diem Cafe & Wine Bar",
-   "cats": [
-    "food"
-   ],
-   "url": "https://www.eventbrite.com/e/lafayette-locomotion-scavenger-hunt-tickets-1994048381387",
-   "verify": null,
-   "source": "Eventbrite"
-  },
-  {
-   "title": "Random Acts of Kindness Spree in Lafayette",
-   "start": "2026-12-24",
-   "venue": "Carpe Diem Cafe & Wine Bar",
-   "cats": [
-    "food",
-    "volunteer"
-   ],
-   "url": "https://www.eventbrite.com/e/random-acts-of-kindness-spree-in-lafayette-tickets-1997015841139",
-   "verify": null,
-   "source": "Eventbrite"
-  },
-  {
-   "title": "Thursday at the Dog",
-   "start": "2027-01-21T18:00",
-   "venue": "Adopted Dog Brewing, 329 Dulles Dr",
-   "cats": [
-    "health"
-   ],
-   "url": "https://cajunroadrunners.com/group-runs/",
-   "verify": null,
-   "source": "Cajun Road Runners"
-  },
-  {
-   "title": "When I Go Away: Remembering Jo-El Sonnier",
-   "start": "2027-01-21T19:30",
-   "venue": "Acadiana Center for the Arts",
-   "cats": [
-    "music"
-   ],
-   "url": "https://acadianacenterforthearts.org/events/when-i-go-away-remembering-jo-el-sonnier/?occurrence=2027-01-21",
-   "verify": null,
-   "source": "Acadiana Center for the Arts"
-  }
- ],
+ "added": [],
  "gone": [],
  "moved": [],
  "needs_check": [
-  {
-   "title": "NIGERIA STOLE CHRISTMAS w/ LIL' NATE, DJ PUGG, & DJ VOS",
-   "start": "2026-12-24",
-   "venue": "Grant Street Dancehall",
-   "cats": [
-    "music"
-   ],
-   "url": "https://www.eventbrite.com/e/nigeria-stole-christmas-w-lil-nate-dj-pugg-dj-vos-tickets-2005665010036",
-   "verify": "The start time wasn't listed. Check the event page.",
-   "source": "Eventbrite"
-  },
   {
    "title": "Z-ro live in concert Christmas Night at Grant Street",
    "start": "2026-12-25",

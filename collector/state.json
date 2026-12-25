@@ -119,7 +119,7 @@
     "end": "2026-12-13T13:00"
    }
   ],
-  "read_on": "2026-12-24"
+  "read_on": "2026-12-25"
  },
  "free:downtown": {
   "events": [
@@ -198,7 +198,7 @@
     "endDate": "2027-05-02"
    }
   ],
-  "read_on": "2026-12-24"
+  "read_on": "2026-12-25"
  },
  "free:aca": {
   "events": [
@@ -383,18 +383,18 @@
     "price": "$35"
    },
    {
-    "id": "ff54e2410ca",
+    "id": "f1028a1b425",
     "cats": [
      "music"
     ],
     "title": "Kate Gordon: Tender Terrain",
-    "start": "2026-12-24T09:00",
+    "start": "2026-12-25T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-24",
-    "end": "2026-12-24T17:00",
+    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-25",
+    "end": "2026-12-25T17:00",
     "free": true
    },
    {
@@ -488,7 +488,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-24"
+  "read_on": "2026-12-25"
  },
  "free:hilliard": {
   "events": [
@@ -561,7 +561,7 @@
     "end": "2026-12-02T20:00"
    }
   ],
-  "read_on": "2026-12-24"
+  "read_on": "2026-12-25"
  },
  "free:lafayette_travel": {
   "events": [
@@ -745,7 +745,7 @@
     "verify": "The start time wasn't listed. Check the event page."
    }
   ],
-  "read_on": "2026-12-24"
+  "read_on": "2026-12-25"
  },
  "free:eventbrite": {
   "events": [
@@ -1273,19 +1273,6 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    },
    {
-    "id": "f5a9a93b861",
-    "cats": [
-     "health"
-    ],
-    "title": "Thursday at the Dog",
-    "start": "2026-12-24T18:00",
-    "venue": "Adopted Dog Brewing, 329 Dulles Dr",
-    "map": "Adopted Dog Brewing Lafayette LA",
-    "desc": "A 3.1-mile group run, then $1 off every beer. Every Thursday.",
-    "source": "Cajun Road Runners",
-    "url": "https://cajunroadrunners.com/group-runs/"
-   },
-   {
     "id": "fab6f5c5c84",
     "cats": [
      "health"
@@ -1442,7 +1429,7 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    }
   ],
-  "read_on": "2026-12-24"
+  "read_on": "2026-12-25"
  },
  "free:races": {
   "events": [
@@ -1716,6 +1703,6 @@
     "url": "https://runsignup.com/Race/LA/Lafayette/TheHubLafayetteRunwell5KWalkRun"
    }
   ],
-  "read_on": "2026-12-24"
+  "read_on": "2026-12-25"
  }
 }
