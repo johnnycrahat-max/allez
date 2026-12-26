@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T11:29-06:00",
- "today": "2026-12-25",
- "showThrough": "2027-01-22",
+ "updated": "2026-12-26T10:46-06:00",
+ "today": "2026-12-26",
+ "showThrough": "2027-01-23",
  "mode": "free",
  "sources": [
   {
@@ -20,7 +20,7 @@
    "name": "Acadiana Center for the Arts",
    "ok": true,
    "notes": [],
-   "events": 7
+   "events": 8
   },
   {
    "name": "Hilliard Art Museum",
@@ -50,7 +50,7 @@
    "name": "Cajun Road Runners",
    "ok": true,
    "notes": [],
-   "events": 24
+   "events": 25
   },
   {
    "name": "My Mind is Racing",
@@ -60,37 +60,6 @@
   }
  ],
  "events": [
-  {
-   "id": "fb183a9fd61",
-   "cats": [
-    "music"
-   ],
-   "title": "Weekly SINGO Music Bingo Nights at New Orleans Original Daiquiris Lafayette",
-   "start": "2026-12-25",
-   "venue": "New Orleans Original Daiquiris",
-   "map": "1812 West Pinhook Road Lafayette LA",
-   "desc": "Weekly SINGO Music Bingo Nights at New Orleans Original Daiquiris - Lafayette",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/weekly-singo-music-bingo-nights-at-new-orleans-original-daiquiris-lafayette-tickets-1977411717678",
-   "allDay": true,
-   "seen": "2026-12-24"
-  },
-  {
-   "id": "f2b9185346f",
-   "cats": [
-    "music"
-   ],
-   "title": "Z-ro live in concert Christmas Night at Grant Street",
-   "start": "2026-12-25",
-   "venue": "Grant Street Dance Hall",
-   "map": "113 w grant st. Lafayette LA",
-   "desc": "Z-ro live in concert Christmas Night at Grant Street",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/z-ro-live-in-concert-christmas-night-at-grant-street-tickets-2002982078315",
-   "allDay": true,
-   "verify": "The start time wasn't listed. Check the event page.",
-   "seen": "2026-12-24"
-  },
   {
    "id": "fab1c0ae0bd",
    "cats": [
@@ -117,6 +86,21 @@
    "source": "Moncus Park",
    "url": "https://moncuspark.org/calendar-events/farmersmarket/",
    "end": "2026-12-26T12:00",
+   "free": true
+  },
+  {
+   "id": "f9a3c71e227",
+   "cats": [
+    "music"
+   ],
+   "title": "Artists’ Alliance",
+   "start": "2026-12-26T09:00",
+   "venue": "Acadiana Center for the Arts - Main Gallery",
+   "map": "101 W Vermilion St, Lafayette, LA 70501 Lafayette LA",
+   "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
+   "source": "Acadiana Center for the Arts",
+   "url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-26",
+   "endDate": "2027-01-09",
    "free": true
   },
   {
@@ -674,6 +658,50 @@
    "url": "https://acadianacenterforthearts.org/events/when-i-go-away-remembering-jo-el-sonnier/?occurrence=2027-01-21",
    "end": "2027-01-21T21:30",
    "free": true
+  },
+  {
+   "id": "fcc430e23d2",
+   "cats": [
+    "food",
+    "volunteer"
+   ],
+   "title": "Foodies + New Friends: Lafayette Dinner Meet | Giving Back Edition",
+   "start": "2027-01-23",
+   "venue": "Park Bistro",
+   "map": "407 Brook Avenue Lafayette LA",
+   "desc": "Join us for cozy dinners with locals to share experiences, make new connections, and support local businesses while giving back!",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/foodies-new-friends-lafayette-dinner-meet-giving-back-edition-tickets-1989270634016",
+   "allDay": true,
+   "seen": "2026-12-24"
+  },
+  {
+   "id": "fff7419d85b",
+   "cats": [
+    "music"
+   ],
+   "title": "Mosaic Art Classes Lafayette: Turkish Lamp Workshop",
+   "start": "2027-01-23",
+   "venue": "Holiday Inn & Suites Lafayette North by IHG",
+   "map": "2219 Northwest Evangeline Thruway Lafayette LA",
+   "desc": "Learn how to make a Turkish mosaic lamp in this Lafayette workshop! Book Now on Eventbrite!",
+   "source": "Eventbrite",
+   "url": "https://www.eventbrite.com/e/mosaic-art-classes-lafayette-turkish-lamp-workshop-tickets-2004809508207",
+   "allDay": true,
+   "seen": "2026-12-24"
+  },
+  {
+   "id": "fb5994c5248",
+   "cats": [
+    "health"
+   ],
+   "title": "Saturday Long Run",
+   "start": "2027-01-23T06:00",
+   "venue": "Red Lerille's back lot, by Moncus Park",
+   "map": "Red Lerille's Health and Racquet Club Lafayette LA",
+   "desc": "The Cajun Road Runners' weekly long run, starting at 6 AM sharp. Several distances, up to 10+ miles, with water stops along the way.",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/"
   },
   {
    "id": "mo1",

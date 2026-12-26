@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "sources": [
   {
    "name": "Moncus Park",
@@ -17,7 +17,7 @@
    "name": "Acadiana Center for the Arts",
    "ok": true,
    "notes": [],
-   "events": 7
+   "events": 8
   },
   {
    "name": "Hilliard Art Museum",
@@ -47,7 +47,7 @@
    "name": "Cajun Road Runners",
    "ok": true,
    "notes": [],
-   "events": 24
+   "events": 25
   },
   {
    "name": "My Mind is Racing",
@@ -59,24 +59,59 @@
  "dropped": {
   "no matching category": 23,
   "cancelled or postponed": 1,
-  "long-running exhibition": 10,
+  "long-running exhibition": 9,
   "outside the Lafayette area": 3
  },
- "added": [],
- "gone": [],
- "moved": [],
- "needs_check": [
+ "added": [
   {
-   "title": "Z-ro live in concert Christmas Night at Grant Street",
-   "start": "2026-12-25",
-   "venue": "Grant Street Dance Hall",
+   "title": "Artists’ Alliance",
+   "start": "2026-12-26T09:00",
+   "venue": "Acadiana Center for the Arts - Main Gallery",
    "cats": [
     "music"
    ],
-   "url": "https://www.eventbrite.com/e/z-ro-live-in-concert-christmas-night-at-grant-street-tickets-2002982078315",
-   "verify": "The start time wasn't listed. Check the event page.",
+   "url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-26",
+   "verify": null,
+   "source": "Acadiana Center for the Arts"
+  },
+  {
+   "title": "Foodies + New Friends: Lafayette Dinner Meet | Giving Back Edition",
+   "start": "2027-01-23",
+   "venue": "Park Bistro",
+   "cats": [
+    "food",
+    "volunteer"
+   ],
+   "url": "https://www.eventbrite.com/e/foodies-new-friends-lafayette-dinner-meet-giving-back-edition-tickets-1989270634016",
+   "verify": null,
    "source": "Eventbrite"
   },
+  {
+   "title": "Mosaic Art Classes Lafayette: Turkish Lamp Workshop",
+   "start": "2027-01-23",
+   "venue": "Holiday Inn & Suites Lafayette North by IHG",
+   "cats": [
+    "music"
+   ],
+   "url": "https://www.eventbrite.com/e/mosaic-art-classes-lafayette-turkish-lamp-workshop-tickets-2004809508207",
+   "verify": null,
+   "source": "Eventbrite"
+  },
+  {
+   "title": "Saturday Long Run",
+   "start": "2027-01-23T06:00",
+   "venue": "Red Lerille's back lot, by Moncus Park",
+   "cats": [
+    "health"
+   ],
+   "url": "https://cajunroadrunners.com/group-runs/",
+   "verify": null,
+   "source": "Cajun Road Runners"
+  }
+ ],
+ "gone": [],
+ "moved": [],
+ "needs_check": [
   {
    "title": "Topgolf Lafayette - New Year’s Eve 2027",
    "start": "2026-12-31",
