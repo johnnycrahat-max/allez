@@ -1,11 +1,11 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "sources": [
   {
    "name": "Moncus Park",
    "ok": true,
    "notes": [],
-   "events": 2
+   "events": 1
   },
   {
    "name": "Downtown Lafayette",
@@ -65,42 +65,19 @@
  "added": [
   {
    "title": "Artists’ Alliance",
-   "start": "2026-12-26T09:00",
+   "start": "2026-12-27T09:00",
    "venue": "Acadiana Center for the Arts - Main Gallery",
    "cats": [
     "music"
    ],
-   "url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-26",
+   "url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-27",
    "verify": null,
    "source": "Acadiana Center for the Arts"
   },
   {
-   "title": "Foodies + New Friends: Lafayette Dinner Meet | Giving Back Edition",
-   "start": "2027-01-23",
-   "venue": "Park Bistro",
-   "cats": [
-    "food",
-    "volunteer"
-   ],
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-lafayette-dinner-meet-giving-back-edition-tickets-1989270634016",
-   "verify": null,
-   "source": "Eventbrite"
-  },
-  {
-   "title": "Mosaic Art Classes Lafayette: Turkish Lamp Workshop",
-   "start": "2027-01-23",
-   "venue": "Holiday Inn & Suites Lafayette North by IHG",
-   "cats": [
-    "music"
-   ],
-   "url": "https://www.eventbrite.com/e/mosaic-art-classes-lafayette-turkish-lamp-workshop-tickets-2004809508207",
-   "verify": null,
-   "source": "Eventbrite"
-  },
-  {
-   "title": "Saturday Long Run",
-   "start": "2027-01-23T06:00",
-   "venue": "Red Lerille's back lot, by Moncus Park",
+   "title": "Sunday Run Day",
+   "start": "2027-01-24T17:00",
+   "venue": "Corner Bar, Johnston St",
    "cats": [
     "health"
    ],
