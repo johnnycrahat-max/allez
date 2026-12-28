@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "sources": [
   {
    "name": "Moncus Park",
@@ -65,19 +65,19 @@
  "added": [
   {
    "title": "Artists’ Alliance",
-   "start": "2026-12-27T09:00",
+   "start": "2026-12-28T09:00",
    "venue": "Acadiana Center for the Arts - Main Gallery",
    "cats": [
     "music"
    ],
-   "url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-27",
+   "url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-28",
    "verify": null,
    "source": "Acadiana Center for the Arts"
   },
   {
-   "title": "Sunday Run Day",
-   "start": "2027-01-24T17:00",
-   "venue": "Corner Bar, Johnston St",
+   "title": "Smoothie Monday Run",
+   "start": "2027-01-25T18:30",
+   "venue": "Smoothie King, 3012 E Milton Ave",
    "cats": [
     "health"
    ],

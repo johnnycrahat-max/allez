@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T11:16-06:00",
- "today": "2026-12-27",
- "showThrough": "2027-01-24",
+ "updated": "2026-12-28T15:21-06:00",
+ "today": "2026-12-28",
+ "showThrough": "2027-01-25",
  "mode": "free",
  "sources": [
   {
@@ -61,32 +61,19 @@
  ],
  "events": [
   {
-   "id": "f3e9d3854e2",
+   "id": "f006d06708e",
    "cats": [
     "music"
    ],
    "title": "Artists’ Alliance",
-   "start": "2026-12-27T09:00",
+   "start": "2026-12-28T09:00",
    "venue": "Acadiana Center for the Arts - Main Gallery",
    "map": "101 W Vermilion St, Lafayette, LA 70501 Lafayette LA",
    "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
    "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-27",
+   "url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-28",
    "endDate": "2027-01-09",
    "free": true
-  },
-  {
-   "id": "ff7df0b9921",
-   "cats": [
-    "health"
-   ],
-   "title": "Sunday Run Day",
-   "start": "2026-12-27T17:00",
-   "venue": "Corner Bar, Johnston St",
-   "map": "Corner Bar Johnston Street Lafayette LA",
-   "desc": "A social 3.5-mile run, and your first beer is free. Every Sunday (6 PM in summer).",
-   "source": "Cajun Road Runners",
-   "url": "https://cajunroadrunners.com/group-runs/"
   },
   {
    "id": "f8a0bde5387",
@@ -685,6 +672,19 @@
    "venue": "Corner Bar, Johnston St",
    "map": "Corner Bar Johnston Street Lafayette LA",
    "desc": "A social 3.5-mile run, and your first beer is free. Every Sunday (6 PM in summer).",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "f24d9c23a68",
+   "cats": [
+    "health"
+   ],
+   "title": "Smoothie Monday Run",
+   "start": "2027-01-25T18:30",
+   "venue": "Smoothie King, 3012 E Milton Ave",
+   "map": "Smoothie King 3012 E Milton Ave Youngsville LA",
+   "desc": "A 3.1-mile group run from Smoothie King in Youngsville. Every Monday.",
    "source": "Cajun Road Runners",
    "url": "https://cajunroadrunners.com/group-runs/"
   },
