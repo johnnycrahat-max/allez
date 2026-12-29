@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T15:21-06:00",
- "today": "2026-12-28",
- "showThrough": "2027-01-25",
+ "updated": "2026-12-29T12:29-06:00",
+ "today": "2026-12-29",
+ "showThrough": "2027-01-26",
  "mode": "free",
  "sources": [
   {
@@ -61,32 +61,19 @@
  ],
  "events": [
   {
-   "id": "f006d06708e",
+   "id": "fecf3d1537a",
    "cats": [
     "music"
    ],
    "title": "Artists’ Alliance",
-   "start": "2026-12-28T09:00",
+   "start": "2026-12-29T09:00",
    "venue": "Acadiana Center for the Arts - Main Gallery",
    "map": "101 W Vermilion St, Lafayette, LA 70501 Lafayette LA",
    "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
    "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-28",
+   "url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-29",
    "endDate": "2027-01-09",
    "free": true
-  },
-  {
-   "id": "f8a0bde5387",
-   "cats": [
-    "health"
-   ],
-   "title": "Smoothie Monday Run",
-   "start": "2026-12-28T18:30",
-   "venue": "Smoothie King, 3012 E Milton Ave",
-   "map": "Smoothie King 3012 E Milton Ave Youngsville LA",
-   "desc": "A 3.1-mile group run from Smoothie King in Youngsville. Every Monday.",
-   "source": "Cajun Road Runners",
-   "url": "https://cajunroadrunners.com/group-runs/"
   },
   {
    "id": "ff36ae9e66f",
@@ -687,6 +674,20 @@
    "desc": "A 3.1-mile group run from Smoothie King in Youngsville. Every Monday.",
    "source": "Cajun Road Runners",
    "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "fcb5073dc1c",
+   "cats": [
+    "health"
+   ],
+   "title": "Speedwork at the Track",
+   "start": "2027-01-26T17:00",
+   "venue": "UL Lafayette Track",
+   "map": "University of Louisiana at Lafayette track",
+   "desc": "The Cajun Road Runners Club's weekly track workout. Run any distance. Join the club through its RunSignup page.",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/",
+   "price": "Members only"
   },
   {
    "id": "mo1",
