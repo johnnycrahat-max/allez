@@ -119,7 +119,7 @@
     "end": "2026-12-13T13:00"
    }
   ],
-  "read_on": "2026-12-29"
+  "read_on": "2026-12-30"
  },
  "free:downtown": {
   "events": [
@@ -198,7 +198,7 @@
     "endDate": "2027-05-02"
    }
   ],
-  "read_on": "2026-12-29"
+  "read_on": "2026-12-30"
  },
  "free:aca": {
   "events": [
@@ -293,17 +293,17 @@
     "free": true
    },
    {
-    "id": "fecf3d1537a",
+    "id": "fe65d3aaef5",
     "cats": [
      "music"
     ],
     "title": "Artists’ Alliance",
-    "start": "2026-12-29T09:00",
+    "start": "2026-12-30T09:00",
     "venue": "Acadiana Center for the Arts - Main Gallery",
     "map": "101 W Vermilion St, Lafayette, LA 70501 Lafayette LA",
     "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-29",
+    "url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-30",
     "endDate": "2027-01-09",
     "free": true
    },
@@ -398,18 +398,18 @@
     "price": "$35"
    },
    {
-    "id": "fba96e2b5fa",
+    "id": "f35fa52ca51",
     "cats": [
      "music"
     ],
     "title": "Kate Gordon: Tender Terrain",
-    "start": "2026-12-29T09:00",
+    "start": "2026-12-30T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-29",
-    "end": "2026-12-29T17:00",
+    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-30",
+    "end": "2026-12-30T17:00",
     "free": true
    },
    {
@@ -503,7 +503,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-29"
+  "read_on": "2026-12-30"
  },
  "free:hilliard": {
   "events": [
@@ -576,7 +576,7 @@
     "end": "2026-12-02T20:00"
    }
   ],
-  "read_on": "2026-12-29"
+  "read_on": "2026-12-30"
  },
  "free:lafayette_travel": {
   "events": [
@@ -760,7 +760,7 @@
     "verify": "The start time wasn't listed. Check the event page."
    }
   ],
-  "read_on": "2026-12-29"
+  "read_on": "2026-12-30"
  },
  "free:eventbrite": {
   "events": [
@@ -1180,20 +1180,6 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    },
    {
-    "id": "f55ec54324b",
-    "cats": [
-     "health"
-    ],
-    "title": "Speedwork at the Track",
-    "start": "2026-12-29T17:00",
-    "venue": "UL Lafayette Track",
-    "map": "University of Louisiana at Lafayette track",
-    "desc": "The Cajun Road Runners Club's weekly track workout. Run any distance. Join the club through its RunSignup page.",
-    "source": "Cajun Road Runners",
-    "url": "https://cajunroadrunners.com/group-runs/",
-    "price": "Members only"
-   },
-   {
     "id": "f72f4452dba",
     "cats": [
      "health"
@@ -1295,6 +1281,19 @@
     ],
     "title": "Tap Room Wednesday Run",
     "start": "2027-01-20T18:00",
+    "venue": "The Tap Room, River Ranch",
+    "map": "The Tap Room River Ranch Lafayette LA",
+    "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
+    "source": "Cajun Road Runners",
+    "url": "https://cajunroadrunners.com/group-runs/"
+   },
+   {
+    "id": "f09ceb2085c",
+    "cats": [
+     "health"
+    ],
+    "title": "Tap Room Wednesday Run",
+    "start": "2027-01-27T18:00",
     "venue": "The Tap Room, River Ranch",
     "map": "The Tap Room River Ranch Lafayette LA",
     "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
@@ -1458,7 +1457,7 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    }
   ],
-  "read_on": "2026-12-29"
+  "read_on": "2026-12-30"
  },
  "free:races": {
   "events": [
@@ -1732,6 +1731,6 @@
     "url": "https://runsignup.com/Race/LA/Lafayette/TheHubLafayetteRunwell5KWalkRun"
    }
   ],
-  "read_on": "2026-12-29"
+  "read_on": "2026-12-30"
  }
 }

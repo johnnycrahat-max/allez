@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T12:29-06:00",
- "today": "2026-12-29",
- "showThrough": "2027-01-26",
+ "updated": "2026-12-30T16:16-06:00",
+ "today": "2026-12-30",
+ "showThrough": "2027-01-27",
  "mode": "free",
  "sources": [
   {
@@ -20,7 +20,7 @@
    "name": "Acadiana Center for the Arts",
    "ok": true,
    "notes": [],
-   "events": 8
+   "events": 7
   },
   {
    "name": "Hilliard Art Museum",
@@ -61,48 +61,19 @@
  ],
  "events": [
   {
-   "id": "fecf3d1537a",
+   "id": "fe65d3aaef5",
    "cats": [
     "music"
    ],
    "title": "Artists’ Alliance",
-   "start": "2026-12-29T09:00",
+   "start": "2026-12-30T09:00",
    "venue": "Acadiana Center for the Arts - Main Gallery",
    "map": "101 W Vermilion St, Lafayette, LA 70501 Lafayette LA",
    "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
    "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-29",
+   "url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-30",
    "endDate": "2027-01-09",
    "free": true
-  },
-  {
-   "id": "ff36ae9e66f",
-   "cats": [
-    "music"
-   ],
-   "title": "ArtSpark Info Session: Acadia Parish Library",
-   "start": "2026-12-29T15:00",
-   "venue": "Acadia Parish Library",
-   "map": "1125 N Parkerson Ave, Crowley, LA 70526 Lafayette LA",
-   "desc": "Acadiana's creative industries are an important contributor to the region's economic vitality and cultural identity.",
-   "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/events/artspark-info-session-acadia-parish-library-2/?occurrence=2026-12-29",
-   "end": "2026-12-29T16:00",
-   "free": true
-  },
-  {
-   "id": "f55ec54324b",
-   "cats": [
-    "health"
-   ],
-   "title": "Speedwork at the Track",
-   "start": "2026-12-29T17:00",
-   "venue": "UL Lafayette Track",
-   "map": "University of Louisiana at Lafayette track",
-   "desc": "The Cajun Road Runners Club's weekly track workout. Run any distance. Join the club through its RunSignup page.",
-   "source": "Cajun Road Runners",
-   "url": "https://cajunroadrunners.com/group-runs/",
-   "price": "Members only"
   },
   {
    "id": "f654ad59a60",
@@ -688,6 +659,19 @@
    "source": "Cajun Road Runners",
    "url": "https://cajunroadrunners.com/group-runs/",
    "price": "Members only"
+  },
+  {
+   "id": "f09ceb2085c",
+   "cats": [
+    "health"
+   ],
+   "title": "Tap Room Wednesday Run",
+   "start": "2027-01-27T18:00",
+   "venue": "The Tap Room, River Ranch",
+   "map": "The Tap Room River Ranch Lafayette LA",
+   "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/"
   },
   {
    "id": "mo1",
