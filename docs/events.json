@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T16:16-06:00",
- "today": "2026-12-30",
- "showThrough": "2027-01-27",
+ "updated": "2026-12-31T12:23-06:00",
+ "today": "2026-12-31",
+ "showThrough": "2027-01-28",
  "mode": "free",
  "sources": [
   {
@@ -61,34 +61,6 @@
  ],
  "events": [
   {
-   "id": "fe65d3aaef5",
-   "cats": [
-    "music"
-   ],
-   "title": "Artists’ Alliance",
-   "start": "2026-12-30T09:00",
-   "venue": "Acadiana Center for the Arts - Main Gallery",
-   "map": "101 W Vermilion St, Lafayette, LA 70501 Lafayette LA",
-   "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
-   "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-30",
-   "endDate": "2027-01-09",
-   "free": true
-  },
-  {
-   "id": "f654ad59a60",
-   "cats": [
-    "health"
-   ],
-   "title": "Tap Room Wednesday Run",
-   "start": "2026-12-30T18:00",
-   "venue": "The Tap Room, River Ranch",
-   "map": "The Tap Room River Ranch Lafayette LA",
-   "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
-   "source": "Cajun Road Runners",
-   "url": "https://cajunroadrunners.com/group-runs/"
-  },
-  {
    "id": "f2ed8ce39db",
    "cats": [
     "music"
@@ -118,6 +90,21 @@
    "allDay": true,
    "verify": "The start time wasn't listed. Check the event page.",
    "seen": "2026-12-24"
+  },
+  {
+   "id": "f7a04adf33c",
+   "cats": [
+    "music"
+   ],
+   "title": "Artists’ Alliance",
+   "start": "2026-12-31T09:00",
+   "venue": "Acadiana Center for the Arts - Main Gallery",
+   "map": "101 W Vermilion St, Lafayette, LA 70501 Lafayette LA",
+   "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
+   "source": "Acadiana Center for the Arts",
+   "url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-31",
+   "endDate": "2027-01-09",
+   "free": true
   },
   {
    "id": "fab6f5c5c84",
@@ -670,6 +657,19 @@
    "venue": "The Tap Room, River Ranch",
    "map": "The Tap Room River Ranch Lafayette LA",
    "desc": "A social 3.3-mile group run from The Tap Room. Every Wednesday.",
+   "source": "Cajun Road Runners",
+   "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "fc83ebc2584",
+   "cats": [
+    "health"
+   ],
+   "title": "Thursday at the Dog",
+   "start": "2027-01-28T18:00",
+   "venue": "Adopted Dog Brewing, 329 Dulles Dr",
+   "map": "Adopted Dog Brewing Lafayette LA",
+   "desc": "A 3.1-mile group run, then $1 off every beer. Every Thursday.",
    "source": "Cajun Road Runners",
    "url": "https://cajunroadrunners.com/group-runs/"
   },
