@@ -2,66 +2,6 @@
  "free:moncus": {
   "events": [
    {
-    "id": "fc1f51cae5f",
-    "cats": [
-     "food"
-    ],
-    "title": "Lafayette Farmers & Artisans Market",
-    "start": "2026-12-05T08:00",
-    "venue": "Moncus Park",
-    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-    "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/farmersmarket/",
-    "end": "2026-12-05T12:00",
-    "free": true
-   },
-   {
-    "id": "f940c290c4a",
-    "cats": [
-     "food"
-    ],
-    "title": "Lafayette Farmers & Artisans Market",
-    "start": "2026-12-12T08:00",
-    "venue": "Moncus Park",
-    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-    "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/farmersmarket/",
-    "end": "2026-12-12T12:00",
-    "free": true
-   },
-   {
-    "id": "f82d4e2b918",
-    "cats": [
-     "food"
-    ],
-    "title": "Lafayette Farmers & Artisans Market",
-    "start": "2026-12-19T08:00",
-    "venue": "Moncus Park",
-    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-    "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/farmersmarket/",
-    "end": "2026-12-19T12:00",
-    "free": true
-   },
-   {
-    "id": "f812db51bc6",
-    "cats": [
-     "food"
-    ],
-    "title": "Lafayette Farmers & Artisans Market",
-    "start": "2026-12-26T08:00",
-    "venue": "Moncus Park",
-    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-    "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/farmersmarket/",
-    "end": "2026-12-26T12:00",
-    "free": true
-   },
-   {
     "id": "f8a82340bec",
     "cats": [
      "food"
@@ -77,67 +17,70 @@
     "free": true
    },
    {
-    "id": "f9170b8ddb9",
-    "cats": [
-     "music"
-    ],
-    "title": "Merry Movie Night – Members & Legacy Circle",
-    "start": "2026-12-10T17:30",
-    "venue": "Lafayette",
-    "map": "Lafayette LA",
-    "desc": "Merry Movie Night Thursday, Dec. 10 | 5:30 to 8 PM | Doerle Pavilion Our annual member appreciation night is getting festive!",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/merry-movie-night/",
-    "end": "2026-12-10T20:00"
-   },
-   {
-    "id": "fb5cb85b11a",
-    "cats": [
-     "health"
-    ],
-    "title": "Pack Walks at Moncus Park",
-    "start": "2026-12-14T18:00",
-    "venue": "Lafayette",
-    "map": "Lafayette LA",
-    "desc": "Pack Walks at Moncus Park Grab the leash and bring your best friend out for Pack Walks, a free themed evening walk series where dogs and their humans get to connect, move, and be part of the pack.",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/pack-walks-summer-2026/",
-    "end": "2026-12-14T19:00"
-   },
-   {
-    "id": "fb550c9b986",
-    "cats": [
-     "health"
-    ],
-    "title": "The Champions Course 5K",
-    "start": "2026-12-13T09:00",
-    "venue": "Moncus Park",
-    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
-    "desc": "🏃‍♀️ RUN WHERE THE CHAMPIONS RAN! 🏃‍♂️ The day after some of the country’s best young runners compete for national titles at Moncus Park, it’s YOUR turn to take on the course!",
-    "source": "Moncus Park",
-    "url": "https://moncuspark.org/calendar-events/the-champions-course-5k/",
-    "end": "2026-12-13T13:00"
-   }
-  ],
-  "read_on": "2026-12-31"
- },
- "free:downtown": {
-  "events": [
-   {
-    "id": "f7159ceee00",
+    "id": "fb8fb9bdbea",
     "cats": [
      "food"
     ],
-    "title": "Miracle on Jefferson St",
-    "start": "2026-11-21T16:30",
-    "venue": "Pamplona Tapas Bar & Restaurant",
-    "map": "Pamplona Tapas Bar & Restaurant Lafayette LA",
-    "desc": "Event in Downtown Lafayette.",
-    "source": "Downtown Lafayette",
-    "url": "https://www.downtownlafayette.org/events",
-    "end": "2026-11-21T23:00",
-    "verify": "The listing's end date is unclear. Check with the venue."
+    "title": "Lafayette Farmers & Artisans Market",
+    "start": "2027-01-09T08:00",
+    "venue": "Moncus Park",
+    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
+    "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
+    "source": "Moncus Park",
+    "url": "https://moncuspark.org/calendar-events/farmersmarket/",
+    "end": "2027-01-09T12:00",
+    "free": true
    },
+   {
+    "id": "f3e4167cde8",
+    "cats": [
+     "food"
+    ],
+    "title": "Lafayette Farmers & Artisans Market",
+    "start": "2027-01-16T08:00",
+    "venue": "Moncus Park",
+    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
+    "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
+    "source": "Moncus Park",
+    "url": "https://moncuspark.org/calendar-events/farmersmarket/",
+    "end": "2027-01-16T12:00",
+    "free": true
+   },
+   {
+    "id": "fca0fb50ed0",
+    "cats": [
+     "food"
+    ],
+    "title": "Lafayette Farmers & Artisans Market",
+    "start": "2027-01-23T08:00",
+    "venue": "Moncus Park",
+    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
+    "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
+    "source": "Moncus Park",
+    "url": "https://moncuspark.org/calendar-events/farmersmarket/",
+    "end": "2027-01-23T12:00",
+    "free": true
+   },
+   {
+    "id": "f2e6f31bfb5",
+    "cats": [
+     "food"
+    ],
+    "title": "Lafayette Farmers & Artisans Market",
+    "start": "2027-01-30T08:00",
+    "venue": "Moncus Park",
+    "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
+    "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
+    "source": "Moncus Park",
+    "url": "https://moncuspark.org/calendar-events/farmersmarket/",
+    "end": "2027-01-30T12:00",
+    "free": true
+   }
+  ],
+  "read_on": "2027-01-01"
+ },
+ "free:downtown": {
+  "events": [
    {
     "id": "f12c7910334",
     "cats": [
@@ -198,7 +141,7 @@
     "endDate": "2027-05-02"
    }
   ],
-  "read_on": "2026-12-31"
+  "read_on": "2027-01-01"
  },
  "free:aca": {
   "events": [
@@ -248,138 +191,18 @@
     "free": true
    },
    {
-    "id": "f06e2c57a34",
-    "cats": [
-     "music"
-    ],
-    "title": "Artist Round Up: Dioramas",
-    "start": "2026-12-09T18:00",
-    "venue": "Acadiana Center for the Arts",
-    "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
-    "desc": "[et_pb_section fb_built=\"1\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\" global_colors_info=\"{}\"][et_pb_column type=\"4_4\"…",
-    "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/events/artist-round-up-dioramas/?occurrence=2026-12-09",
-    "end": "2026-12-09T20:00",
-    "free": true
-   },
-   {
-    "id": "f1660db263a",
-    "cats": [
-     "music"
-    ],
-    "title": "Artist Talk: Artists’ Alliance & Tattooed Walls",
-    "start": "2026-12-12T16:30",
-    "venue": "Acadiana Center for the Arts",
-    "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
-    "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
-    "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/events/artists-alliance-and-tattooed-walls/?occurrence=2026-12-12",
-    "end": "2026-12-12T18:30",
-    "free": true
-   },
-   {
-    "id": "fc9e5798af5",
-    "cats": [
-     "music"
-    ],
-    "title": "Artist Talk: Kate Gordon",
-    "start": "2026-12-05T13:00",
-    "venue": "Acadiana Center for the Arts",
-    "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
-    "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
-    "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/events/community-zine-2/?occurrence=2026-12-05",
-    "end": "2026-12-05T15:00",
-    "free": true
-   },
-   {
-    "id": "f7a04adf33c",
+    "id": "f6d584f202d",
     "cats": [
      "music"
     ],
     "title": "Artists’ Alliance",
-    "start": "2026-12-31T09:00",
+    "start": "2027-01-01T09:00",
     "venue": "Acadiana Center for the Arts - Main Gallery",
     "map": "101 W Vermilion St, Lafayette, LA 70501 Lafayette LA",
     "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-31",
+    "url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2027-01-01",
     "endDate": "2027-01-09",
-    "free": true
-   },
-   {
-    "id": "ff12997a876",
-    "cats": [
-     "music"
-    ],
-    "title": "Ballet de Noël Acadien",
-    "start": "2026-12-18T18:30",
-    "venue": "Acadiana Center for the Arts",
-    "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
-    "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
-    "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-18",
-    "endDate": "2026-12-19",
-    "free": true
-   },
-   {
-    "id": "f49817f62ff",
-    "cats": [
-     "music"
-    ],
-    "title": "Ballet de Noël Acadien",
-    "start": "2026-12-19T18:30",
-    "venue": "Acadiana Center for the Arts",
-    "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
-    "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
-    "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-19",
-    "end": "2026-12-19T20:30",
-    "free": true
-   },
-   {
-    "id": "fd786861ebd",
-    "cats": [
-     "music"
-    ],
-    "title": "Ballet de Noël Acadien",
-    "start": "2026-12-20T18:30",
-    "venue": "Acadiana Center for the Arts",
-    "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
-    "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
-    "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-20",
-    "endDate": "2026-12-21",
-    "free": true
-   },
-   {
-    "id": "f17720663d5",
-    "cats": [
-     "music"
-    ],
-    "title": "Ballet de Noël Acadien",
-    "start": "2026-12-21T18:30",
-    "venue": "Acadiana Center for the Arts",
-    "map": "101 W Vermilion St, Lafayette, LA Lafayette LA",
-    "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
-    "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/events/ballet-de-noel-acadien/?occurrence=2026-12-21",
-    "end": "2026-12-21T20:30",
-    "free": true
-   },
-   {
-    "id": "f2780b1398a",
-    "cats": [
-     "music"
-    ],
-    "title": "Christmas by Candlelight: Glorious Season | Grantee Event",
-    "start": "2026-12-04T19:00",
-    "venue": "Lafayette",
-    "map": "Lafayette LA",
-    "desc": "Chorale Acadienne presents Christmas by Candlelight: Glorious Season, a joyous holiday celebration featuring an original holiday composition by director Rusty Roden as well as selections from Handel’s Messiah.",
-    "source": "Acadiana Center for the Arts",
-    "url": "https://choraleacadienne.com/season?occurrence=2026-12-04",
-    "end": "2026-12-04T20:30",
     "free": true
    },
    {
@@ -398,18 +221,33 @@
     "price": "$35"
    },
    {
-    "id": "f603ddccdaa",
+    "id": "f52e7c1ded7",
+    "cats": [
+     "music"
+    ],
+    "title": "Dog Man: The Musical",
+    "start": "2027-01-12T18:00",
+    "venue": "Heymann Performing Arts Center",
+    "map": "1373 S College Rd, Lafayette, LA 70503 Lafayette LA",
+    "desc": "Presented by Performing Arts Society of Acadiana (PASA) Supported by Lafayette Project Grants and LCG's External Agencies Grants, administered by AcA Based on the worldwide bestselling hit series by Dav Pilkey, Dog Man: The Musical is a hilarious and…",
+    "source": "Acadiana Center for the Arts",
+    "url": "https://acadianacenterforthearts.org/events/dog-man-the-musical/?occurrence=2027-01-12",
+    "end": "2027-01-12T19:30",
+    "free": true
+   },
+   {
+    "id": "f93c9f9fe5b",
     "cats": [
      "music"
     ],
     "title": "Kate Gordon: Tender Terrain",
-    "start": "2026-12-31T09:00",
+    "start": "2027-01-01T09:00",
     "venue": "Lafayette",
     "map": "Lafayette LA",
     "desc": "Listed by Acadiana Center for the Arts.",
     "source": "Acadiana Center for the Arts",
-    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2026-12-31",
-    "end": "2026-12-31T17:00",
+    "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2027-01-01",
+    "end": "2027-01-01T17:00",
     "free": true
    },
    {
@@ -488,6 +326,36 @@
     "free": true
    },
    {
+    "id": "fa29703a107",
+    "cats": [
+     "music"
+    ],
+    "title": "We Will Rock You (Streva Productions)",
+    "start": "2027-01-15T19:00",
+    "venue": "Lafayette",
+    "map": "Lafayette LA",
+    "desc": "WE WILL ROCK YOU, produced by Streva Productions and directed by Jenny Ballard, the worldwide smash-hit musical by Queen and Ben Elton is coming to Acadiana Center for the Arts January 14-16 for four electrifying performances!",
+    "source": "Acadiana Center for the Arts",
+    "url": "https://acadianacenterforthearts.org/events/we-will-rock-you/?occurrence=2027-01-15",
+    "endDate": "2027-01-16",
+    "free": true
+   },
+   {
+    "id": "f7bab25ce79",
+    "cats": [
+     "music"
+    ],
+    "title": "We Will Rock You (Streva Productions)",
+    "start": "2027-01-16T19:00",
+    "venue": "Lafayette",
+    "map": "Lafayette LA",
+    "desc": "WE WILL ROCK YOU, produced by Streva Productions and directed by Jenny Ballard, the worldwide smash-hit musical by Queen and Ben Elton is coming to Acadiana Center for the Arts January 14-16 for four electrifying performances!",
+    "source": "Acadiana Center for the Arts",
+    "url": "https://acadianacenterforthearts.org/events/we-will-rock-you/?occurrence=2027-01-16",
+    "end": "2027-01-16T21:45",
+    "free": true
+   },
+   {
     "id": "fad9e93a524",
     "cats": [
      "music"
@@ -503,7 +371,7 @@
     "free": true
    }
   ],
-  "read_on": "2026-12-31"
+  "read_on": "2027-01-01"
  },
  "free:hilliard": {
   "events": [
@@ -522,19 +390,6 @@
     "end": "2027-01-15T13:00"
    },
    {
-    "id": "f3a1886f884",
-    "cats": [
-     "music"
-    ],
-    "title": "Create & Play Café",
-    "start": "2026-12-12T10:00",
-    "venue": "Lafayette",
-    "map": "Lafayette LA",
-    "desc": "A monthly hands-on creative activity for kids ages 4 and up! \\n",
-    "source": "Hilliard Art Museum",
-    "url": "https://hilliardartmuseum.org/event/create-play-cafe-2-7/2026-12-12/"
-   },
-   {
     "id": "fb8424f3dbd",
     "cats": [
      "music"
@@ -548,35 +403,34 @@
     "url": "https://hilliardartmuseum.org/event/create-play-cafe-2-7/2027-01-09/"
    },
    {
-    "id": "fce89e9c4e7",
+    "id": "f699985c6c5",
     "cats": [
      "music"
     ],
-    "title": "Hilliard Society Holiday Party",
-    "start": "2026-12-10",
-    "venue": "Hilliard Art Museum",
-    "map": "710 E St Mary Blvd Lafayette LA",
-    "desc": "Once a year, the Hilliard invites members of the Hilliard Society and Director’s Circle, the museum’s leading circle of support, to a festive evening in the galleries.",
+    "title": "Create & Play Café",
+    "start": "2027-02-13T10:00",
+    "venue": "Lafayette",
+    "map": "Lafayette LA",
+    "desc": "A monthly hands-on creative activity for kids ages 4 and up! \\n",
     "source": "Hilliard Art Museum",
-    "url": "https://hilliardartmuseum.org/event/hilliard-society-holiday-party-2/",
-    "allDay": true
+    "url": "https://hilliardartmuseum.org/event/create-play-cafe-2-7/2027-02-13/"
    },
    {
-    "id": "fcbf17158a5",
+    "id": "f6ced389baf",
     "cats": [
      "music"
     ],
-    "title": "Museum Makers: Exploring Cyanotype Through Nature",
-    "start": "2026-12-02T17:00",
+    "title": "Museum Makers: Make Your Mark: An Introduction to Bronze Casting",
+    "start": "2027-02-04T17:00",
     "venue": "Hilliard Art Museum",
     "map": "710 E St Mary Blvd Lafayette LA",
-    "desc": "Explore cyanotype, a historic photographic process distinguished by its rich blue tones, in a hands-on workshop with artist Jeni Battaglia Guidry.",
+    "desc": "Museum Makers offers an opportunity to experience artistic processes firsthand, guided by artists who share their knowledge and practice.",
     "source": "Hilliard Art Museum",
-    "url": "https://hilliardartmuseum.org/event/museum-makers-exploring-cyanotype-through-nature/",
-    "end": "2026-12-02T20:00"
+    "url": "https://hilliardartmuseum.org/event/make-your-mark-an-introduction-to-bronze-casting/",
+    "end": "2027-02-04T20:00"
    }
   ],
-  "read_on": "2026-12-31"
+  "read_on": "2027-01-01"
  },
  "free:lafayette_travel": {
   "events": [
@@ -1288,19 +1142,6 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    },
    {
-    "id": "fab6f5c5c84",
-    "cats": [
-     "health"
-    ],
-    "title": "Thursday at the Dog",
-    "start": "2026-12-31T18:00",
-    "venue": "Adopted Dog Brewing, 329 Dulles Dr",
-    "map": "Adopted Dog Brewing Lafayette LA",
-    "desc": "A 3.1-mile group run, then $1 off every beer. Every Thursday.",
-    "source": "Cajun Road Runners",
-    "url": "https://cajunroadrunners.com/group-runs/"
-   },
-   {
     "id": "f3edbc8fd2d",
     "cats": [
      "health"
@@ -1457,7 +1298,7 @@
     "url": "https://cajunroadrunners.com/group-runs/"
    }
   ],
-  "read_on": "2026-12-31"
+  "read_on": "2027-01-01"
  },
  "free:races": {
   "events": [
@@ -1731,6 +1572,6 @@
     "url": "https://runsignup.com/Race/LA/Lafayette/TheHubLafayetteRunwell5KWalkRun"
    }
   ],
-  "read_on": "2026-12-31"
+  "read_on": "2027-01-01"
  }
 }

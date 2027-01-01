@@ -1,23 +1,23 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "sources": [
   {
    "name": "Moncus Park",
    "ok": true,
    "notes": [],
-   "events": 1
+   "events": 4
   },
   {
    "name": "Downtown Lafayette",
    "ok": true,
    "notes": [],
-   "events": 1
+   "events": 2
   },
   {
    "name": "Acadiana Center for the Arts",
    "ok": true,
    "notes": [],
-   "events": 7
+   "events": 10
   },
   {
    "name": "Hilliard Art Museum",
@@ -27,11 +27,12 @@
   },
   {
    "name": "Lafayette Travel",
-   "ok": true,
+   "ok": false,
    "notes": [
-    "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 404"
+    "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 404",
+    "https://www.lafayettetravel.com/blog/stories/post/february-events-spotlight/: HTTP 404"
    ],
-   "events": 1
+   "events": 0
   },
   {
    "name": "Eventbrite",
@@ -41,13 +42,13 @@
     "https://www.eventbrite.com/d/la--lafayette/food-and-drink--events/: HTTP 405",
     "https://www.eventbrite.com/d/la--lafayette/music--events/: HTTP 405"
    ],
-   "events": 11
+   "events": 10
   },
   {
    "name": "Cajun Road Runners",
    "ok": true,
    "notes": [],
-   "events": 25
+   "events": 24
   },
   {
    "name": "My Mind is Racing",
@@ -57,49 +58,111 @@
   }
  ],
  "dropped": {
-  "no matching category": 22,
-  "cancelled or postponed": 1,
-  "long-running exhibition": 9,
-  "outside the Lafayette area": 3
+  "no matching category": 5,
+  "long-running exhibition": 1
  },
  "added": [
   {
    "title": "Artists’ Alliance",
-   "start": "2026-12-31T09:00",
+   "start": "2027-01-01T09:00",
    "venue": "Acadiana Center for the Arts - Main Gallery",
    "cats": [
     "music"
    ],
-   "url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-31",
+   "url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2027-01-01",
    "verify": null,
    "source": "Acadiana Center for the Arts"
   },
   {
-   "title": "Thursday at the Dog",
-   "start": "2027-01-28T18:00",
-   "venue": "Adopted Dog Brewing, 329 Dulles Dr",
+   "title": "Kate Gordon: Tender Terrain",
+   "start": "2027-01-01T09:00",
+   "venue": "Lafayette",
    "cats": [
-    "health"
+    "music"
    ],
-   "url": "https://cajunroadrunners.com/group-runs/",
+   "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2027-01-01",
    "verify": null,
-   "source": "Cajun Road Runners"
+   "source": "Acadiana Center for the Arts"
+  },
+  {
+   "title": "Lafayette Farmers & Artisans Market",
+   "start": "2027-01-09T08:00",
+   "venue": "Moncus Park",
+   "cats": [
+    "food"
+   ],
+   "url": "https://moncuspark.org/calendar-events/farmersmarket/",
+   "verify": null,
+   "source": "Moncus Park"
+  },
+  {
+   "title": "Dog Man: The Musical",
+   "start": "2027-01-12T18:00",
+   "venue": "Heymann Performing Arts Center",
+   "cats": [
+    "music"
+   ],
+   "url": "https://acadianacenterforthearts.org/events/dog-man-the-musical/?occurrence=2027-01-12",
+   "verify": null,
+   "source": "Acadiana Center for the Arts"
+  },
+  {
+   "title": "We Will Rock You (Streva Productions)",
+   "start": "2027-01-15T19:00",
+   "venue": "Lafayette",
+   "cats": [
+    "music"
+   ],
+   "url": "https://acadianacenterforthearts.org/events/we-will-rock-you/?occurrence=2027-01-15",
+   "verify": null,
+   "source": "Acadiana Center for the Arts"
+  },
+  {
+   "title": "Lafayette Farmers & Artisans Market",
+   "start": "2027-01-16T08:00",
+   "venue": "Moncus Park",
+   "cats": [
+    "food"
+   ],
+   "url": "https://moncuspark.org/calendar-events/farmersmarket/",
+   "verify": null,
+   "source": "Moncus Park"
+  },
+  {
+   "title": "We Will Rock You (Streva Productions)",
+   "start": "2027-01-16T19:00",
+   "venue": "Lafayette",
+   "cats": [
+    "music"
+   ],
+   "url": "https://acadianacenterforthearts.org/events/we-will-rock-you/?occurrence=2027-01-16",
+   "verify": null,
+   "source": "Acadiana Center for the Arts"
+  },
+  {
+   "title": "Lafayette Farmers & Artisans Market",
+   "start": "2027-01-23T08:00",
+   "venue": "Moncus Park",
+   "cats": [
+    "food"
+   ],
+   "url": "https://moncuspark.org/calendar-events/farmersmarket/",
+   "verify": null,
+   "source": "Moncus Park"
+  },
+  {
+   "title": "Krewe de Canailles: Roadside Attractions",
+   "start": "2027-01-29T19:00",
+   "venue": "Downtown Lafayette",
+   "cats": [
+    "music"
+   ],
+   "url": "https://www.downtownlafayette.org/events",
+   "verify": null,
+   "source": "Downtown Lafayette"
   }
  ],
  "gone": [],
  "moved": [],
- "needs_check": [
-  {
-   "title": "Topgolf Lafayette - New Year’s Eve 2027",
-   "start": "2026-12-31",
-   "venue": "Topgolf Lafayette",
-   "cats": [
-    "music",
-    "food"
-   ],
-   "url": "https://www.eventbrite.com/e/topgolf-lafayette-new-years-eve-2027-tickets-2005423361258",
-   "verify": "The start time wasn't listed. Check the event page.",
-   "source": "Eventbrite"
-  }
- ]
+ "needs_check": []
 }

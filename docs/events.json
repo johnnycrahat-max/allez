@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-31T12:23-06:00",
- "today": "2026-12-31",
- "showThrough": "2027-01-28",
+ "updated": "2027-01-01T12:43-06:00",
+ "today": "2027-01-01",
+ "showThrough": "2027-01-29",
  "mode": "free",
  "sources": [
   {
    "name": "Moncus Park",
    "ok": true,
    "notes": [],
-   "events": 1
+   "events": 4
   },
   {
    "name": "Downtown Lafayette",
    "ok": true,
    "notes": [],
-   "events": 1
+   "events": 2
   },
   {
    "name": "Acadiana Center for the Arts",
    "ok": true,
    "notes": [],
-   "events": 7
+   "events": 10
   },
   {
    "name": "Hilliard Art Museum",
@@ -30,11 +30,12 @@
   },
   {
    "name": "Lafayette Travel",
-   "ok": true,
+   "ok": false,
    "notes": [
-    "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 404"
+    "https://www.lafayettetravel.com/blog/stories/post/january-events-spotlight/: HTTP 404",
+    "https://www.lafayettetravel.com/blog/stories/post/february-events-spotlight/: HTTP 404"
    ],
-   "events": 1
+   "events": 0
   },
   {
    "name": "Eventbrite",
@@ -44,13 +45,13 @@
     "https://www.eventbrite.com/d/la--lafayette/food-and-drink--events/: HTTP 405",
     "https://www.eventbrite.com/d/la--lafayette/music--events/: HTTP 405"
    ],
-   "events": 11
+   "events": 10
   },
   {
    "name": "Cajun Road Runners",
    "ok": true,
    "notes": [],
-   "events": 25
+   "events": 24
   },
   {
    "name": "My Mind is Racing",
@@ -61,63 +62,34 @@
  ],
  "events": [
   {
-   "id": "f2ed8ce39db",
-   "cats": [
-    "music"
-   ],
-   "title": "New Year's Noon Carnival and Countdown",
-   "start": "2026-12-31",
-   "venue": "Children's Museum of Acadiana",
-   "map": "Children's Museum of Acadiana Lafayette LA",
-   "desc": "Get ready for an unforgettable experience at the 29th Annual New Year’s Noon Carnival and Countdown at the Children’s Museum of Acadiana! This is the...",
-   "source": "Lafayette Travel",
-   "url": "https://www.lafayettetravel.com/event/new-years-noon-carnival-and-countdown/46019/",
-   "allDay": true
-  },
-  {
-   "id": "f9571c86f60",
-   "cats": [
-    "music",
-    "food"
-   ],
-   "title": "Topgolf Lafayette - New Year’s Eve 2027",
-   "start": "2026-12-31",
-   "venue": "Topgolf Lafayette",
-   "map": "301 Meadow Farm Drive Lafayette LA",
-   "desc": "New year. Same crew. Better plans. Swing into 2027 with 4 hours of Topgolf game play, a chef-curated buffet, a live DJ & more!",
-   "source": "Eventbrite",
-   "url": "https://www.eventbrite.com/e/topgolf-lafayette-new-years-eve-2027-tickets-2005423361258",
-   "allDay": true,
-   "verify": "The start time wasn't listed. Check the event page.",
-   "seen": "2026-12-24"
-  },
-  {
-   "id": "f7a04adf33c",
+   "id": "f6d584f202d",
    "cats": [
     "music"
    ],
    "title": "Artists’ Alliance",
-   "start": "2026-12-31T09:00",
+   "start": "2027-01-01T09:00",
    "venue": "Acadiana Center for the Arts - Main Gallery",
    "map": "101 W Vermilion St, Lafayette, LA 70501 Lafayette LA",
    "desc": "[et_pb_section fb_built=\"1\" admin_label=\"section\" _builder_version=\"4.16\" global_colors_info=\"{}\"][et_pb_row admin_label=\"row\" _builder_version=\"4.16\" background_size=\"initial\" background_position=\"top_left\" background_repeat=\"repeat\"…",
    "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2026-12-31",
+   "url": "https://acadianacenterforthearts.org/artists-alliance/?occurrence=2027-01-01",
    "endDate": "2027-01-09",
    "free": true
   },
   {
-   "id": "fab6f5c5c84",
+   "id": "f93c9f9fe5b",
    "cats": [
-    "health"
+    "music"
    ],
-   "title": "Thursday at the Dog",
-   "start": "2026-12-31T18:00",
-   "venue": "Adopted Dog Brewing, 329 Dulles Dr",
-   "map": "Adopted Dog Brewing Lafayette LA",
-   "desc": "A 3.1-mile group run, then $1 off every beer. Every Thursday.",
-   "source": "Cajun Road Runners",
-   "url": "https://cajunroadrunners.com/group-runs/"
+   "title": "Kate Gordon: Tender Terrain",
+   "start": "2027-01-01T09:00",
+   "venue": "Lafayette",
+   "map": "Lafayette LA",
+   "desc": "Listed by Acadiana Center for the Arts.",
+   "source": "Acadiana Center for the Arts",
+   "url": "https://acadianacenterforthearts.org/kate-gordon/?occurrence=2027-01-01",
+   "end": "2027-01-01T17:00",
+   "free": true
   },
   {
    "id": "fde54c431dd",
@@ -318,6 +290,21 @@
    "url": "https://cajunroadrunners.com/group-runs/"
   },
   {
+   "id": "fb8fb9bdbea",
+   "cats": [
+    "food"
+   ],
+   "title": "Lafayette Farmers & Artisans Market",
+   "start": "2027-01-09T08:00",
+   "venue": "Moncus Park",
+   "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
+   "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
+   "source": "Moncus Park",
+   "url": "https://moncuspark.org/calendar-events/farmersmarket/",
+   "end": "2027-01-09T12:00",
+   "free": true
+  },
+  {
    "id": "fb8424f3dbd",
    "cats": [
     "music"
@@ -400,6 +387,21 @@
    "price": "Members only"
   },
   {
+   "id": "f52e7c1ded7",
+   "cats": [
+    "music"
+   ],
+   "title": "Dog Man: The Musical",
+   "start": "2027-01-12T18:00",
+   "venue": "Heymann Performing Arts Center",
+   "map": "1373 S College Rd, Lafayette, LA 70503 Lafayette LA",
+   "desc": "Presented by Performing Arts Society of Acadiana (PASA) Supported by Lafayette Project Grants and LCG's External Agencies Grants, administered by AcA Based on the worldwide bestselling hit series by Dav Pilkey, Dog Man: The Musical is a hilarious and…",
+   "source": "Acadiana Center for the Arts",
+   "url": "https://acadianacenterforthearts.org/events/dog-man-the-musical/?occurrence=2027-01-12",
+   "end": "2027-01-12T19:30",
+   "free": true
+  },
+  {
    "id": "f3dce4cb46f",
    "cats": [
     "health"
@@ -470,6 +472,21 @@
    "free": true
   },
   {
+   "id": "fa29703a107",
+   "cats": [
+    "music"
+   ],
+   "title": "We Will Rock You (Streva Productions)",
+   "start": "2027-01-15T19:00",
+   "venue": "Lafayette",
+   "map": "Lafayette LA",
+   "desc": "WE WILL ROCK YOU, produced by Streva Productions and directed by Jenny Ballard, the worldwide smash-hit musical by Queen and Ben Elton is coming to Acadiana Center for the Arts January 14-16 for four electrifying performances!",
+   "source": "Acadiana Center for the Arts",
+   "url": "https://acadianacenterforthearts.org/events/we-will-rock-you/?occurrence=2027-01-15",
+   "endDate": "2027-01-16",
+   "free": true
+  },
+  {
    "id": "f0d6368ca3a",
    "cats": [
     "health"
@@ -481,6 +498,36 @@
    "desc": "The Cajun Road Runners' weekly long run, starting at 6 AM sharp. Several distances, up to 10+ miles, with water stops along the way.",
    "source": "Cajun Road Runners",
    "url": "https://cajunroadrunners.com/group-runs/"
+  },
+  {
+   "id": "f3e4167cde8",
+   "cats": [
+    "food"
+   ],
+   "title": "Lafayette Farmers & Artisans Market",
+   "start": "2027-01-16T08:00",
+   "venue": "Moncus Park",
+   "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
+   "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
+   "source": "Moncus Park",
+   "url": "https://moncuspark.org/calendar-events/farmersmarket/",
+   "end": "2027-01-16T12:00",
+   "free": true
+  },
+  {
+   "id": "f7bab25ce79",
+   "cats": [
+    "music"
+   ],
+   "title": "We Will Rock You (Streva Productions)",
+   "start": "2027-01-16T19:00",
+   "venue": "Lafayette",
+   "map": "Lafayette LA",
+   "desc": "WE WILL ROCK YOU, produced by Streva Productions and directed by Jenny Ballard, the worldwide smash-hit musical by Queen and Ben Elton is coming to Acadiana Center for the Arts January 14-16 for four electrifying performances!",
+   "source": "Acadiana Center for the Arts",
+   "url": "https://acadianacenterforthearts.org/events/we-will-rock-you/?occurrence=2027-01-16",
+   "end": "2027-01-16T21:45",
+   "free": true
   },
   {
    "id": "fa2c9077e13",
@@ -608,6 +655,21 @@
    "url": "https://cajunroadrunners.com/group-runs/"
   },
   {
+   "id": "fca0fb50ed0",
+   "cats": [
+    "food"
+   ],
+   "title": "Lafayette Farmers & Artisans Market",
+   "start": "2027-01-23T08:00",
+   "venue": "Moncus Park",
+   "map": "2913 Johnston Street, Lafayette, LA 70503 Lafayette LA",
+   "desc": "Lafayette Farmers & Artisans Market Every Saturday | 8:00 AM to 12:00 PM | Moncus Park | Rain or Shine There is no better way to start a Saturday in Acadiana.",
+   "source": "Moncus Park",
+   "url": "https://moncuspark.org/calendar-events/farmersmarket/",
+   "end": "2027-01-23T12:00",
+   "free": true
+  },
+  {
    "id": "ffc540c41dc",
    "cats": [
     "health"
@@ -674,6 +736,20 @@
    "url": "https://cajunroadrunners.com/group-runs/"
   },
   {
+   "id": "fd198b46acd",
+   "cats": [
+    "music"
+   ],
+   "title": "Krewe de Canailles: Roadside Attractions",
+   "start": "2027-01-29T19:00",
+   "venue": "Downtown Lafayette",
+   "map": "Downtown Lafayette Lafayette LA",
+   "desc": "Arts event in Downtown Lafayette.",
+   "source": "Downtown Lafayette",
+   "url": "https://www.downtownlafayette.org/events",
+   "end": "2027-01-29T21:00"
+  },
+  {
    "id": "mo1",
    "cats": [
     "music"
@@ -700,34 +776,6 @@
    "desc": "Major exhibition at the Hilliard. Open Tuesday–Saturday.",
    "source": "Lafayette Travel",
    "url": "https://hilliardartmuseum.org/"
-  },
-  {
-   "id": "mo3",
-   "cats": [
-    "music"
-   ],
-   "ongoing": "Now showing",
-   "until": "2026-12-31",
-   "title": "Kate Gordon: Tender Terrain",
-   "venue": "Acadiana Center for the Arts",
-   "map": "Acadiana Center for the Arts Lafayette LA",
-   "desc": "Gallery exhibition at the AcA.",
-   "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/whats-happening/"
-  },
-  {
-   "id": "mo4",
-   "cats": [
-    "music"
-   ],
-   "ongoing": "Now showing",
-   "until": "2026-12-31",
-   "title": "Philip Gould: A Selection of Works",
-   "venue": "Acadiana Center for the Arts",
-   "map": "Acadiana Center for the Arts Lafayette LA",
-   "desc": "Photographs by Philip Gould, who has documented Acadiana for decades.",
-   "source": "Acadiana Center for the Arts",
-   "url": "https://acadianacenterforthearts.org/whats-happening/"
   },
   {
    "id": "vo1",
